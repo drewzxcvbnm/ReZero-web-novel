@@ -1,0 +1,111 @@
+:root {--serif:"Libertinus Serif",Georgia,serif}
+:root,[data-theme=night] {
+  --bg:#17171e; --panel:#1e1e27; --ink:#ece8e2; --muted:#aaa8ba;
+  --line:#363540; --accent:#c0a3ff; --active:#322c42; color-scheme:dark;
+}
+[data-theme=paper] {
+  --bg:#fafafa; --panel:#fff; --ink:#202126; --muted:#646373;
+  --line:#dedee6; --accent:#6844a0; --active:#efe9fa; color-scheme:light;
+}
+[data-theme=sepia] {
+  --bg:#f4eddd; --panel:#f8f2e7; --ink:#38291e; --muted:#796856;
+  --line:#ded1bb; --accent:#884b32; --active:#ecdec6; color-scheme:light;
+}
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+body {margin:0; height:100dvh; display:flex; flex-direction:column; background:var(--bg); color:var(--ink); font:14px system-ui,sans-serif}
+button,select,input {font:inherit; color:inherit; accent-color:var(--accent)}
+button {display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:9px 12px; min-height:40px; background:none; border:none; border-radius:8px; cursor:pointer}
+button:hover:not(:disabled),button[aria-pressed=true] {background:var(--active); color:var(--accent)}
+button:disabled {opacity:.33; cursor:default}
+button svg {width:20px; height:20px; stroke:currentColor; stroke-width:1.75; stroke-linecap:round; stroke-linejoin:round; fill:none}
+a {color:var(--accent); text-underline-offset:3px}
+input[type=range],input[type=checkbox],select {cursor:pointer}
+input[type=range] {margin:0; width:100%; min-width:0; height:22px}
+input[type=checkbox] {width:16px; height:16px; margin:0}
+input[type=search],select {border-radius:8px; background:var(--bg); border:1px solid var(--line); padding:10px; min-width:0}
+:focus-visible {outline:2px solid var(--accent); outline-offset:-2px}
+section:focus,#jpScroll:focus {outline:none}
+header,footer,.subbar {display:flex; align-items:center; flex:none; padding:0 clamp(16px,3vw,60px); background:var(--panel)}
+header {height:66px; border-bottom:1px solid var(--line)}
+.brand {display:flex; align-items:center; gap:10px; padding-right:24px; margin-right:12px; border-right:1px solid var(--line); font:600 26px var(--serif); letter-spacing:-1px}
+.brand img {width:31px}
+.actions {margin-left:auto; display:flex; align-items:center; gap:5px}
+#bookmark[aria-pressed=true] svg {fill:currentColor}
+#type {font:600 22px var(--serif); padding-block:5px}
+#compare span {font:500 13px 'Noto Sans JP',sans-serif}
+#contents {color:var(--muted)}
+main {display:flex; min-height:0; flex:1}
+section {min-width:0; flex:1}
+#primary,#jpScroll,#results {overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:var(--line) transparent; overflow-anchor:none}
+#reference {display:flex; flex-direction:column; border-left:1px solid var(--line)}
+.subbar {height:46px; gap:16px; font-size:13px; padding:0 12px 0 24px; border-bottom:1px solid var(--line)}
+.subbar label {margin-left:auto}
+article {width:min(calc(100% - 88px),var(--width)); margin:auto; padding:50px 0 90px; font:var(--size)/var(--leading) var(--face); overflow-wrap:anywhere; text-rendering:optimizeLegibility}
+article[lang=ja] {font:calc(var(--size) * .9)/calc(var(--leading) + .25) 'Noto Sans JP',sans-serif; line-break:strict}
+.kicker,.divider {display:flex; align-items:center; justify-content:center; gap:14px; color:var(--accent)}
+.kicker {font:600 12px system-ui; letter-spacing:2.5px; text-transform:uppercase}
+.kicker:before,.kicker:after {content:""; width:44px; height:1px; background:currentColor; opacity:.5}
+h1 {font:600 clamp(34px,4vw,56px)/1.12 var(--serif); margin:14px 0 32px; text-align:center; text-wrap:balance; letter-spacing:-.025em}
+article[lang=ja] h1 {font:500 1.5em/1.5 'Noto Sans JP',sans-serif}
+article p {margin:0 0 .92em}
+article p.media {margin:1.6em auto; text-align:center; line-height:0}
+article img,article video {max-width:100%; height:auto; max-height:72vh; border-radius:9px; object-fit:contain}
+article img {cursor:zoom-in}
+article h1 + p.media {margin-top:0}
+article h1 + p.media img {max-height:46vh}
+.noArt .media {display:none}
+.divider {margin:2em auto; font-size:16px; letter-spacing:.45em}
+.end {text-align:center; font:15px system-ui; border-top:1px solid var(--line); padding-top:24px; margin-top:42px}
+.end button {color:var(--accent); background:var(--active); padding:14px 20px}
+footer {justify-content:space-between; height:54px; border-top:1px solid var(--line)}
+footer button {min-width:110px}
+.track {display:flex; width:min(50%,620px); gap:18px; align-items:center}
+#progress {appearance:none; background:linear-gradient(to right,var(--accent) var(--fill,0%),var(--line) 0) center/100% 4px no-repeat}
+#progress::-webkit-slider-thumb {appearance:none; height:13px; width:13px; border-radius:50%; background:var(--accent)}
+#percent {color:var(--muted); font-variant-numeric:tabular-nums; min-width:40px; font-size:13px}
+dialog {color:var(--ink); background:var(--panel); width:min(420px,96vw); max-width:100%; padding:0; border:1px solid var(--line); border-radius:16px; box-shadow:0 18px 70px #08051130}
+dialog::backdrop {background:#08061180}
+.dialogHead,.row,label {display:flex; align-items:center; gap:10px}
+.dialogHead {position:sticky; top:0; z-index:1; justify-content:space-between; padding:14px 16px 10px 24px; background:var(--panel)}
+h2 {font:600 27px var(--serif); letter-spacing:-.02em; margin:0}
+.settings,.filters {padding:8px 24px 24px; display:grid; gap:18px}
+.settings label {flex-wrap:wrap}
+.settings select,.settings output {margin-left:auto}
+.settings output,.filters label {color:var(--muted)}
+.choices {display:flex; gap:10px}
+.choices button {flex:1; color:var(--ink)!important; background:var(--bg)!important; border:2px solid transparent; height:50px}
+.choices [aria-pressed=true] {border-color:var(--accent)}
+#reset,#saved {border:1px solid var(--line)}
+#library {margin:0; max-height:100dvh; height:100dvh; width:min(450px,100vw); border-radius:0}
+#library[open] {display:flex; flex-direction:column}
+.filters {gap:12px; border-bottom:1px solid var(--line)}
+#arc {flex:1}
+#results {padding:8px 12px}
+#results button {width:100%; text-align:left; justify-content:start; padding:12px; gap:14px}
+#results .number {min-width:36px; text-align:center; color:var(--muted); font-size:12px; font-variant-numeric:tabular-nums}
+#results .status {margin-left:auto; color:var(--accent); font-size:12px; white-space:nowrap}
+#results small {display:block; color:var(--muted); margin-top:4px}
+#results .arcTitle {display:flex; align-items:center; gap:15px; margin:12px; font:600 21px var(--serif)}
+.arcTitle img {width:50px; height:64px; object-fit:cover; border-radius:5px}
+#sources {padding:0 24px 24px; font-size:14px; line-height:1.55; overflow-wrap:anywhere}
+#sources code {display:block; color:var(--muted); font-size:13px}
+#sources ul {margin-top:-.6em}
+#viewer {width:auto; max-height:100dvh; background:transparent; border:none; border-radius:0}
+#viewer img {display:block; max-width:100vw; max-height:99dvh; cursor:zoom-out}
+#viewer button {position:absolute; right:10px; top:10px; background:var(--panel)}
+@media(max-width:850px) {
+  #reference {position:absolute; inset:58px 0 50px; background:var(--bg); z-index:2}
+  header {height:58px; padding:0 9px}
+  footer {height:50px; padding:0 8px}
+  button {padding:8px}
+  .actions {gap:0}
+  .brand {display:none}
+  #compare span {display:none}
+  article {width:calc(100% - 40px); max-width:var(--width); padding:34px 0 60px}
+  h1 {margin:12px 0 22px}
+  footer span {display:none}
+  footer button {min-width:44px}
+  .track {width:65%; gap:10px}
+  #breadcrumb {font-size:12px; max-width:calc(100vw - 228px); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+}
