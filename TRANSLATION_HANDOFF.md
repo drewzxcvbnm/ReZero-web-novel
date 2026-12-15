@@ -18,6 +18,8 @@ Compare the existing English translation against the Japanese **from beginning t
 
 The user explicitly included 54B–59B because they follow Chapter 60. Use **index order**, including interludes and finales. Japanese episode IDs, English chapter numbers and raw cache filenames are different. Some links inside WCT’s pages point to the wrong Japanese episode. Use the paired files in [library/index.json](library/index.json), then confirm the title and opening scene.
 
+A follow-up review on 2026-12-16 covered 566–615. It fixed 6 speaker labels and 4 meaning, phrasing or terminology errors, and did a style pass. The pass cut overused words ("hardly", "scarcely", "as though", "a little" and similar) that had flattened character voices. It checked every speaker label against the Japanese. Remaining doubtful attributions, left unchanged: 577 ¶177 (Weitz vs. Idra), 574 ¶188 (`???`, possibly Subaru), 570 ¶259 (Hiain vs. Idra/Weitz). Avoid reintroducing those overused words in later arcs.
+
 The Arc 7 pass revised 15,564 of 18,711 English blocks and preserved all 104 image references. These figures describe that pass only. There is no target edit percentage or length reduction. The work has had an AI editing pass and targeted review. Some implicit speakers and literary choices remain open to interpretation.
 
 ## Before editing
@@ -55,11 +57,19 @@ PY
 
 ## Delegation recipe
 
-The user requested chapter-by-chapter subagents for Arc 7. If the next request also authorizes delegation, **GPT-6.2 Sol at medium reasoning** worked well. A short blind trial against GPT-6.1 Terra on Chapter 60 found both caught the key meaning errors. Sol's cadence and phrasing were preferable in that sample. This was a small comparison, not a general benchmark. Six concurrent editors were available then. Check current availability.
+**By default, subagents find problems and you fix them.** Permission to use subagents covers reading, searching and reporting. It does not cover editing. Give them read-only instructions. Have them report the episode ID, paragraph number, quoted text and Japanese evidence. Verify each report against the source yourself, then make the edit yourself. Let subagents edit library files only if the user explicitly asks for it in the current request. If that happens, read every resulting diff before reporting the work as done.
+
+Never assign edits by word-count targets, such as "cut 'hardly' by 60%." On 2026-12-16 that produced mechanical substitutions that changed degree and tone. Deleting "a little" turned "a little high" into "high". Swaps turned "scarcely" into "never". The fix that works is to have a subagent list the occurrences, then decide each one yourself in context.
+
+Give each subagent its own scratch subfolder. Agents sharing helper scripts in one scratchpad overwrote each other's files mid-run.
+
+The user requested chapter-by-chapter subagent editors for Arc 7, so that arc was an explicit exception. If the next request also authorizes delegation, **GPT-6.2 Sol at medium reasoning** worked well. A short blind trial against GPT-6.1 Terra on Chapter 60 found both caught the key meaning errors. Sol's cadence and phrasing were preferable in that sample. This was a small comparison, not a general benchmark. Six concurrent editors were available then. Check current availability.
 
 Assign one chapter per agent, with disjoint files. Maintain a ledger of episode ID, agent, last reviewed passage, completed checks and open questions. Refill slots as agents finish. An interrupted session can leave a partly edited chapter or an agent still writing. Check the actual files and active jobs before reassigning. A changed opening alone does not establish completion.
 
-### Prompt to adapt
+### Prompt to adapt (only when the user has explicitly asked for subagent editors)
+
+For the default read-only case, replace "Make edits directly in your assigned file" with "Do not edit any file. Report each problem with paragraph number, current text, proposed text and Japanese evidence."
 
 > Edit only library/english/ARC/ID.md. Compare each passage of the current draft with the same file under library/japanese and consult library/original for the WCT baseline. Read in manageable batches of roughly 60–85 paragraphs through the ending. Re-align at dialogue and scene breaks when passages drift. Correct mistranslations, omitted meaning, agency, logic and tense. Rewrite stiff prose into natural literary English while keeping character voices, established terminology, humor and intentional ambiguity. Avoid additions, abridgment and mechanical substitutions. Preserve Markdown structure, illustrations, links, notes, honorifics and speaker formatting. Flag doubtful attributions with local evidence. Make edits directly in your assigned file. Do not stage or commit. Report the episode ID, actual coverage, a specific source-based correction, any uncertainties and checks performed.
 

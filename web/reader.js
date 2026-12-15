@@ -159,7 +159,79 @@ function article(target, label, title, source, jp) {
       };
     }
   }
+  if (!jp) footnotes(target);
   links(target);
+}
+
+// Turn translator notes like "[1]" into hover popups showing the note text.
+const tip = element('div',null,'noteTip');
+tip.hidden = true;
+tip.setAttribute('role','tooltip');
+tip.id = 'noteTip';
+document.body.append(tip);
+let tipFor = null;
+function showNote(ref) {
+  tipFor = ref;
+  tip.replaceChildren(...[...ref._note.childNodes].map(n=>n.cloneNode(true)));
+  links(tip);
+  tip.hidden = false;
+  const r = ref.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+  const left = Math.min(Math.max(8, r.left + r.width/2 - w/2), innerWidth - w - 8);
+  const top = r.top - h - 10 > 8 ? r.top - h - 10 : r.bottom + 10;
+  tip.style.left = left+'px';
+  tip.style.top = top+'px';
+}
+function hideNote() { tip.hidden = true; tipFor = null; }
+let hideTimer;
+tip.onmouseenter = () => clearTimeout(hideTimer);
+tip.onmouseleave = () => { hideTimer = setTimeout(hideNote,150); };
+document.addEventListener('click', e => {
+  if (!e.target.closest('.noteRef,.noteTip')) hideNote();
+});
+pane.addEventListener('scroll', hideNote, {passive:true});
+function footnotes(target) {
+  const marker = /^\s*\[(\d+)\]/;
+  const notes = {};
+  const defs = new Set();
+  for (const p of [...target.querySelectorAll('p')].reverse()) {
+    const m = p.textContent.match(marker);
+    if (!m) continue;
+    if (notes[m[1]]) break;
+    defs.add(p);
+    const body = p.cloneNode(true);
+    for (const a of p.querySelectorAll('a[href^="#note"]')) a.replaceWith(a.textContent);
+    for (const a of body.querySelectorAll('a[href^="#note"]')) a.remove();
+    const walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walker.nextNode()) && !node.textContent.trim());
+    if (node) node.textContent = node.textContent.replace(/^\s*(\[\d+\])?\s*[–—:-]?\s*/, '');
+    notes[m[1]] = body;
+  }
+  if (!Object.keys(notes).length) return;
+  const makeRef = (n) => {
+    const ref = element('button','['+n+']','noteRef');
+    ref._note = notes[n];
+    ref.setAttribute('aria-describedby','noteTip');
+    ref.onmouseenter = ref.onfocus = () => { clearTimeout(hideTimer); showNote(ref); };
+    ref.onmouseleave = ref.onblur = () => { hideTimer = setTimeout(hideNote,150); };
+    ref.onclick = e => { e.stopPropagation(); tipFor === ref ? hideNote() : showNote(ref); };
+    return ref;
+  };
+  for (const p of target.querySelectorAll('p')) {
+    if (defs.has(p)) continue;
+    for (const a of p.querySelectorAll('a[href^="#note"]')) {
+      const m = a.textContent.match(/^\[(\d+)\]$/);
+      if (m && notes[m[1]]) a.replaceWith(makeRef(m[1]));
+    }
+    const walker = document.createTreeWalker(p, NodeFilter.SHOW_TEXT);
+    const texts = [];
+    while (walker.nextNode()) if (/\[\d+\]/.test(walker.currentNode.textContent) && !walker.currentNode.parentElement.closest('.noteRef')) texts.push(walker.currentNode);
+    for (const t of texts) {
+      const parts = t.textContent.split(/\[(\d+)\]/);
+      if (!parts.some((x,i)=>i%2 && notes[x])) continue;
+      t.replaceWith(...parts.map((x,i)=> i%2 ? (notes[x] ? makeRef(x) : '['+x+']') : x));
+    }
+  }
 }
 function readingOrder() {
   return $('extras').checked ? chapters : chapters.filter(c=>c.title);
