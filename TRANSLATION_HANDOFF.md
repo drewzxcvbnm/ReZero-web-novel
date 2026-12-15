@@ -1,0 +1,93 @@
+# Re:Zero translation editing handoff
+
+**Resume at [Arc 8, Chapter 1](library/english/arc-08/617.md) if the user wants to continue in reading order.** Its episode ID is 617. The [Japanese](library/japanese/arc-08/617.md) and [WCT original](library/original/arc-08/617.md) are already local. Check the user’s requested scope before starting a new batch.
+
+## What the user wants
+
+Compare the existing English translation against the Japanese **from beginning to end**. Correct errors and make the prose enjoyable to read. A fluent line can still be wrong. Some WCT chapters were translated by people, others are edited machine translations. Keep good writing, distinctive voices and the author’s rhythm. The user prefers one editable Markdown file per chapter, untouched sources, and a comfortable local reader with quick Japanese access. Keep progress reports spoiler-free.
+
+## Progress as of 2026-12-15
+
+| Reading order | Episode IDs | Status |
+| --- | --- | --- |
+| Arc 7, Chapters 1–59 | Before 559 | Outside the requested pass |
+| Chapter 60, then 54B–59B, then 61–110 | 559–615 | All 57 edited against Japanese, then checked for structure and rendering |
+| Arc 7 EX | 616 | Japanese only |
+| Arc 8 | 617–694 | 76 English entries awaiting review, including the interlude at 660 and finale at 694. Episodes 676–677 are Japanese-only extras |
+| Arcs 9 and 10 | 695 onward | No editing pass yet. The local snapshot reaches Arc 10 Chapter 29 in English and Chapter 50 in Japanese |
+
+The user explicitly included 54B–59B because they follow Chapter 60. Use **index order**, including interludes and finales. Japanese episode IDs, English chapter numbers and raw cache filenames are different. Some links inside WCT’s pages point to the wrong Japanese episode. Use the paired files in [library/index.json](library/index.json), then confirm the title and opening scene.
+
+The Arc 7 pass revised 15,564 of 18,711 English blocks and preserved all 104 image references. These figures describe that pass only. There is no target edit percentage or length reduction. The work has had an AI editing pass and targeted review. Some implicit speakers and literary choices remain open to interpretation.
+
+## Before editing
+
+Run commands from the repository root. Check `git status --short`, `git diff` and `git diff --cached`. The library and data files have been tracked since commit `017a403`, despite the older backup paragraph in the README. Preserve existing edits and staging. Compare against `library/original/` even when Git is clean. A clean working tree can contain committed revisions. The extra backup in `data/editing/arc07-before.tar.gz` predates the Arc 7 pass.
+
+List an arc and see which working files differ from WCT. Differences are a clue, not proof of a complete review.
+
+```sh
+python3 - <<'PY'
+from reader import LIBRARY, catalog
+arc = 8
+for r in catalog()['chapters']:
+    if r['arc'] != arc or not r.get('url'):
+        continue
+    paths = [LIBRARY / folder / r['file'] for folder in ('english', 'original')]
+    changed = paths[0].read_bytes() != paths[1].read_bytes()
+    print(r['id'], r['label'], r['title'], r['file'], 'edited' if changed else 'matches WCT')
+PY
+```
+
+- Write only the assigned `library/english/<arc>/<id>.md`. Read the current working copy, WCT baseline in `library/original/`, and source in `library/japanese/` at the same relative path. Avoid overwriting changes another person has made.
+- No download, rebuild or database update is needed. Run `./read` or `python3 reader.py`, then open [episode 617](http://127.0.0.1:7270/#617). Reload after edits. **J** opens Japanese. **ⓘ** lets you switch between the revised and original English when they differ. Scroll alignment is approximate.
+- [pair.py](data/editing/pair.py) and [revise.py](data/editing/revise.py) **hardcode arc-07**. For later arcs, adapt working copies to resolve `r['file']` by ID from the index, or edit the Markdown directly. The pairing helper reads the WCT original. On a second pass also read the current English. The revision helper replaces entire numbered paragraphs in the working file.
+- With those helpers, `python3 data/editing/pair.py 559 1 85` displays the first 85 pairs. The range counts pairs after skipping art. The printed **E** numbers count all English blocks including art, starting at 1. Use those E numbers for edits. Never use J numbers as English addresses. Check a block's content before replacing it.
+
+## What improved the translation
+
+1. **Check the grammatical relationship before polishing.** In [Chapter 60](library/english/arc-07/559.md), 滅ぼさんとすれば makes the attempt itself costly. The original English conditioned the cost on failure. In the same exchange, 望んで conveys willingness. Check negatives, conditionals, reported speech, tense, and who acts on whom.
+2. **Follow the conversation beyond each quote.** Japanese often leaves the subject unsaid. WCT supplies speaker tags, sometimes incorrectly. In [Chapter 93](library/english/arc-07/598.md), the sentence following the retort identifies Kuna by her gesture. Read several lines on either side. Politeness, forms of address, and pronouns help. Weitz often uses オレ and Idra 私. Taritta tends to be more formal than Mizelda. These are clues, not absolute rules.
+3. **Respect deliberate ambiguity.** Keep `???` when the story withholds a name. Correct an existing named label when the evidence is strong. Flag uncertain cases with the episode ID and English paragraph number. Preserve viewpoint shifts and incomplete thoughts, especially across scene breaks.
+4. **Read for the intended effect.** In [Chapter 92](library/english/arc-07/597.md), そんな話聞いてもいないっちゃ became “I never friggin’ asked!” The old line claimed someone was absent. The reply now makes sense. Break up overloaded sentences, drop redundant scaffolding, and use concrete verbs. Preserve comic timing, verbal tics, deliberate repetition and fragments that carry emotion.
+5. **Check callbacks before standardizing names.** Japanese distinguishes チェシャ・トリム (Chesha Trim) from チシャ・ゴールド (Chisha Gold). The line recalled in [109](library/english/arc-07/614.md) quotes the earlier exchange in [107](library/english/arc-07/612.md). Match recurring wording when the Japanese repeats it. Be especially careful with Abel/Vincent, aliases, titles and names used at different points in time.
+6. **Keep the local conventions.** Preserve `Speaker: [dialogue]`, honorifics, WCT terminology, character-specific diction, emphasis, long dashes, silence and scene dividers. Keep art, media links, note markers, translation notes and credits intact. Check wordplay against footnotes. Leave a blank line between paragraphs. Preserve block order and count for reading progress and review. When a sentence spans blocks, compare the whole thought.
+
+## Delegation recipe
+
+The user requested chapter-by-chapter subagents for Arc 7. If the next request also authorizes delegation, **GPT-6.2 Sol at medium reasoning** worked well. A short blind trial against GPT-6.1 Terra on Chapter 60 found both caught the key meaning errors. Sol's cadence and phrasing were preferable in that sample. This was a small comparison, not a general benchmark. Six concurrent editors were available then. Check current availability.
+
+Assign one chapter per agent, with disjoint files. Maintain a ledger of episode ID, agent, last reviewed passage, completed checks and open questions. Refill slots as agents finish. An interrupted session can leave a partly edited chapter or an agent still writing. Check the actual files and active jobs before reassigning. A changed opening alone does not establish completion.
+
+### Prompt to adapt
+
+> Edit only library/english/ARC/ID.md. Compare each passage of the current draft with the same file under library/japanese and consult library/original for the WCT baseline. Read in manageable batches of roughly 60–85 paragraphs through the ending. Re-align at dialogue and scene breaks when passages drift. Correct mistranslations, omitted meaning, agency, logic and tense. Rewrite stiff prose into natural literary English while keeping character voices, established terminology, humor and intentional ambiguity. Avoid additions, abridgment and mechanical substitutions. Preserve Markdown structure, illustrations, links, notes, honorifics and speaker formatting. Flag doubtful attributions with local evidence. Make edits directly in your assigned file. Do not stage or commit. Report the episode ID, actual coverage, a specific source-based correction, any uncertainties and checks performed.
+
+## Verify the working copies
+
+`verify.py` audits source extraction against **original** English and Japanese. It does not evaluate the edited English. Run `git diff --check` and `git diff --cached --check`, then use this read-only check for the assigned range. Change the bounds for the next batch.
+
+```sh
+python3 - <<'PY'
+from lxml import html
+from reader import LIBRARY, catalog, render
+lo, hi = 559, 615
+rows = [r for r in catalog()['chapters'] if lo <= r['id'] <= hi and r.get('url')]
+assert rows, 'No English chapters in this range'
+for r in rows:
+    texts = [(LIBRARY / folder / r['file']).read_text() for folder in ('original', 'english')]
+    blocks = [t.rstrip('\n').split('\n\n') for t in texts]
+    assert len(blocks[0]) == len(blocks[1]) and all(p.strip() for p in blocks[1]), r['file']
+    for i, (a, b) in enumerate(zip(*blocks), 1):
+        if a.startswith(('![', '[![', '△', '▼', '※', '---')):
+            assert a == b, (r['file'], i)
+    docs = [html.fromstring('<div>' + render(t) + '</div>') for t in texts]
+    for query in ('.//img/@src', './/a/@href'):
+        assert docs[0].xpath(query) == docs[1].xpath(query), r['file']
+    if texts[0] == texts[1]:
+        print('Unchanged, confirm coverage', r['file'])
+print('Structure checked for', len(rows), 'English entries')
+PY
+```
+
+Review changed labels, large cuts, repeated words, dropped italics, stray asterisks, broken brackets and adjacent duplicates manually. Inspect the opening, middle and ending in the reader, and revisit every flagged passage against Japanese. A structural check cannot establish fidelity. Update the progress table and note any unfinished passages before handing off again.
