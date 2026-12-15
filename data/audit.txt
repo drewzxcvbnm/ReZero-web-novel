@@ -1,0 +1,285 @@
+en-7-001 498 56650 492 Baptism | …As soon as the plume of smoke cleared up, Ram felt a rare sense of 
+en-7-002 499 48081 393 Animal Tracking | Beatrice: [――Listen, Subaru, I suppose. From now on, you need to und
+en-7-003 500 35502 358 VS Rem | Subaru: [――Uwah, it’s just as I was told. What’s this? It’s not clea
+en-7-004 501 36397 463 A Brave Choice | Subaru: [Whoa!]
+en-7-005 502 40617 407 Being a Man is Tough | Subaru: [Wabuh――!]
+en-7-006 503 43849 532 A Land Faraway in the South | ???: [Hey, what’s the worst thing that’s happened to you as a travel
+en-7-007 504 40073 482 Being a Man Was Tough | Subaru: [Ouch.]
+en-7-008 505 65411 644 Name | ???: [Subaru, you sure are suuuch a busy bee, aren’t you?]
+en-7-009 506 52750 641 The Way of the Empire | A menace that consumed him, bit by bit. An anguish that seemed to tu
+en-7-010 507 39765 460 The People of Shudraq | Faced by that conceited and prideful smile flashing through his mask
+en-7-011 508 49707 595 Lifeblood Ritual | Subaru: [――So what’s this “Lifeblood Ritual”?]
+en-7-012 509 40713 589 The Vollachian Empire | ――He felt like something, something horrible was swirling around him
+en-7-013 510 37581 458 As a Mortal | ――Swaying, tottering, wobbling.
+en-7-014 512 34334 544 Unbridgeable Values | Subaru: [――――]
+en-7-015 513 31966 231 Those I Want to Protect | Deer: [――MUU!]
+en-7-016 514 49230 443 The Situation in the Empire | ――The Fortress City of Guaral.
+en-7-017 515 58772 323 Looming Evil | Subaru: [――――]
+en-7-018 516 55816 329 Battle in the Fortress City of Guaral | ――If he closed his eyes, Subaru could recall the scene in his mind.
+en-7-019 517 27492 263 A Vexing Reunion | ――The man remained motionless, sprawled out on top of the stiff soil
+en-7-020 518 57812 256 Emperor / Merchant / Natsuki Subaru | ――The fall of the Fortress City of Guaral, that was the next move in
+en-7-021 519 30688 257 Zikr Osman | ――Zikr Osman, General Second-Class of the Vollachian Empire, was kno
+en-7-022 520 35962 291 The Bloodless Siege Plan | ――Let us rewind the clock, to before the danseuse’s whirling dance a
+en-7-023 521 74075 776 Musician Natsumi Schwartz | Subaru: [――――]
+en-7-024 522 62628 776 Arrogance | ――As the beginning of the banquet approached, the tension increased.
+en-7-025 523 29939 751 A Reunion Akin to Scorching Blood | ――There was a girl of “crimson”*,* like a vivid, scorching flame, ri
+en-7-026 524 35403 772 A Dancing Roundtable Conference | Al: [――Oi, wait? Is anyone listening? I’m in serious trouble here!]
+en-7-027 525 36027 776 The Haves and the Have-Nots | ???: [If you’re alive, you’ll get a chance to clean off your disgrac
+en-7-028 526 34128 782 Victory Conditions | ――The news that the captured Arakiya had been taken sent a tremor th
+en-7-029 527 27303 764 To Each Their Stance | ――Securing the Nine Divine Generals; that was the victory condition 
+en-7-030 528 26410 736 Self-proclaimed Hero Natsuki Subaru | Mizelda’s expression was resolute as she declared that she would giv
+en-7-031 529 26030 875 A Talk Between Compatriots | Subaru’s eyes widened as a strong arm grabbed him by the shoulders, 
+en-7-032 530 32381 808 The Path Onwards | ???: [How much time does it take just to bring one foolish commoner 
+en-7-033 531 36944 789 Now, onto the Journey Towards the Demon City | ――He would use what he could, to reclaim the Imperial Throne of Voll
+en-7-034 532 54140 799 A Quarrel in the Carriage | The carriage moved slowly, but not to the extent of being idyllic, d
+en-7-035 533 31495 815 A Night for Talking | Medium: [The place where big bro and I were was a really bad place.]
+en-7-036 534 37450 745 Chaotic Demon City | Louis: [Aah! Uuh!]
+en-7-037 535 22128 743 The Lord of the Crimson Lapis Castle | ——Towering at the heart of the Demon City of Chaosflame, the Crimson
+en-7-038 536 38694 814 A Reward Eight Years in the Making | *——”Abel pisses me off”.*
+en-7-039 537 47802 748 Vicious | Taking a look outside through the large hole in the saloon wall, Kaf
+en-7-040 538 29152 753 Natchuki Subawu | Subaru: [————]
+en-7-041 539 38892 751 A Chat Over Tea | Subaru: [——Strategy meeting!]
+en-7-042 540 30976 752 Beast of Ambition | Olbart: [I’ve taken the liberty of makin’ tea for myself, does anyon
+en-7-043 541 41907 754 Hidden Behind Your Eyelids | ――That proposal spun by the hoarse voice greatly befuddled Subaru an
+en-7-044 542 29903 748 Shrinking Vision | ――The incomprehensible situation overwhelmed Natsuki Subaru’s small 
+en-7-045 543 35032 751 Konkon | ――Tiger at the front gate, wolf at the back gate. [1]
+en-7-046 544 26514 749 Childish Recklessness | Subaru: [The people of this city share the same power as Yorna…!?]
+en-7-047 545 29866 98 Unperishing ■■ | Louis: [――~hk.]
+en-7-048 546 33956 784 Purposes Entangling in the Demon City | Focusing on the sheepboy, Subaru’s eyes widened at Abel’s relentless
+en-7-049 547 35562 858 The Stars Aligned | Al: [Damn it! I can’t see them anywhere…!]
+en-7-050 548 37213 725 A “Hole” With a Great View | After parting ways with the shady Ubilk, they’d stopped at a couple 
+en-7-051 549 30352 737 The Demon City’s Mistress | A placid breeze bathed in light gently caressed Subaru’s bangs.
+en-7-052 550 29476 961 Love Can’t Be Bequeathed | ――By using the Soul Marriage Technique on the Castle, her Od was bei
+en-7-053 551 47178 844 What Lies Beyond the Eleventh Second | [![Animation](../../images/FNr3IjOVQAEWo-p.jpg)](../../images/FNr3Ij
+en-7-054 552 58110 903 The Utopia of Chaosflame | Subaru: [Uh, ugh, uhh… Hk.]
+en-7-055 553 42921 769 The Cacophony of the Demon City | ――At the heart of the Demon City of Chaosflame, the Crimson Lapis Ca
+en-7-056 554 25076 764 The Great Disaster | *TL Note: The wording here is not the same is used to refer to the G
+en-7-057 555 29575 770 I Can’t Live Wiser | ――He was within a bleak, dark space.
+en-7-058 557 41818 812 Those With No Place to Turn To | ――Taritta first began being tormented by nightmares related to a “co
+en-7-059 558 50013 797 Taritta Shudraq | ???: [Hey, Taritta. I was chosen to be a *Stargazer*, and I have a c
+en-7-060 559 43282 841 The Planting of a Tumultuous Seedling | Vincent: [――Yorna Mishigure must abdicate the Demon City in an attem
+en-7-061 560 31999 759 Covering the Blue Sky | ――The piercing blue sky cast a majestic gaze down on the activities 
+en-7-062 561 42920 796 The Cacophony of the Fortress City | ――Time goes back only a little further before the attack of the wing
+en-7-063 562 55404 863 The Flying Dragon Cataclysm | ――The moment he saw the little girl standing amidst the plume of smo
+en-7-064 563 39468 937 I Don’t Mind Being Called a Moron | ――Once she became unaware of Natsuki Subaru’s whereabouts, Emilia pa
+en-7-065 564 30131 781 Those Who Have No Place to Turn To | ――It was humiliating.
+en-7-066 565 58087 856 Flop O’Connell | Miles: [――Treasure your life, Flop. Self-sacrifice’s for morons.]
+en-7-067 566 43913 807 Welcome, to the Gladiator Island! | ――He felt like he had been left behind in a cold, dark place.
+en-7-068 567 26108 771 The Island’s Order | ――The reason he was here, and the Nine Divine Generals, both were un
+en-7-069 568 46019 802 Sparka | ――Let us rewind the clock a little.
+en-7-070 569 41336 1206 Magic Words | ——An abominable technique left behind by the Vicious Old Man, Olbart
+en-7-071 570 38786 1107 The School Food Fighter | ???: [Chaosflame has been destroyed by a big, a very big disaster. T
+en-7-072 571 49216 1143 Hiain Yatz | ――Life on Gladiator Island Ginunhive, was not that bad for Subaru.
+en-7-073 572 24210 1103 Hidden Behind the Molar | At first, when Old Man Null heard Subaru’s request, his mouth, with 
+en-7-074 573 40325 761 Guidance of the Sword Wolf | Gustav: [――Wait for a moment, Schwartz. Now, let me look over this u
+en-7-075 574 45292 899 Arriving from the Imperial Capital | ――It was hard to decide which should be considered the main event be
+en-7-076 575 36551 815 One Thing | ――The most important thing for him when asking Old Man Null for a “d
+en-7-077 576 37481 762 Water | ――The “curse rule” that supposedly did not exist, had been activated
+en-7-078 577 49609 865 Ludicrous Rumors | ——The sheet dangling from the office’s window had been insurance, in
+en-7-079 578 31925 748 Weitz Rogen | ――Weitz Rogen had never believed he could live or die honestly.
+en-7-080 579 34429 1065 Idra Missanga | The sound of footsteps, the sound of steadily approaching footsteps,
+en-7-081 580 77421 1172 I know | ――In that wretchedly hopeless scene, such a cheerful voice and smile
+en-7-082 581 34038 747 Chance Meetings at the Imperial Capital | It was while Rem was strolling through the mansion where she was hel
+en-7-083 582 41774 787 Twist of Fate | Otto: [――This is a report on the damage caused by the attack of the 
+en-7-084 583 49364 689 A Volatile Reunion | Breathing deeply, she ran as if flying, doing her best to not shake 
+en-7-085 584 28016 610 A Roar of Scarlet Laughter | ――Priscilla’s sudden appearance had brought forth a whirlwind throug
+en-7-086 585 30174 610 Iris and the King of Thorns | ――The complicated discussion in the large chamber was approaching a 
+en-7-087 586 32019 611 The Fierce Lady and the Clown | ――The Sacred Vollachian Empire, under the reign of its current emper
+en-7-088 587 25945 571 The Rebels’ Intent | Serena: [――Ultimately, subduing my person will keep the Dracroy doma
+en-7-089 588 24982 551 Warfare and Warzones | ――Steadily, the rebellion’s flames of war spread throughout the Voll
+en-7-090 589 29944 633 Tea Chamber | ――As the flames of rebellion spread throughout the Vollachian Empire
+en-7-091 590 36971 541 Fhrend | ???: [A rather gloomy atmosphere has spread within the mansion over 
+en-7-092 591 30001 686 The Five Bastions | ――The “Giant Eye” Izmail, was a valiant warrior of the Cyclops Tribe
+en-7-093 592 37426 573 Decisive Battle at the Bastion | The siege of the Imperial Capital Lupugana by the rebel army, for th
+en-7-094 593 40157 684 New Wind | ――The siege of the Imperial Capital of Lupugana had begun with a fie
+en-7-095 594 34763 622 Kafma Irulux | ――Even in the land of the Empire, where a wide variety of demi-human
+en-7-096 595 26655 605 The Cradle of Hell | ???: [――No doubt about it! In front, the first bastion is the Second
+en-7-097 596 18434 556 Racing Across the Battlefield | She took off her robe and stretched out her arms and legs that alway
+en-7-098 597 35464 750 Rekindling Old Ties | ――The air screamed, and the world slowed little by little.
+en-7-099 598 26211 656 The Stone Army | An arrow pierced the head that had no eyes, ears, or a nose, and the
+en-7-100 599 39472 810 Determination for the Sake of Whom | ――A roar, like distant thunder, shook Beatrice’s consciousness as sh
+en-7-101 600 54167 621 Enemies on all Bastions | At that moment, everyone on the battlefield caught sight of a being 
+en-7-102 601 34316 746 Painting with Deep Love | ――One of the Nine Divine Generals, the Steelman, Moguro Hagane.
+en-7-103 602 32160 654 Arriving from Beyond the West | ――Battles unfolded with the Imperial Capital of Lupugana as their st
+en-7-104 603 32710 653 The Pleiades Battalion | [![Animation](../../images/Flv7yAaXgAEu6td.jpg)](../../images/Flv7yA
+en-7-105 604 27418 697 Those Who Rule the Sky | ――The word “war cry” was appropriate.
+en-7-106 605 42326 760 A Myriad of Changes at the Bastions | ――The Cloud Dragon Mezoreia’s senility.
+en-7-107 606 20893 715 Love is a Flame | ――Among the battlefields that painted the struggle for the Imperial 
+en-7-108 607 29771 707 Wall of Resolve | ――Todd Fang did not consider himself to be particularly cautious or 
+en-7-109 608 23398 736 Countdown of the Stars | ――As tremors shook the world, as the sky split into white and red, a
+en-7-110 609 22476 693 Bastions in Chaos (Part One) | ――With that sound, the expression “Great Disaster”, Abel’s black eye
+en-7-111 610 32313 558 Bastions in Chaos (Part Two) | Pressing his fists to the ground, he stood up by overexerting his sh
+en-7-112 611 38955 739 Bastions in Chaos (Part Three) | When Berstetz Fondalfon made his return to the throne room, noticing
+en-7-113 612 84378 618 Chisha Gold | The oni mask did not obscure just how the man’s face stiffened as he
+en-7-114 613 32542 364 The Forthcoming Great Disaster | ――The final act of Chisha Gold, posing as the Emperor, was beyond co
+en-7-115 614 49005 445 Sword Wolf of the Empire | He was reminded of an aggravating affair.
+en-7-116 615 76256 550 Congratulatory Words | Digging into the ground powerfully with their bestial claws, they la
+en-8-001 617 26009 370 Change of Victory Conditions | ――The battle between the Imperial Forces and the rebels that had beg
+en-8-002 618 29864 339 Grudges | ――Beatrice was at a loss as to how to handle the little girl known a
+en-8-003 619 31102 302 Three Reasons | Jumping out from the entrance of the detached building, Subaru stood
+en-8-004 620 24526 320 Warrior’s Instinct | ――The “Giant Eye” Izmail, was a valiant warrior of the Cyclops Tribe
+en-8-005 621 43384 442 Forgiveness | Todd: [――They’ve only recently turned into zombies. Some of them wer
+en-8-006 622 32918 604 Won’t Beg for Forgiveness | As blood was gushing from his gouged shoulder and thigh, the rough b
+en-8-007 623 1271 192 Todd Fang | ――Todd Fang was a soldier of the Vollachian Empire, Private First-Cl
+en-8-008 624 25791 263 Future Prospects | ――When the Cloud Dragon flew into the Imperial Capital, leaving Made
+en-8-009 625 35430 450 Deciding to Love | ――Withdrawal from the Imperial Capital of Lupugana.
+en-8-010 626 41112 429 No One Can Be Alone | ――Fainting and sleeping, while both were the same disruption of cons
+en-8-011 627 38903 332 Shut the Hell Up | ???: [――Are you going to see him, Abel-san?]
+en-8-012 628 38055 299 Natsuki Subaru and Vincent Abellux | The moment he threw that punch, it was the moment he felt the most f
+en-8-013 629 44106 274 To Each Their Wounds | ???: [――You also came, Rem.]
+en-8-014 630 46080 401 The Kingdom and the Empire | ――Priscilla and Yorna had not returned.
+en-8-015 631 25442 233 Admiration | Speaking in a carefree tone, the beastman scratched his head, giving
+en-8-016 632 41523 369 The Undead Cataclysm | ――Pale skin drained of complexion, and golden irises housed in the c
+en-8-017 633 31247 379 A Magical Approach | As much as it was necessary, the certainty that this was an unpreced
+en-8-018 634 34382 319 Reunions Are But a Moment | Her long pink hair fluttering, a young girl clad in black floated in
+en-8-019 635 39504 366 Valga Cromwell’s Stratagem | The battle began forcibly with a salvo from the impatient Roswaal.
+en-8-020 636 41522 405 The Two Lights | ???: [――The identity of the enemy has become clear. The Witch’s fail
+en-8-021 637 27776 310 A Destiny Unavoidable | A thick air of liquor and an earthy scent hung over the tavern.
+en-8-022 638 46790 351 Want To Believe. Will Not Forgive. | ???: [――Village Chief-kun, may I have a moment?]
+en-8-023 639 34450 275 Louis | Truly, their relationship had been a peculiar one, Natsuki Subaru th
+en-8-024 640 41220 345 To Walk in the Light | ???: [――Spica, is it?]
+en-8-025 641 37754 290 The Wishes of Those Who Near Death | *――Your Excellency the Emperor, Vincent Vollachia.*
+en-8-026 642 44354 504 The Poison Princess | ――At the same time as when the open palm of Petra Leyte caused Natsu
+en-8-027 643 53780 533 Berstetz Fondalfon | Lamia: [Berstetz, I am entrusting this situation to you. Stand firm,
+en-8-028 644 36899 691 Siblings of the Empire | A premonition had emerged within him.
+en-8-029 645 21502 653 Did Not Want to Love | ――Standing atop a hill, the man gazed out toward the distant horizon
+en-8-030 646 34149 341 Bad News | ——The Fortified City of Garkla was a great city listed among the top
+en-8-031 647 34014 370 The Stone | ――The Stone, Muspel.
+en-8-032 648 31473 339 Selection of Members | ――A blitzkrieg operation to prevent the destruction of the Vollachia
+en-8-033 649 30056 171 Verdict on Love | ――Governor of the Gladiator Island Ginunhive, Gustav Morello.
+en-8-034 650 29212 417 Won’t Forgive You Until You Explain | ――The morning of departure for the Imperial Capital of Lupugana had 
+en-8-035 651 26364 330 Life-Threatening Work | ???: [Huh? What did you say?]
+en-8-036 652 30110 367 Undead Capital Lupugana | ――The Imperial Capital of Lupugana was occupied by the undead.
+en-8-037 653 32211 161 Time for Foreshadowing | With a sword in one hand and carrying baggage under his other arm, h
+en-8-038 654 31817 223 Rowan Segmunt | ――Rowan Segmunt was a Stargazer.
+en-8-039 655 31515 350 Laughter of the One Unbounded | ――Cecilus Segmunt was a Stargazer.
+en-8-040 656 23587 221 An Inconsequential Threat | ――Heinkel Astrea was not even a Stargazer.
+en-8-041 657 32707 411 Where Hell Resides | ――Groovy Gumlet had no interest in Stargazers.
+en-8-042 658 27037 338 The Grand Slave | ――Priscilla Barielle did not despise Stargazers.
+en-8-043 659 36131 597 To Each Their Long-Cherished Desires | ――Aldebaran knew of what Stargazers were.
+en-8-044 660 40316 480 Ubilk | ――As we all know, Ubilk was a Stargazer.
+en-8-045 661 33372 478 How to Respond to Faith | As all the muscles in his body throbbed, his canines were sharpened 
+en-8-046 662 25252 165 How to Fell the Stars | ――Thus, time returned to the same time as when a battlefield was for
+en-8-047 663 22743 424 The Taste of the Wind | ——Projected within a shimmering blue jewel, was a scene of glimmerin
+en-8-048 664 32092 296 Tanza | ――This was a complex feeling, but just like Natsuki Schwartz, Tanza 
+en-8-049 665 24518 274 The Curse of Thorns | ――The name Eugard Vollachia, Emperor of the Briar, was known not jus
+en-8-050 666 23975 410 The King of Thorns | ——As the one known as the Admirer, Halibel made full use of his titl
+en-8-051 667 36804 314 Eugard Vollachia | ――Eugard Vollachia was a King who had been forced into solitude.
+en-8-052 668 31177 225 Tennozan | ――Through the strategy devised by Natsuki Subaru, the Rescue the Vol
+en-8-053 669 26413 161 Medium O’Connell | ???: [――Such unskillful command.]
+en-8-054 670 57373 170 The Magical Sharpshooter | ――Roswaal L. Mathers was the premier magician in the Kingdom, and in
+en-8-055 671 37566 322 Soumatou | ――Before he could even notice it, Garfiel Tinzel found himself sitti
+en-8-056 672 57444 314 Madelyn Eschart | ――Madelyn Eschart, was the youngest dragonkin in existence.
+en-8-057 673 28398 294 Arakiya | ――Without being told by anyone. Arakiya swallowed it down.
+en-8-058 674 67926 378 Cecilus Segmunt | ――Cecilus Segmunt was a Stargazer.
+en-8-059 675 36024 241 Proof of Existence | ――Going behind a guard who was keeping watch, he struck the pressure
+en-8-060 678 78656 324 Sphinx | ――Sphinx was a failed result of the Witch of Greed’s research into i
+en-8-061 679 13482 152 Witch | The Crystal Palace of the Imperial Capital of Lupugana, in the place
+en-8-062 680 33004 336 Palladio Manesque | ――Palladio Manesque, one of the Princes who had competed with the Se
+en-8-063 681 27083 349 The Power of Love | ――The entirety of her body burst into flames, reducing the Witch to 
+en-8-064 682 25972 302 Upon These Lips, I Savor This Miracle | The moment he basked in the upward slice of the blade, for the first
+en-8-065 683 33869 202 Parent and Child of the Empire | ――The person known as Rowan Segmunt, was a man completely unfit to b
+en-8-066 684 47171 323 Starfall Upon the Imperial Capital | ――Through transformation of the soul, the vessel was reconstructed i
+en-8-067 685 30252 337 The Magic Crystal Cannon | ――Rewinding time to before Cecilus Segmunt slayed the star.
+en-8-068 686 34579 287 The Cards in One’s Hand | ――By taking in the Stone, Muspel, Arakiya had ended up placing her s
+en-8-069 687 33112 301 The Man I Fell For | ――Upon being called the “Witch of Envy”, Emilia widened her eyes in 
+en-8-070 688 21892 268 I Forgive You | As gauntlets of silver rang out, the torso and cranium of the undead
+en-8-071 689 25745 282 The Final Stratagem | ――The blast spread out, blowing away the thick swirling clouds from 
+en-8-072 690 35559 394 Heroic Reveries | ――Let us assert one thing here.
+en-8-073 691 27321 282 The Sun Princess | ???: [――I have use for you. You shall serve me well, in order to gra
+en-8-074 692 33226 365 Fated Foes | ――It was a feeling similar to that of being buried from the neck dow
+en-8-075 693 46664 376 Love | ――What was necessary, was to take hold of that which was formless.
+en-8-076 694 65736 366 Priscilla Barielle | ――The Great Disaster averted, the Sacred Vollachian Empire had at la
+en-9-001 695 28681 359 O Prayers, Be As Clouds | ――The final hours were calm, and had passed surprisingly quietly.
+en-9-002 696 27197 328 Will Not Play the Villain | ???: [Kakakakka! Never would’ve thought a fella like me’d die not on
+en-9-003 697 30159 270 To Each Their Mourning of You | ???: [And so, my little sister will become His Excellency the Empero
+en-9-004 698 32150 244 Dunderhead | ???: [――Madelyn?]
+en-9-005 699 41500 279 Nine Hundred and Thirty-One Hits | ――An unusual atmosphere enveloped the rooftop of the great fortress,
+en-9-006 700 40175 214 Departure | ――With those blue eyes, they came to witness numerous choices.
+en-9-007 701 21467 327 Katya Aurélie | ――The defeat of the Witch, Sphinx, at the Imperial Capital of Lupuga
+en-9-008 702 22057 291 Reunion at Sand Wind | ――Nearly three months had passed as of Subaru’s last stop in Mirula,
+en-9-009 703 27196 348 How to Regret | ???: [I hea~rd. That blue-haired Onee-san woke up, didn’t she~? Onii
+en-9-010 704 34483 375 High-Efficiency Sorcerous Induction Door | ???: [――I am glad you have returned safely. Relief.]
+en-9-011 705 35141 352 Limit of Three Days | ――The Great Library Pleiádes.
+en-9-012 706 43900 352 You Are No Longer Among Us | ???: [I know everyone is worried, but I think they’re acting a littl
+en-9-013 707 60042 603 Starlight Beyond the Realm of a Billion | ???: [――Expand territory, matrix redefinition.]
+en-9-014 708 16368 290 The One Most Loved and the One Most Unloved | ――Two-hundred and eighty-nine.
+en-9-015 709 51965 476 The Strongest | ???: [――――]
+en-9-016 710 35313 389 The Defeated | ???: [――Your old man’s been captured by an accomplice of mine.]
+en-9-017 711 38454 424 The Complicit | ――The first feeling of “that”, was something akin to having a nightm
+en-9-018 712 34678 357 Please, Don’t Forgive Me | ――A white table and a parasol were placed atop a small hill of lush,
+en-9-019 713 35339 363 A Hundred Times More Troublesome | ――They recounted their lonely struggles, their days of ineradicable 
+en-9-020 714 40931 367 Scuffle in the Shadows | ???: [――I love you.]
+en-9-021 715 46805 346 How to Use a Life | A streak of light pierced the pitch-blackness, and a flicker of hope
+en-9-022 716 67383 477 Valga Cromwell | Aldebaran: [――Expand territory, matrix redefinition.]
+en-9-023 717 40112 330 How to End a Battle | ――When first hearing Rom-jii’s plans, she’d had some reservations.
+en-9-024 718 44617 397 The Gang’s All Here | ――By the time Rom-jii had woken up, several hours had already passed
+en-9-025 720 57211 438 The Enemy of Mankind | ――Return by Death.
+en-9-026 721 35600 431 Emilia was Enraged | Emilia: [Right now, I’m reaaally angry, so I won’t be holding back e
+en-9-027 722 33508 418 Sword Demon VS Crimson Sakura | An intense aura of swordsmanship hung over the chamber, and it was n
+en-9-028 723 43046 312 Words of a Child | With a cross-shaped swing, the twin swords carved a decisive wound i
+en-9-029 724 28071 371 A Stanza of Legend | ――Indubitably, that had been a stanza of a battle that would go on t
+en-9-030 725 13791 150 Foot of the Table | ――Tempestuous wind and land, collisions of preeminent power, as if b
+en-9-031 726 29587 176 Plan B | ???: [――When you talk to me, look at me properly!!]
+en-9-032 727 38659 411 One-Hundred Percent Effort | ――Its visibility accompanied by a thundering clangor of the skies te
+en-9-033 728 37217 275 The Man Named Clind | ――While Aldebaran’s party was being relentlessly pursued by powerful
+en-9-034 729 24812 214 The Girl Named Petra Leyte | Petra: [――Possibility, as compensation.]
+en-9-035 730 38249 328 Attraction | Clind’s Teleportation―― which he described as Compression, was somet
+en-9-036 731 50721 471 The Awakening Star | ――When Rem returned to the Roswaal Manor, she was unable to regain a
+en-9-037 732 33376 281 Problem | ???: [I’m sorry, I’ve caused you so much trouble…]
+en-9-038 733 33906 296 Mindset | ???: [――Subaru-sama and Beatrice-sama have fallen into the hands of 
+en-9-039 734 39131 386 Scorched by the Sun | ???: [――In other words, if this was not a gold coin, but a full-powe
+en-9-040 735 32904 178 The Final Line | *Yae: [――Al-sama, how about you quit yearning for the sun?]*
+en-9-041 736 32754 386 Flash Remnade | ――Having fallen victim to Roy Alphard of Gluttony, Otto Suwen was fo
+en-9-042 737 23702 291 Apprise the Usurper | *――God, Buddha, Od Lagna. For as long as I live, I hereby vow to nev
+en-9-043 738 38391 339 What Effort Doth Shatter the Heart | *――God, Buddha, Od Lagna. For as long as I live, I hereby vow to nev
+en-9-044 739 26383 413 True Name | *――God, Buddha, Od Lagna. For as long as I live, I hereby vow to nev
+en-9-045 740 31255 236 Collusion Beneath the Water’s Surface | *――God, Buddha, Od Lagna. For as long as I live, I hereby vow to nev
+en-9-046 741 37623 238 Clash of the Suprarational | *――God, Buddha, Od Lagna. For as long as I live, I hereby vow to nev
+en-9-047 742 49621 472 The Witch of Tristitia | *――God, Buddha, Od Lagna. For as long as I live, I hereby vow to nev
+en-9-048 743 24055 313  “Voice”  | *――When I opened my eyes, I realized I had no idea who I was whatsoe
+en-9-049 744 43021 379 The Ultimate Lifeform | ???: [――Roswaal and Clind-san say they can do it. So, why not let th
+en-9-050 745 34647 57 Magician | ――Fulminations of purple lightning cavorted, and amidst the sky of t
+en-9-051 746 46325 401 Decisive Battle on the Ice | The hexacolor radiance that had pierced heaven and earth, gradually 
+en-9-052 747 63768 431 Yae Tenzen | ――A *shinobi* must never give their heart to anything.
+en-9-053 748 46664 285 Aldebaran Ⅰ | Witch: [――There is nobody who can defeat you, you whom I created.]
+en-9-054 749 41494 307 Aldebaran Ⅱ | Aldebaran: [――Sorry for rehashing the same punchline, but it’s the r
+en-9-055 750 42706 288 『Warlock』VS『Witch』 | ???: [――Just like you, I am a complete failure of a girl.]
+en-9-056 751 35058 330 Aggressor of the Territory | ――Aldebaran’s Territory was an Authority linked to a Witch Factor.
+en-9-057 752 73862 647 Petra Leyte | ――Petra Leyte was a country girl born in Arlam Village, a village in
+en-9-058 753 30669 217 Final Act of Servitude | ――The reason why Ferris assisted the Aldebusters was, of course, non
+en-9-059 754 37663 487 The Sound of Chains | ???: [Rigel. ――Natsuki Rigel!!]
+en-9-060 755 27476 341 ――No. | ――I love you.
+en-9-061 756 11565 295 Cheer | ――Right from the very beginning, there was only ever one ending that
+en-9-062 757 45978 557 Reweave | While looking at the servants of the Barielle Residence work from af
+en-10-001 758 34717 225 Friends | ???: [――Well ain’t that just like that princess? She stuck to doing 
+en-10-002 759 34542 370 Sacrament of the Church | ――There once was a wonderful young man by the name of Fourier Luguni
+en-10-003 760 36530 365 An Omen of Light | ――Whenever Felt set foot into the Royal Castle, she would always end
+en-10-004 761 27704 141 You’re Welcome | ???: [The invention of a Magic Stone engine, as opposed to a steam e
+en-10-005 762 32815 354 The Details of a Detour | ――During the time Reinhard served as their method of transport, Suba
+en-10-006 763 39292 222 Instantaneous Water Heater | Pandemonium arose within the Prison Tower for a moment, people with 
+en-10-007 764 44471 179 My Friend | ???: [Are you okay? Do you think you can handle it?]
+en-10-008 765 22415 155 ――Why? | *――When I discovered that flower bud, yet to blossom, in that courty
+en-10-009 766 44077 190 The Consequences of a Choice | ???: [――We cannot thank you enough for your continued concern for ou
+en-10-010 767 42173 394 Crybaby | ――Felix Argyle.
+en-10-011 768 48680 136 Faith Embedded | ???: [So in the end, Captain, you’re tellin’ me that even when looki
+en-10-012 769 38543 347 The Reason the Dragon Gem Shines | ???: [Don’t you think that Sakura and Tiga are just heartless? If I’
+en-10-013 770 28030 238 Groan | ――Clear skies graced the day since the early morning, as if it were 
+en-10-014 772 36139 289 Mustn’t Stain with Blood | ――Within the Noble District of the Royal Capital of Lugunica, the re
+en-10-015 773 30705 246 Traitors | ――Dragon’s Eye.
+en-10-016 774 33538 295 Together Unto Hell | ――When the unfurling hellflame engulfed Natsuki Subaru, Beatrice had
+en-10-017 775 41417 293 Foul Play | ???: [Subaru is――]
+en-10-018 776 56460 355 To Ashes | ――Not good.
+en-10-019 777 50062 420 The Dream I Saw | ――The moment that existence descended upon the street, breath came t
+en-10-020 778 37396 291 An Enemy Far Too Great | ――Just how much time had passed since they had started running?
+en-10-021 779 42492 246 Sheep in the Mirror, Dog in the Mask | ――Red.
+en-10-022 780 40257 317 Six Tongues | ――A peril unprecedented for the Kingdom of Lugunica, a crisis of the
+en-10-023 781 51536 223 Groundwork and Rejection | ――At the same time that Natsuki Subaru learned of the dreadnought cr
+en-10-024 782 43747 267 Search for the Best Course of Action | ――No matter how many times he gazed up at it, the Royal Castle of Lu
+en-10-025 783 41092 229 The Best Person | Having leapt out of the window, Natsuki Subaru dashed behind the car
+en-10-026 784 28786 175 With Love, I Long To See You Smile Again | ――He had imagined that the time to pay off his accrued debts would h
+en-10-027 785 62914 0 A Word of Congratulations | ――From the very outset of when he had been appointed as Filóre’s Kni
+en-10-028 786 41083 83 The Sun Doth Not Rise in the West | Filóre: [――How could we pull off a successful breakout from the Cast
+en-10-029 787 40655 219 What Now | ――The Sword Saint.
+en-10-030 788 25295 73 Brothers and Sisters | ――It was a room without windows.
+en-10-031 789 45628 85 Gray Star Mission | ――Everything had been proceeding smoothly.

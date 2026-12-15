@@ -1,0 +1,2439 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US" prefix="og: https://ogp.me/ns#" class="boxed">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="profile" href="https://gmpg.org/xfn/11">
+<link rel="pingback" href="https://witchculttranslation.com/xmlrpc.php">
+<meta name="color-scheme" content="light dark">
+<script>
+(function () {
+	var root = document.documentElement, stored = null;
+	try { stored = localStorage.getItem('dm'); } catch (e) {}
+	var system = true && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
+	var dark = stored === 'y' || (stored !== 'n' && system);
+	root.setAttribute('data-theme', dark ? 'dark' : 'light');
+	root.classList.toggle('darkmode', dark);
+	if (!true) { root.setAttribute('data-scheme-light-default', ''); }
+}());
+</script>
+	<title>Arc 8, Chapter 49 – “The King of Thorns” | Witch Cult Translations</title>
+
+		<!-- All in One SEO 5.0.6.2 - aioseo.com -->
+	<meta name="robots" content="max-image-preview:large" />
+	<meta name="author" content="admin"/>
+	<meta name="msvalidate.01" content="A5601DCD964E769F55970C0472E6D66D" />
+	<link rel="canonical" href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/" />
+		<meta name="generator" content="All in One SEO (AIOSEO) 5.0.6.2" />
+		<meta property="og:locale" content="en_US" />
+		<meta property="og:site_name" content="Witch Cult Translations | If you enjoyed the Re: Zero Anime, we&#039;re creating free Re: Zero Fan Translations of the unlicensed Web Novel!" />
+		<meta property="og:type" content="article" />
+		<meta property="og:title" content="Arc 8, Chapter 49 – “The King of Thorns” | Witch Cult Translations" />
+		<meta property="og:url" content="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/" />
+		<meta property="article:published_time" content="2024-02-02T22:08:27+00:00" />
+		<meta property="article:modified_time" content="2024-07-24T22:20:54+00:00" />
+		<meta name="twitter:card" content="summary" />
+		<meta name="twitter:title" content="Arc 8, Chapter 49 – “The King of Thorns” | Witch Cult Translations" />
+		<script type="application/ld+json" class="aioseo-schema">
+			{"@context":"https:\/\/schema.org","@graph":[{"@type":"Article","@id":"https:\/\/witchculttranslation.com\/2024\/02\/02\/arc-8-chapter-49-the-king-of-thorns\/#article","name":"Arc 8, Chapter 49 \u2013 \u201cThe King of Thorns\u201d | Witch Cult Translations","headline":"Arc 8, Chapter 49 \u2013 \u201cThe King of Thorns\u201d","author":{"@id":"##author"},"publisher":{"@id":"https:\/\/witchculttranslation.com\/#organization"},"image":{"@type":"ImageObject","url":"https:\/\/witchculttranslation.com\/wp-content\/uploads\/2024\/01\/8_48.jpg","@id":"https:\/\/witchculttranslation.com\/2024\/02\/02\/arc-8-chapter-49-the-king-of-thorns\/#articleImage"},"datePublished":"2024-02-02T22:08:27+00:00","dateModified":"2024-07-24T22:20:54+00:00","inLanguage":"en-US","commentCount":42,"mainEntityOfPage":{"@id":"https:\/\/witchculttranslation.com\/2024\/02\/02\/arc-8-chapter-49-the-king-of-thorns\/#webpage"},"isPartOf":{"@id":"https:\/\/witchculttranslation.com\/2024\/02\/02\/arc-8-chapter-49-the-king-of-thorns\/#webpage"},"articleSection":"Arc 8, Edited Machine Translation"},{"@type":"BreadcrumbList","@id":"https:\/\/witchculttranslation.com\/2024\/02\/02\/arc-8-chapter-49-the-king-of-thorns\/#breadcrumblist","itemListElement":[{"@type":"ListItem","@id":"https:\/\/witchculttranslation.com\/#listItem","position":1,"name":"Home","item":"https:\/\/witchculttranslation.com\/","nextItem":{"@type":"ListItem","@id":"https:\/\/witchculttranslation.com\/category\/edited-machine-translation\/#listItem","name":"Edited Machine Translation"}},{"@type":"ListItem","@id":"https:\/\/witchculttranslation.com\/category\/edited-machine-translation\/#listItem","position":2,"name":"Edited Machine Translation","item":"https:\/\/witchculttranslation.com\/category\/edited-machine-translation\/","nextItem":{"@type":"ListItem","@id":"https:\/\/witchculttranslation.com\/2024\/02\/02\/arc-8-chapter-49-the-king-of-thorns\/#listItem","name":"Arc 8, Chapter 49 \u2013 \u201cThe King of Thorns\u201d"},"previousItem":{"@type":"ListItem","@id":"https:\/\/witchculttranslation.com\/#listItem","name":"Home"}},{"@type":"ListItem","@id":"https:\/\/witchculttranslation.com\/2024\/02\/02\/arc-8-chapter-49-the-king-of-thorns\/#listItem","position":3,"name":"Arc 8, Chapter 49 \u2013 \u201cThe King of Thorns\u201d","previousItem":{"@type":"ListItem","@id":"https:\/\/witchculttranslation.com\/category\/edited-machine-translation\/#listItem","name":"Edited Machine Translation"}}]},{"@type":"Organization","@id":"https:\/\/witchculttranslation.com\/#organization","name":"Witch Cult Translations","description":"If you enjoyed the Re: Zero Anime, we're creating free Re: Zero Fan Translations of the unlicensed Web Novel!","url":"https:\/\/witchculttranslation.com\/"},{"@type":"Person","@id":"##author","url":"#","name":"admin","image":{"@type":"ImageObject","@id":"https:\/\/witchculttranslation.com\/2024\/02\/02\/arc-8-chapter-49-the-king-of-thorns\/#authorImage","url":"https:\/\/secure.gravatar.com\/avatar\/11f2ae3c9cbda0c305e11fc96c08e37b029d89dd920ab583451d6791c486c0db?s=96&d=mm&r=g","width":96,"height":96,"caption":"admin"}},{"@type":"WebPage","@id":"https:\/\/witchculttranslation.com\/2024\/02\/02\/arc-8-chapter-49-the-king-of-thorns\/#webpage","url":"https:\/\/witchculttranslation.com\/2024\/02\/02\/arc-8-chapter-49-the-king-of-thorns\/","name":"Arc 8, Chapter 49 \u2013 \u201cThe King of Thorns\u201d | Witch Cult Translations","inLanguage":"en-US","isPartOf":{"@id":"https:\/\/witchculttranslation.com\/#website"},"breadcrumb":{"@id":"https:\/\/witchculttranslation.com\/2024\/02\/02\/arc-8-chapter-49-the-king-of-thorns\/#breadcrumblist"},"author":{"@id":"##author"},"creator":{"@id":"##author"},"datePublished":"2024-02-02T22:08:27+00:00","dateModified":"2024-07-24T22:20:54+00:00"},{"@type":"WebSite","@id":"https:\/\/witchculttranslation.com\/#website","url":"https:\/\/witchculttranslation.com\/","name":"Witch Cult Translations","description":"If you enjoyed the Re: Zero Anime, we're creating free Re: Zero Fan Translations of the unlicensed Web Novel!","inLanguage":"en-US","publisher":{"@id":"https:\/\/witchculttranslation.com\/#organization"}}]}
+		</script>
+		<!-- All in One SEO -->
+
+<noscript><style>:root:not([data-reader-ready]) #page a > .reader-spoiler{background:none!important;color:inherit!important;user-select:auto!important}</style></noscript>
+<script>window.PlacidReaderSchema={"storageKey":"placid_reader_prefs","param":"reader-options","typography":["size","font","leading","spacing","tracking","align"],"settings":{"size":{"default":"default","values":["small","default","large","xlarge","xxlarge"]},"font":{"default":"default","values":["default","serif","open-sans","atkinson","dyslexic","montserrat","monospace"]},"leading":{"default":"default","values":["snug","default","relaxed","loose"]},"spacing":{"default":"default","values":["compact","default","roomy"]},"tracking":{"default":"default","values":["default","wide"]},"align":{"default":"default","values":["default","left","justify"]},"images":{"default":"show","values":["show","first","all"]},"titles":{"default":false}},"presets":{"default":[],"comfortable":{"size":"large","leading":"relaxed","spacing":"roomy","align":"left"},"large-print":{"size":"xxlarge","font":"atkinson","leading":"relaxed","spacing":"roomy","align":"left"},"dyslexia":{"size":"large","font":"dyslexic","leading":"loose","spacing":"roomy","tracking":"wide","align":"left"},"compact":{"size":"small","leading":"snug","spacing":"compact"}},"legacy":{"prefsKey":"wp_text_preferences","titlesKey":"title_hide_switch_switch1"}};</script>
+<script>
+	/**
+ * Reader preferences: the model.
+ *
+ * Printed inline in <head> by inc/reader-options.php so the stored preferences
+ * are on <html> before first paint. assets/js/reader-options.js (the panel)
+ * builds on the PlacidReader API defined here.
+ *
+ * Expects window.PlacidReaderSchema (generated from placid_reader_schema()).
+ * Plain ES5 on purpose: it must run, unmodified, in any browser that can show
+ * the page.
+ */
+window.PlacidReader = (function (schema) {
+	'use strict';
+
+	var root = document.documentElement;
+	var settings = schema.settings;
+	var keys = Object.keys(settings);
+	var EVENT = 'placid:reader-change';
+	var state;
+
+	function defaults() {
+		var out = {};
+		keys.forEach(function (k) { out[k] = settings[k].default; });
+		return out;
+	}
+
+	function isValid(key, value) {
+		var setting = settings[key];
+		return setting.values ? setting.values.indexOf(value) !== -1 : typeof value === 'boolean';
+	}
+
+	// Keep only known keys with allowed values; everything else falls back to the default.
+	function sanitize(input) {
+		var out = defaults();
+		if (input && typeof input === 'object') {
+			keys.forEach(function (k) {
+				if (isValid(k, input[k])) { out[k] = input[k]; }
+			});
+		}
+		return out;
+	}
+
+	function readJSON(key) {
+		try {
+			var raw = localStorage.getItem(key);
+			return raw ? JSON.parse(raw) : null;
+		} catch (e) {
+			return null;
+		}
+	}
+
+	// What the retired Code Snippets stored (read only, never written back).
+	function readLegacy() {
+		var out = {};
+		var old = readJSON(schema.legacy.prefsKey);
+		if (old && typeof old === 'object') {
+			if (old.fontSize) { out.size = old.fontSize; }
+			if (old.fontFamily) { out.font = old.fontFamily === 'openSans' ? 'open-sans' : old.fontFamily; }
+			if (old.imageMode) { out.images = { 'blur-first': 'first', 'blur-all': 'all' }[old.imageMode] || 'show'; }
+		}
+		try {
+			if (localStorage.getItem(schema.legacy.titlesKey) === 'true') { out.titles = true; }
+		} catch (e) {}
+		return out;
+	}
+
+	function load() {
+		var stored = readJSON(schema.storageKey);
+		return sanitize(stored || readLegacy());
+	}
+
+	// Only non-default values become attributes, so the default page is the theme untouched.
+	function apply(prefs) {
+		keys.forEach(function (k) {
+			var attr = 'data-reader-' + k;
+			var value = prefs[k];
+			var on = value !== settings[k].default;
+			if (typeof value === 'boolean') { value = 'hidden'; }
+			if (on) { root.setAttribute(attr, value); } else { root.removeAttribute(attr); }
+		});
+		// Recent Posts titles stay masked until this is set (see reader-options.css).
+		root.setAttribute('data-reader-ready', '');
+	}
+
+	function persist(prefs) {
+		var out = { v: 2 };
+		keys.forEach(function (k) {
+			if (prefs[k] !== settings[k].default) { out[k] = prefs[k]; }
+		});
+		try { localStorage.setItem(schema.storageKey, JSON.stringify(out)); } catch (e) {}
+	}
+
+	function emit() {
+		document.dispatchEvent(new CustomEvent(EVENT, { detail: get() }));
+	}
+
+	function get() {
+		return sanitize(state);
+	}
+
+	function set(patch) {
+		state = sanitize(Object.assign({}, state, patch));
+		persist(state);
+		apply(state);
+		emit();
+	}
+
+	// A preset replaces every typography setting; images, titles and theme are untouched.
+	function presetValues(name) {
+		var base = defaults();
+		var out = {};
+		schema.typography.forEach(function (k) { out[k] = base[k]; });
+		return Object.assign(out, schema.presets[name] || {});
+	}
+
+	function applyPreset(name) {
+		if (schema.presets[name]) { set(presetValues(name)); }
+	}
+
+	// The preset the current typography equals, or "custom".
+	function matchPreset(prefs) {
+		prefs = prefs || state;
+		return Object.keys(schema.presets).filter(function (name) {
+			var want = presetValues(name);
+			return schema.typography.every(function (k) { return prefs[k] === want[k]; });
+		})[0] || 'custom';
+	}
+
+	function reset() {
+		try {
+			localStorage.removeItem(schema.legacy.prefsKey);
+			localStorage.removeItem(schema.legacy.titlesKey);
+		} catch (e) {}
+		set(defaults());
+	}
+
+	state = load();
+	apply(state);
+
+	// Another tab changed something.
+	window.addEventListener('storage', function (e) {
+		if (e.key === schema.storageKey) {
+			state = load();
+			apply(state);
+			emit();
+		}
+	});
+
+	return {
+		schema: schema,
+		event: EVENT,
+		get: get,
+		set: set,
+		reset: reset,
+		applyPreset: applyPreset,
+		matchPreset: matchPreset
+	};
+}(window.PlacidReaderSchema));
+</script>
+	<script>
+/**
+ * Image fade-in, step 1 of 2 (inlined in <head>, see inc/image-fade.php).
+ *
+ * Flags the page as fade-capable and marks every image as loaded (or failed)
+ * the moment the browser says so. `load` and `error` don't bubble, so the
+ * listener sits on the capture phase of the document; it exists before any
+ * image does, which also covers cached images that finish instantly.
+ * Without JS the flag never appears and the CSS leaves images visible.
+ */
+( function () {
+	'use strict';
+	var root = document.documentElement;
+	root.classList.add( 'img-fade' );
+	function done( e ) {
+		if ( e.target && e.target.tagName === 'IMG' ) {
+			e.target.classList.add( 'is-loaded' );
+		}
+	}
+	document.addEventListener( 'load', done, true );
+	document.addEventListener( 'error', done, true );
+}() );
+</script>
+<link rel='dns-prefetch' href='//use.fontawesome.com' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel='preconnect' href='https://fonts.googleapis.com' />
+<link href='https://fonts.gstatic.com' crossorigin='anonymous' rel='preconnect' />
+<link rel="alternate" type="application/rss+xml" title="Witch Cult Translations &raquo; Feed" href="https://witchculttranslation.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Witch Cult Translations &raquo; Comments Feed" href="https://witchculttranslation.com/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Witch Cult Translations &raquo; Arc 8, Chapter 49 – “The King of Thorns” Comments Feed" href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://witchculttranslation.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwitchculttranslation.com%2F2024%2F02%2F02%2Farc-8-chapter-49-the-king-of-thorns%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://witchculttranslation.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwitchculttranslation.com%2F2024%2F02%2F02%2Farc-8-chapter-49-the-king-of-thorns%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-color--rgb:56,88,233;--wp-admin-theme-color-darker-10:#2145e6;--wp-admin-theme-color-darker-10--rgb:33.0384615385,68.7307692308,230.4615384615;--wp-admin-theme-color-darker-20:#183ad6;--wp-admin-theme-color-darker-20--rgb:23.6923076923,58.1538461538,214.3076923077;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}body.admin-color-fresh{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){body.admin-color-fresh{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}:root .has-inline-color,:root .has-link-color a,:root .has-text-color{-webkit-text-fill-color:currentColor}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+
+<link rel='stylesheet' id='metaslider-blocks-editor-css-css' href='https://witchculttranslation.com/wp-content/plugins/ml-slider/admin/assets/dist/css/editor-block.css?x97367&amp;ver=3.114.0' media='all' property='stylesheet' />
+<style id="font-awesome-svg-styles-default-inline-css">
+.svg-inline--fa {
+  display: inline-block;
+  height: 1em;
+  overflow: visible;
+  vertical-align: -.125em;
+}
+/*# sourceURL=font-awesome-svg-styles-default-inline-css */
+</style>
+<link rel='stylesheet' id='font-awesome-svg-styles-css' href='https://witchculttranslation.com/wp-content/uploads/font-awesome/v5.15.4/css/svg-with-js.css?x97367' media='all' />
+<style id="font-awesome-svg-styles-inline-css">
+   .wp-block-font-awesome-icon svg::before,
+   .wp-rich-text-font-awesome-icon svg::before {content: unset;}
+/*# sourceURL=font-awesome-svg-styles-inline-css */
+</style>
+<link rel='stylesheet' id='font-awesome-official-css' href='https://use.fontawesome.com/releases/v5.15.4/css/all.css' media='all' integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous" />
+<link rel='stylesheet' id='font-awesome-official-v4shim-css' href='https://use.fontawesome.com/releases/v5.15.4/css/v4-shims.css' media='all' integrity="sha384-Vq76wejb3QJM4nDatBa5rUOve+9gkegsjCebvV/9fvXlGWo4HCMR4cJZjjcF6Viv" crossorigin="anonymous" />
+<style id="font-awesome-official-v4shim-inline-css">
+@font-face {
+font-family: "FontAwesome";
+font-display: block;
+src: url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.eot"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.eot?#iefix") format("embedded-opentype"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.woff2") format("woff2"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.woff") format("woff"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.ttf") format("truetype"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.svg#fontawesome") format("svg");
+}
+
+@font-face {
+font-family: "FontAwesome";
+font-display: block;
+src: url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.eot"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.eot?#iefix") format("embedded-opentype"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.woff2") format("woff2"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.woff") format("woff"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.ttf") format("truetype"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.svg#fontawesome") format("svg");
+}
+
+@font-face {
+font-family: "FontAwesome";
+font-display: block;
+src: url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.eot"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.eot?#iefix") format("embedded-opentype"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.woff2") format("woff2"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.woff") format("woff"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.ttf") format("truetype"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.svg#fontawesome") format("svg");
+unicode-range: U+F004-F005,U+F007,U+F017,U+F022,U+F024,U+F02E,U+F03E,U+F044,U+F057-F059,U+F06E,U+F070,U+F075,U+F07B-F07C,U+F080,U+F086,U+F089,U+F094,U+F09D,U+F0A0,U+F0A4-F0A7,U+F0C5,U+F0C7-F0C8,U+F0E0,U+F0EB,U+F0F3,U+F0F8,U+F0FE,U+F111,U+F118-F11A,U+F11C,U+F133,U+F144,U+F146,U+F14A,U+F14D-F14E,U+F150-F152,U+F15B-F15C,U+F164-F165,U+F185-F186,U+F191-F192,U+F1AD,U+F1C1-F1C9,U+F1CD,U+F1D8,U+F1E3,U+F1EA,U+F1F6,U+F1F9,U+F20A,U+F247-F249,U+F24D,U+F254-F25B,U+F25D,U+F267,U+F271-F274,U+F279,U+F28B,U+F28D,U+F2B5-F2B6,U+F2B9,U+F2BB,U+F2BD,U+F2C1-F2C2,U+F2D0,U+F2D2,U+F2DC,U+F2ED,U+F328,U+F358-F35B,U+F3A5,U+F3D1,U+F410,U+F4AD;
+}
+@font-face {
+font-family: "FontAwesome";
+font-display: block;
+src: url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.eot"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.eot?#iefix") format("embedded-opentype"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.woff2") format("woff2"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.woff") format("woff"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.ttf") format("truetype"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.svg#fontawesome") format("svg");
+}
+
+@font-face {
+font-family: "FontAwesome";
+font-display: block;
+src: url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.eot"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.eot?#iefix") format("embedded-opentype"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.woff2") format("woff2"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.woff") format("woff"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.ttf") format("truetype"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.svg#fontawesome") format("svg");
+}
+
+@font-face {
+font-family: "FontAwesome";
+font-display: block;
+src: url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.eot"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.eot?#iefix") format("embedded-opentype"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.woff2") format("woff2"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.woff") format("woff"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.ttf") format("truetype"),
+		url("https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.svg#fontawesome") format("svg");
+unicode-range: U+F004-F005,U+F007,U+F017,U+F022,U+F024,U+F02E,U+F03E,U+F044,U+F057-F059,U+F06E,U+F070,U+F075,U+F07B-F07C,U+F080,U+F086,U+F089,U+F094,U+F09D,U+F0A0,U+F0A4-F0A7,U+F0C5,U+F0C7-F0C8,U+F0E0,U+F0EB,U+F0F3,U+F0F8,U+F0FE,U+F111,U+F118-F11A,U+F11C,U+F133,U+F144,U+F146,U+F14A,U+F14D-F14E,U+F150-F152,U+F15B-F15C,U+F164-F165,U+F185-F186,U+F191-F192,U+F1AD,U+F1C1-F1C9,U+F1CD,U+F1D8,U+F1E3,U+F1EA,U+F1F6,U+F1F9,U+F20A,U+F247-F249,U+F24D,U+F254-F25B,U+F25D,U+F267,U+F271-F274,U+F279,U+F28B,U+F28D,U+F2B5-F2B6,U+F2B9,U+F2BB,U+F2BD,U+F2C1-F2C2,U+F2D0,U+F2D2,U+F2DC,U+F2ED,U+F328,U+F358-F35B,U+F3A5,U+F3D1,U+F410,U+F4AD;
+}
+/*# sourceURL=font-awesome-official-v4shim-inline-css */
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-family--re-zero: re-zero;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}.is-layout-flow > .alignleft{float: left;margin-left: 0;margin-right: 2em;}.is-layout-flow > .alignright{float: right;margin-left: 2em;margin-right: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-left: 0;margin-right: 2em;}.is-layout-constrained > .alignright{float: right;margin-left: 2em;margin-right: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){margin-left: auto !important;margin-right: auto !important;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-re-zero-font-family{font-family: var(--wp--preset--font-family--re-zero) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='tp_twitter_plugin_css-css' href='https://witchculttranslation.com/wp-content/plugins/recent-tweets-widget/tp_twitter_plugin.css?x97367&amp;ver=1.0' media='screen' />
+<link rel='stylesheet' id='simple-spoiler-style-css' href='https://witchculttranslation.com/wp-content/plugins/simple-spoiler/css/simple-spoiler.min.css?x97367&amp;ver=1.5' media='all' />
+<link rel='stylesheet' id='uaf_client_css-css' href='https://witchculttranslation.com/wp-content/uploads/useanyfont/uaf.css?x97367&amp;ver=1797167854' media='all' />
+<link rel='stylesheet' id='placid-googleapis-css' href='//fonts.googleapis.com/css?family=Lora:400,400i,700,700i' media='all' />
+<link rel='stylesheet' id='font-awesome-css' href='https://witchculttranslation.com/wp-content/themes/placid-next/assets/framework/Font-Awesome/css/font-awesome.min.css?x97367&amp;ver=4.7.0' media='all' />
+<link rel='stylesheet' id='bootstrap-css' href='https://witchculttranslation.com/wp-content/themes/placid-next/assets/framework/bootstrap/css/bootstrap.min.css?x97367&amp;ver=3.3.7' media='all' />
+<link rel='stylesheet' id='placid-style-css' href='https://witchculttranslation.com/wp-content/themes/placid-next/style.css?x97367&amp;ver=7.2' media='all' />
+<link rel='stylesheet' id='placid-link-hover-css' href='https://witchculttranslation.com/wp-content/themes/placid-next/assets/css/link-hover.css?x97367&amp;ver=1797255924' media='all' />
+<link rel='stylesheet' id='placid-color-scheme-css' href='https://witchculttranslation.com/wp-content/themes/placid-next/assets/css/color-scheme.css?x97367&amp;ver=1797175281' media='all' />
+<link rel='stylesheet' id='placid-reader-fonts-css' href='https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&#038;family=Lora:ital,wght@0,400..700;1,400..700&#038;family=Montserrat:ital,wght@0,100..900;1,100..900&#038;family=Open+Sans:ital,wght@0,300..800;1,300..800&#038;display=swap' media='all' />
+<link rel='stylesheet' id='placid-reader-fonts-comic-css' href='https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&#038;display=swap' media='all' />
+<link rel='stylesheet' id='placid-reader-fonts-atkinson-css' href='https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&#038;display=swap' media='all' />
+<link rel='stylesheet' id='placid-reader-options-css' href='https://witchculttranslation.com/wp-content/themes/placid-next/assets/css/reader-options.css?x97367&amp;ver=1797168429' media='all' />
+<link rel='stylesheet' id='placid-image-fade-css' href='https://witchculttranslation.com/wp-content/themes/placid-next/assets/css/image-fade.css?x97367&amp;ver=1797167566' media='all' />
+<script id="jquery-core-js" src="https://witchculttranslation.com/wp-includes/js/jquery/jquery.min.js?x97367&amp;ver=3.7.1"></script>
+<script id="jquery-core-js-after">
+window.metaslider_jQuery = window.jQuery;
+//# sourceURL=jquery-core-js-after
+</script>
+<script id="jquery-migrate-js" src="https://witchculttranslation.com/wp-includes/js/jquery/jquery-migrate.min.js?x97367&amp;ver=3.6.0"></script>
+<script id="bootstrap-js" src="https://witchculttranslation.com/wp-content/themes/placid-next/assets/framework/bootstrap/js/bootstrap.min.js?x97367&amp;ver=4.5.0"></script>
+<link rel="https://api.w.org/" href="https://witchculttranslation.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://witchculttranslation.com/wp-json/wp/v2/posts/10297" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://witchculttranslation.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.2" />
+<link rel='shortlink' href='https://witchculttranslation.com/?p=10297' />
+      <style>
+      img.wp-post-image{ display: none !important; }
+      </style>
+      <style type="text/css">
+		.spoiler-head {
+			background: #f1f1f1;
+			border: 1px solid #dddddd;
+		}
+		.spoiler-body {
+			background: #f1f1f1;
+			border-width: 0 1px 1px 1px;
+			border-style: solid;
+			border-color: #dddddd;
+		}
+	</style><style id="custom-background-css">
+body.custom-background { background-image: url("https://witchculttranslation.com/wp-content/uploads/2019/01/zerotllll.jpg"); background-position: left top; background-size: auto; background-repeat: repeat; background-attachment: scroll; }
+</style>
+<style class="wp-fonts-local">
+@font-face{font-family:re-zero;font-style:normal;font-weight:400;font-display:fallback;src:url('https://witchculttranslation.com/wp-content/uploads/useanyfont/7405RE-ZERO.woff2') format('woff2');}
+</style>
+<link rel="icon" href="https://witchculttranslation.com/wp-content/uploads/2019/01/cropped-WCT_GOSPEL-32x32.png?x97367" sizes="32x32" />
+<link rel="icon" href="https://witchculttranslation.com/wp-content/uploads/2019/01/cropped-WCT_GOSPEL-192x192.png?x97367" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://witchculttranslation.com/wp-content/uploads/2019/01/cropped-WCT_GOSPEL-180x180.png?x97367" />
+<meta name="msapplication-TileImage" content="https://witchculttranslation.com/wp-content/uploads/2019/01/cropped-WCT_GOSPEL-270x270.png" />
+   <style type="text/css">
+        /*Primary Color Options*/
+				.cat-links a,
+				.comments-link a,
+				.tags-links a,
+				.site-branding div,
+				.tags-links a:hover,
+				.comments-area .comment-body .comment-metadata time,
+				.widget_categories ul li a::after,
+				.widget_archive ul li a::after,
+				.entry-meta a, .cat-links, .tags-links, .entry-meta, .entry-meta a:hover,
+				a.readmore:hover,
+				.widget.widget_meta a:hover,
+				.site-footer a:hover
+				{
+					color: #000000;
+				}
+
+				.tags-links a
+				{
+					border-color: #000000;
+				}
+
+				.widget #today,
+				#secondary .widget_search .top-section-search .search-subimit,
+				.entry-header .entry-title a:after, #toTop .fa
+				{
+					background-color: #000000;
+				}
+
+				input[type="submit"],
+				.comments-area .comment-body .reply a
+				{
+					background:  #000000;
+					border-color: #000000;
+				}
+   </style>
+
+<style id="wp-custom-css">
+#socials-patreon {
+	display: none !important;
+}
+
+.donation-box {
+  padding: 1.5rem;
+  margin: auto;
+}
+
+legend {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #555;
+}
+
+.donation-options,
+.donation-text {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.donation-options a {
+  display: flex;
+  font-weight: bold;
+  width: 15rem;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+  background-color: #e0e0e0;
+  color: #333;
+  padding: 0.75rem 0;
+  border: 1px solid #9e9e9e;
+  border-radius: 0;
+  transition: all 0.3s;
+}
+
+.donation-options svg {
+  width: 15px;
+  height: 15px;
+  margin-right: 10px;
+  stroke: currentcolor;
+  fill: currentcolor;
+}
+
+#patreon-snippet {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 2rem 2rem 2rem;
+  font-weight: bold;
+  align-items: center;
+  justify-content: center;
+}
+
+.patreon-supporters-list {
+  display: flex;
+  padding: 2rem 2rem 0rem 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+  width: 100%;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.patreon-supporters-list>* {
+  padding: 1rem 1rem 1rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.5); 
+  animation: pulse-bg 1.5s infinite;
+  user-select: none;    
+}
+
+@keyframes pulse-bg {
+  0%, 100% {
+    background-color: rgba(0, 0, 0, 0.1); 
+  }
+  50% {
+    background-color: rgba(255, 255, 255, 0); 
+  }
+}
+
+@keyframes pulse-brightness {
+  0%, 100% {
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(1.5);
+  }
+}
+
+#socials {
+    display: flex;
+    padding: 2rem 2rem 0rem 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-link {
+    display: flex;
+    width: 11rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: filter 0.3s ease, backdrop-filter 0.3s ease;
+    padding: 1rem;
+    font-size: 14px;
+}
+
+.social-link:visited {
+    color: inherit;
+}
+
+.social-link:hover {
+    cursor: pointer;
+    filter: brightness(1.3);
+    backdrop-filter: brightness(1.3);
+}
+
+.social-link:focus {
+    filter: brightness(1.3);
+    backdrop-filter: brightness(1.3);
+}
+
+.social-link svg {
+    fill: rgb(64, 64, 64);
+    stroke: rgb(64, 64, 64);
+    margin-bottom: 0.5rem;
+    width: 40px;
+}
+
+@media screen and (max-width: 575px) {
+    #socials {
+        padding: 1rem 0rem 0rem 0rem;
+    }
+
+    .social-link {
+        width: 10rem;
+        font-size: 12px;
+    }
+
+    .social-link svg {
+        width: 35px;
+    }
+}
+
+.banner-container {
+    width: 100%;
+    overflow: hidden;
+}
+
+.banner-desktop {
+    display: inline-block;
+    white-space: nowrap;
+    padding-bottom: 7px;
+}
+
+.banner-desktop img {
+    max-width: 100%;
+}
+
+.banner-mobile {
+    display: none;
+}
+
+@media screen and (max-width: 1024px) {
+
+    .banner-desktop {
+        display: none;
+    }
+
+    .banner-mobile {
+        display: inline-flex;
+        white-space: nowrap;
+        animation: infinite-scroll 30s linear infinite;
+        animation-play-state: paused;
+    }
+
+    .banner-mobile img {
+        flex-shrink: 0;
+        max-width: fit-content;
+        max-height: 457px;
+    }
+
+    @keyframes infinite-scroll {
+        0% {
+            transform: translateX(0);
+        }
+
+        100% {
+            transform: translateX(-50%);
+        }
+    }
+
+}
+
+.home .site-content .container img {
+	padding-bottom: 7px;
+} 
+
+.site-title {
+	line-height: 1.1;
+}
+
+.site-branding {
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+}
+
+@media screen and (max-width: 1024px) {
+	.site-branding {
+		flex-direction: column;
+	}
+
+	.site-title-container {
+		margin-bottom: 20px;
+	}
+
+}
+
+.site-logo {
+	display: flex;
+	width: 100px;
+}
+
+.site-title-container {
+	display: inline-block;
+	align-items: center;
+	padding-top: 10px;
+
+}
+
+@media screen and (max-width: 992px){
+    #primary{
+        padding-right: 0;
+    }
+}
+
+@media screen and (max-width: 575px){
+    .post-35 ul {
+        padding-left: 1em;
+        margin: 1em;
+    }
+}
+
+span.ice-sep:not(:last-child):after{
+	content: "\002F";
+	position: relative;
+  right: -9px;
+}
+
+#comments ol.comment-list {
+    margin: 0 !important;
+}
+
+#comments ol.children {
+    margin: 0 !important;
+    list-style: none;
+}
+
+#comments ol {
+    padding: 0 0 0 2rem;
+}
+
+/* DivTable.com */
+.divTable{
+	display: table;
+	width: 100%;
+}
+.divTableRow {
+	display: table-row;
+}
+.divTableHeading {
+	background-color: #EEE;
+	display: table-header-group;
+}
+.divTableCell, .divTableHead {
+	border: 1px solid #999999;
+	display: table-cell;
+	padding: 3px 10px;
+}
+.divTableHeading {
+	background-color: #EEE;
+	display: table-header-group;
+	font-weight: bold;
+}
+.divTableFoot {
+	background-color: #EEE;
+	display: table-footer-group;
+	font-weight: bold;
+}
+.divTableBody {
+	display: table-row-group;
+}
+
+.divTableRow .divTableHead:nth-child(2){
+	display:none !important;
+}
+
+.divTableRow .divTableCell:nth-child(2){
+	display:none !important;
+}
+
+.divTableRow .divTableHead:nth-child(3){
+	display:none !important;
+}
+
+.divTableRow .divTableCell:nth-child(3){
+	display:none !important;
+}
+
+#custom_html-6{
+	padding-bottom: 0px !important;
+}
+
+#rpwe_widget-2{
+	padding-top: 0px !important;
+}
+
+
+.flex-direction-nav a {
+	top: 5% !important;
+}
+
+.epub-png{
+	margin-left: calc(3em + 40px);
+ font-size: 16px;
+	width:75px;
+}
+
+.epub-png-light{
+	display:block;
+}
+
+.epub-png-dark{
+	display: none;
+}
+
+#twitter-widget-0 {
+	border-radius: 15px;
+}
+
+
+
+.reply > a{
+	background-color: #19bc9b !important; 
+	border-radius: 4px !important;
+	color: #FFFFFF !important;
+	padding: 5px !important;
+	
+}
+
+.entry-footer{
+	position: inherit !important;
+}
+
+.entry-content a{
+	color: #796BAE;
+}
+
+.entry-content a:visited{
+	color: #796BAE;
+}
+
+#primary > #main > article .entry-content{
+	max-width: 100%;
+	word-wrap: break-word;
+    overflow-wrap: break-word;
+    word-break: break-word;
+	 -webkit-hyphens: auto;
+       -moz-hyphens: auto;
+        -ms-hyphens: auto;
+            hyphens: auto;
+} 
+
+.comment-author-editor > .comment-body .fn{
+	color:orange;
+}
+
+.comment-author-admin > .comment-body .fn{
+	color:red;
+}
+
+.comment-author-rekingdomfanfiction > .comment-body .fn{
+	color:red;
+}
+
+#howlingwolfjoey {
+	padding: 30px;
+}	
+
+.metaslider .flexslider .flex-direction-nav li a.flex-next {
+    background: transparent url('https://witchculttranslation.com/wp-content/plugins/ml-slider/assets/metaslider/bg_direction_nav.png') right 0 no-repeat !important;
+}
+
+.metaslider .flexslider .flex-direction-nav li a.flex-prev {
+    background: transparent url('https://witchculttranslation.com/wp-content/plugins/ml-slider/assets/metaslider/bg_direction_nav.png') left 0 no-repeat !important;
+}
+
+.comment-author-beloved > .comment-body .fn,
+.comment-author-iusetrackpad > .comment-body .fn {
+	color: #9900ff !important;
+}
+</style>
+<link rel='stylesheet' id='rpwe-style-css' href='https://witchculttranslation.com/wp-content/plugins/recent-posts-widget-extended/assets/css/rpwe-frontend.css?x97367&amp;ver=2.0.2' media='all' />
+
+</head>
+
+<body class="wp-singular post-template-default single single-post postid-10297 single-format-standard custom-background wp-theme-placid-next do-etfw metaslider-plugin group-blog at-sticky-sidebar right-sidebar">
+
+<div id="page" class="site">
+	<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+	<header id="masthead" class="site-header" role="banner">
+
+		<div class="social-icon">
+			<div class="container">
+				<div class="placid-social-icons">
+									</div>
+						</div>
+		</div>
+
+		<div class="mid-header">
+			<div class="container">
+				<nav id="site-navigation" class="main-navigation" role="navigation">
+					<button class="menu-toggle" aria-controls="primary-menu" aria-expanded="false"><i class="fa fa-bars"></i></button>
+					<div class="menu-primary-container"><ul id="primary-menu" class="menu"><li id="menu-item-43" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-43"><a href="https://witchculttranslation.com/table-of-content/">Table of Contents</a></li>
+<li id="menu-item-12133" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-12133"><a href="#">Side Content+</a>
+<ul class="sub-menu">
+	<li id="menu-item-1292" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1292"><a href="https://rezerodb.com/side_stories/">Side Content</a></li>
+	<li id="menu-item-12132" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-12132"><a href="https://rezerodb.com/light_novels">Volumes</a></li>
+	<li id="menu-item-12241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-12241"><a href="https://rezerodb.com/break_time">Break Time</a></li>
+</ul>
+</li>
+<li id="menu-item-3184" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3184"><a href="https://discord.com/invite/MvyNT5g">Discord</a></li>
+<li id="menu-item-3707" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-3707"><a href="#">Partners</a>
+<ul class="sub-menu">
+	<li id="menu-item-3417" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3417"><a href="https://remonwater.wordpress.com/">Remonwater</a></li>
+	<li id="menu-item-14649" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-14649"><a href="https://witchculttranslation.com/kotodama-translations/">Kotodama Translations</a></li>
+	<li id="menu-item-4596" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-4596"><a href="https://eminenttranslations.com/">Eminent Translations</a></li>
+	<li id="menu-item-11644" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-11644"><a href="https://rezero.fandom.com/wiki/Re:Zero_Wiki">Re: Zero Wiki</a></li>
+	<li id="menu-item-12606" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-12606"><a href="https://www.legacyemtls.com/">LegacyEMTLs</a></li>
+	<li id="menu-item-13013" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-13013"><a href="https://www.reddit.com/r/ReZero/">Re: Zero Reddit</a></li>
+</ul>
+</li>
+<li id="menu-item-3419" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-3419"><a href="#">Info</a>
+<ul class="sub-menu">
+	<li id="menu-item-13048" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-13048"><a href="https://rezerodb.com/">Re:Zero DB</a></li>
+	<li id="menu-item-6046" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6046"><a href="https://witchculttranslation.com/2022/08/02/re-zero-10th-anniversary-space-qa-session-by-the-author-summary-translation/">Author&#8217;s Ten Year Anniversary Space</a></li>
+	<li id="menu-item-3089" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3089"><a href="https://witchculttranslation.com/re-zero-world-map/">World Map</a></li>
+	<li id="menu-item-5709" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5709"><a href="https://witchculttranslation.com/cut-content/">Cut Content</a></li>
+	<li id="menu-item-12982" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-12982"><a href="https://docs.google.com/document/d/e/2PACX-1vTdk5zfpajh-8Gir4dale6WOFauq9xucmRA0jUDvv63TRDXMe6-e7fc6DLJOiaY6w/pub">Manual of Style</a></li>
+</ul>
+</li>
+</ul></div>				</nav><!-- #site-navigation -->
+			</div>
+		</div>
+		<div class="top-header">
+    <div class="container">
+        <div style="text-align: center">
+
+            <div class="site-branding">
+                                <div class="site-logo"><img
+                        src="/wp-content/uploads/2024/08/wct_logo_new_100.svg?x97367"
+                        alt="WCT Logo"></div>
+                <div class="site-title-container">
+                    <p class="site-title"><a href="https://witchculttranslation.com/" rel="home">
+                            Witch Cult Translations                        </a></p>
+                                        <p class="site-description">
+                        If you enjoyed the Re: Zero Anime, we&#039;re creating free Re: Zero Fan Translations of the unlicensed Web Novel!                    </p>
+                                    </div>
+                <div class="dlmode-sw">
+                <div class="kingpuck">
+                    <input type="checkbox" class="scheme-switch__input" id="checkbox" role="switch" aria-label="Dark mode">
+                    <label for="checkbox" class="scheme-switch__track">
+                        <div class="readspriteanonsfic" style="
+                           
+                            width: 18px;
+                            height: 18px;
+                        ">
+
+                            <img src="https://witchculttranslation.com/wp-content/uploads/2022/02/Satella_Pin.png?x97367">
+
+                        </div>
+
+                        <div class="readspriteanonsfic" style="
+                           
+                            width: 18px;
+                            height: 18px;
+                        ">
+
+                            <img src="https://witchculttranslation.com/wp-content/uploads/2022/02/Emilia_Pin_3.png?x97367">
+
+                        </div>
+                        <div class="ball"></div>
+                    </label>
+                </div>
+            </div>
+        </div><!-- .site-branding -->
+
+        
+
+
+
+        </div>
+
+
+    </div>
+</div>
+
+	</header><!-- #masthead -->
+
+
+
+		<div id="content" class="site-content">
+		<div class="container">
+		
+	<div id="primary" class="content-area">
+		<main id="main" class="site-main" role="main">
+		
+	<nav class="navigation post-navigation" aria-label="Posts">
+		<h2 class="screen-reader-text">Post navigation</h2>
+		<div class="nav-links"><div class="nav-previous"><a href="https://witchculttranslation.com/2024/01/31/arc-8-chapter-48-the-curse-of-thorns/" rel="prev"><span class="meta-nav" aria-hidden="true">Previous Post</span> <span class="screen-reader-text">Previous post:</a></div><div class="nav-next"><a href="https://witchculttranslation.com/2024/02/06/arc-8-chapter-50-eugard-vollachia/" rel="next"><span class="meta-nav" aria-hidden="true">Next Post</span> <span class="screen-reader-text">Next post:</a></div></div>
+	</nav><div id='howlingwolfjoey'></div><article id="post-10297" class="post-10297 post type-post status-publish format-standard hentry category-arc-8 category-edited-machine-translation">
+		<header class="entry-header">
+		<h1 class="entry-title">Arc 8, Chapter 49 – “The King of Thorns”</h1>		<div class="entry-meta">
+			<span class="poston">Posted on <a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/" rel="bookmark"><time class="entry-date published" datetime="2024-02-02T22:08:27+00:00">February 2, 2024</time><time class="updated" datetime="2024-07-24T22:20:54+00:00">July 24, 2024</time></a></span><span class="post-by"> By <span class="author vcard"><a class="url fn n" href="#">admin</a></span></span><span class="cat-links">Posted in <a href="https://witchculttranslation.com/category/arc-8/" rel="category tag">Arc 8</a>, <a href="https://witchculttranslation.com/category/edited-machine-translation/" rel="category tag">Edited Machine Translation</a></span>		</div><!-- .entry-meta -->
+			</header><!-- .entry-header -->
+	<div class="entry-content">
+		<p><a href="https://witchculttranslation.com/wp-content/uploads/2024/01/8_48.jpg?x97367"><img data-reader-image="first" fetchpriority="high" decoding="async" class="aligncenter wp-image-10298 size-full" src="https://witchculttranslation.com/wp-content/uploads/2024/01/8_48-scaled.jpg?x97367" alt="" width="2560" height="1295" srcset="https://witchculttranslation.com/wp-content/uploads/2024/01/8_48-scaled.jpg 2560w, https://witchculttranslation.com/wp-content/uploads/2024/01/8_48-300x152.jpg 300w, https://witchculttranslation.com/wp-content/uploads/2024/01/8_48-1024x518.jpg 1024w, https://witchculttranslation.com/wp-content/uploads/2024/01/8_48-768x389.jpg 768w, https://witchculttranslation.com/wp-content/uploads/2024/01/8_48-1536x777.jpg 1536w, https://witchculttranslation.com/wp-content/uploads/2024/01/8_48-2048x1036.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" /></a></p>
+<p style="text-align: center;">△▼△▼△▼△</p>
+<p>Human Translated By:</p>
+<ul>
+<li>Archbishop (Section 3, 4)</li>
+</ul>
+<p>Machine Translated By:</p>
+<ul>
+<li>Archbishop</li>
+<li>Bruhseph</li>
+<li>Kiln</li>
+</ul>
+<p>Proofread By:</p>
+<ul>
+<li>Archbishop#750</li>
+<li>Archbishop</li>
+</ul>
+<p>Japanese to English Checking By:</p>
+<ul>
+<li>Archbishop</li>
+<li>Vinicaian</li>
+<li>Rageasu</li>
+</ul>
+<p>Art Sources:</p>
+<ul>
+<li><a href="https://twitter.com/Ro_ka_ro_ka">Rokaroka</a></li>
+<li><a href="https://twitter.com/Ro_ka_ro_ka">Rokaroka</a></li>
+<li><a href="https://x.com/MagzanZaksylyk/status/1751762205773623548?s=20">Magizhan</a></li>
+</ul>
+<p id="L69" style="text-align: center;">※　※　※　※　※　※　※　※　※　※　※　※</p>
+<p>——As the one known as the Admirer, Halibel made full use of his title as the Kararagi City-States’ strongest individual.</p>
+<p>Even if one surveyed the entirety of the Four Great Countries, they would have no choice but to say that there were no <em>shinobi</em> who surpassed him. Even the Empire’s strongest <em>shinobi</em>, Olbart, would have to make a bitter expression and admit he was the most powerful. Evaluated as an equal to the Sword Saint, the Mad Prince, and the Blue Lightning, alongside the strongest of each nation he had a track record which one could not be ashamed of.</p>
+<p>There was only one difference between Halibel and the other three. He did not belong to any nation, proclaiming himself a masterless <i>ronin</i>.</p>
+<p>The Sword Saint who was bound by treaty to the Kingdom, the Mad Prince who had been branded a national traitor and confined in the northernmost tower, even the Blue Lightning whose selfishness was renowned around the world held a position.</p>
+<p>Only the Admirer Halibel was a free man who held no official position.</p>
+<p>Of course, Halibel himself held a sense of gratitude and belonging to his homeland and would sometimes be asked to investigate and resolve serious problems in Kararagi. But, as far as the idea of his existence being owned by someone else was concerned, being used as a bargaining chip in negotiations and transactions was something he was extremely averse to.</p>
+<p>——He would side with those he wanted to help, and he would turn his nose up at those things which did not interest him.</p>
+<p>That was Halibel’s motto as one of the strongest, and the owner of such a whimsical nature would naturally cause the assessments of those who knew him to be divided into two extremes.</p>
+<p>On one hand, there were those who were rejected with a “Without me y&#8217;all&#8217;d be just fine, just fine, yer remarkable.”</p>
+<p>On the other hand, there were others who were accepted with an “It’s amazin’ that yer able ta move someone like me, yer remarkable.”</p>
+<p>Either way he always relaxedly spoke of his praise for others, and so he had always been called the Admirer.</p>
+<p>Naturally, this was not the only reason for his nickname; no matter what opponent or action he was faced with, it was Halibel’s way of being to give an objective evaluation.</p>
+<p>And so——,</p>
+<p>Halibel: [Golly, guess there really are some casters who got nasty personalities. ――There ain’t an ounce of love in this.]</p>
+<p>Puffing smoke from his <i>kiseru</i>, there was no admiration in the words that escaped Halibel’s mouth.</p>
+<p>The tone of his voice was slightly lower, making him sound irritated, something that those who knew him would be surprised by as he was rarely ever displeased.</p>
+<p>Halibel did not have a favorable impression of the undead, but there had been a moment when the scope and result of the technique made him feel some admiration for the opponent caster.</p>
+<p>But, for the state of the opponent right in front of him, not a single shred of admiration could be found.</p>
+<p>Halibel: [————]</p>
+<p>Slightly opening his eyes which were as thin as threads, Halibel looked at the opponent in question with his golden irises—— throwing away his tattered garments and wielding an incredibly famed sword was Eugard.</p>
+<p>Just moments ago, one of the Nine Divine Generals, Groovy, had been facing off against this formidable enemy, but now he was unable to stand due to the burden of a technique that had become intertwined with his soul.</p>
+<p>Seeing that same thing, Groovy, who was beside him, wiped up the blood coming from his mouth.</p>
+<p>Groovy: [<i>Oi, dat’s…</i>]</p>
+<p>Halibel: [I said, don’t force yerself ta talk. I can see it too. ――That kid, he said that he wanted ta leave this ta an expert on curses.]</p>
+<p>Stroking his beard with one hand, Halibel recalled the boy that had assigned him to the fourth bastion.</p>
+<p>Vincent had acknowledged the boy, who had gathered immense trust for his judgment of his surroundings, enough that even Anastasia held high hopes for him and told Halibel to respect his opinion as much as possible.</p>
+<p>Due to his deep knowledge of curse techniques, that boy had assigned him to deal with this opponent who had been said to be a decisive factor in the battle for the Imperial Capital. With all of Anastasia’s boasting, he was eager to fully display the true strength of Kararagi’s strongest.</p>
+<p>Halibel: [Really didn’t see this comin’…]</p>
+<p>The unenthusiastic Halibel, and Groovy who was at his side, both looked at the same thing.</p>
+<p>They were both aware of the left side of Eugard’s chest, where the human heart would be and where a semi-transparent venomous-looking thorn now appeared―― the very same Curse of Thorns that had been indiscriminately disseminated across a large portion of the Imperial Capital was also eating into Eugard.</p>
+<p>From this mysterious fact, two possibilities emerged.</p>
+<p>The first was that the Curse of Thorns had even engulfed the caster, Eugard, and was an indiscriminate curse in the truest sense of the word.</p>
+<p>However, Halibel evaluated that the second possibility had a higher likelihood of being true.</p>
+<p>That was to say――,</p>
+<p>Eugard: [――Demi-human, answer mine query.]</p>
+<p>After he had finished ascertaining that his right hand had regenerated, Eugard cast his voice towards them.</p>
+<p>Naturally, the one who had been spoken to, being pierced through by his gaze, was the sudden intruder, Halibel. To that statement Halibel asked “Me?” and pointed to himself with his finger, to which Eugard nodded.</p>
+<p>Eugard: [If mine judgment does not err, thou art a wolfman, yes?]</p>
+<p>Halibel: [Ahh, that’d be right. I’m a wolfman… since Vollachia went ta the extremes, we’re in a position where we gotta feel ashamed of ourselves throughout the world. Seems like we’re gonna die out soon.]</p>
+<p>Eugard: [I see. ――I see.]</p>
+<p>It was a joke made about complete eradication, but Eugard merely nodded as if to confirm something, as the joke fell flat. Halibel was suspicious of this situation, meanwhile Groovy raised his hoarse voice to say “<i>Oi</i>!”,</p>
+<p>Halibel: [I told ya, don’t force yerself…]</p>
+<p>Groovy: [<i>Dat’s naut impoartunt, FUHG! Dah Emprouhr of duh Braiyer ish..!</i>]</p>
+<p>Eugard: [――I bear no grudge against thee personally.]</p>
+<p>Before Groovy could finish speaking with blood running through his voice, that declaration was made along with a physical form.</p>
+<p>The casually wielded Fiend Sword flashed with black, and disregarding Groovy’s presence, it cleaved through Halibel, splitting him in two from his groin to the top of his head.</p>
+<p>In just a blink of an eye, Halibel had been split vertically in twain.</p>
+<p>Groovy: [――Hk!]</p>
+<p>At the terrible scene, Groovy, who hadn’t been able to speak in time, was at a loss for words while Eugard, the one who had cut through Halibel, remained in a posture with the Fiend Sword raised overhead,</p>
+<p>Eugard: [However, thy race was once complicit in causing the death of Mine Star. Therefore, akin to the molepeople who bear the same sin, I shall eradicate all of thy kind as an example.]</p>
+<p>Halibel: […Ahh, I finally managed ta remember. Ancient Emperor-san, ya were the original cause of us goin’ extinct.]</p>
+<p>Eugard: [Hm?]</p>
+<p>After speaking words to the opponent he had slain, Eugard scowled upon being given a response.</p>
+<p>In front of Eugard, the person who answered was Halibel, whose body had been severed into left and right parts right down the middle. Eugard blinked slowly at Halibel&#8217;s body, as each half gradually parted from the other.</p>
+<p>Eugard: [That is a surprise. That thou hath yet to perish even in that state, is it perhaps beyond the final destination for those who train themselves to the extreme?]</p>
+<p>Halibel: [That’s quite the amusing evaluation. But that ain’t it. ――It just ain’t my real body.]</p>
+<p>Just as Halibel laughed playfully, the left and right parts of his body instantly collapsed, and a large amount of black fur fell on the spot.</p>
+<p>Drawing attention to such an unrealistic scene, behind Eugard――,</p>
+<p>Eugard: [Do not heedlessly sneak upon mine back. It shall not be pardoned for any other than Mine Star.]</p>
+<p>Halibel: [Heh, now ain’t that quite the big deal.]</p>
+<p>On the opposite side of his collapsed clone, Halibel&#8217;s body was cut in half by a slash from Eugard&#8217;s right arm―― by the Yang Sword that was held there once again.</p>
+<p>However, the bisected upper and lower body that immediately burst into flames were not the main body either.</p>
+<p>Having just dealt with the sudden attack to his back, Eugard exclaimed “Ngh” in surprise as his body abruptly sank down.</p>
+<p>The cause was a third Halibel, who had grabbed him by both of his legs and dragged him down into the street. Halibel slipped out of the ground, and swapped positions with Eugard who was thus buried up to his waist. It would have been ideal to bury him up to his neck to restrict his movements, but,</p>
+<p>Halibel: [It ain’t gonna go so swimmingly, as expected.]</p>
+<p>The third Halibel grumbled and was torn to shreds above the burning remains of the second Halibel.</p>
+<p>With vertical, horizontal, and diagonal slashes, he made cuts in a grid pattern and blew the pieces of the body apart; having also cut the ground into pieces with those slashes, Eugard jumped out.</p>
+<p>Yang Sword in his right hand, Fiend Sword in his left, he had recovered his fighting stance.</p>
+<p>While dual wielding two Enchanted Swords that surpassed human knowledge, Eugard readied himself and was assailed by two new Halibels from left and right. It was a sort of revenge against the inexhaustible attack of the undead, but the increase in Halibels was something different to that of the common undead.</p>
+<p>Eugard: [Thou art a devoted menace.]</p>
+<p>Accepting the fact of Halibel&#8217;s clones with equanimity, Eugard swung the two Enchanted Swords simultaneously.</p>
+<p>Against the Halibels as they came from the left and right, each Enchanted Sword was readied to unleash a deadly attack―― but, a third Halibel who had appeared behind Eugard, grabbed his arms, and stopped him.</p>
+<p>Halibel: [Sorry ‘bout this, but I can actually go up ta three.]</p>
+<p>Having detained both his arms, the two Halibels belatedly used their hands to pierce the immobilized Eugard’s head and torso.</p>
+<p>As a master of the Flow Method, the sharpness of Halibel’s spear hand was more akin to that of a famed sword rather than a mediocre cutting tool.</p>
+<p>Without missing their aim, they pierced Eugard’s right eye and solar plexus, demonstrating their might which was enough to cause an instant death.</p>
+<p><a href="https://witchculttranslation.com/wp-content/uploads/2024/01/8_49.jpg?x97367"><img data-reader-image="" decoding="async" class="aligncenter wp-image-10299 size-full" src="https://witchculttranslation.com/wp-content/uploads/2024/01/8_49-scaled.jpg?x97367" alt="" width="2560" height="1209" srcset="https://witchculttranslation.com/wp-content/uploads/2024/01/8_49-scaled.jpg 2560w, https://witchculttranslation.com/wp-content/uploads/2024/01/8_49-300x142.jpg 300w, https://witchculttranslation.com/wp-content/uploads/2024/01/8_49-1024x484.jpg 1024w, https://witchculttranslation.com/wp-content/uploads/2024/01/8_49-768x363.jpg 768w, https://witchculttranslation.com/wp-content/uploads/2024/01/8_49-1536x726.jpg 1536w, https://witchculttranslation.com/wp-content/uploads/2024/01/8_49-2048x967.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" /></a></p>
+<p>However――,</p>
+<p>Eugard: [Do not attempt to scheme against mineself. For any other than Mine Star it is irreverent.]</p>
+<p>Stating this, his unpierced left eye met Halibel’s and immediately afterwards, the radiance of the Yang Sword shone more brilliantly. The next moment, the red glow burst into flames, and the entire area was instantly engulfed in an inferno, Eugard within it still.</p>
+<p>The explosive spread of the fire engulfed three Halibels who were in contact with Eugard, and burnt them to a crisp.</p>
+<p>Then, a beat later, the flames disappeared like an illusion, and the three Halibels were all reduced to cinders. Eugard, who had also been scorched, regenerated the burnt surface, and stepped forth unperturbed.</p>
+<p>Then, looking around with his golden eyes―― he noticed that Groovy, who had been there just a moment ago, had disappeared.</p>
+<p>Eugard: [I had not thought him so courteous as to back down. ――What is thine aim?]</p>
+<p style="text-align: center;">△▼△▼△▼△</p>
+<p>???: [――I ain&#8217;t likin&#8217; this. I hate it when someone figures out my tricks.]</p>
+<p>Having left Eugard far behind on the battlefield, Halibel shook his head and sighed at how troublesome he was, not just because of his swordsmanship.</p>
+<p>Eugard had masterfully handled the powerful magic swords without being overpowered by them.</p>
+<p>In addition to his considerable strength, he was virtually immortal due to being an undead, plus being the possessor of a high level of insight. He had also seen through the deception that there was a limit of three clones, and had skillfully responded to deadly situations.</p>
+<p>Halibel: [That&#8217;s what I&#8217;d expect of a man who almost turned the tide of a losin&#8217; war single-handedly. Do ya think he&#8217;s prideful?]</p>
+<p>???: [If you&#8217;re asking me that, <i>fuhg</i>…]</p>
+<p>Halibel asked this while holding him, and Groovy thrashed about in his arms as he was being carried away from the battlefield.</p>
+<p>Had they remained there, they would have been caught in Eugard&#8217;s final burst of flames, making their situation even more unbearable, but there was no cause for him to be so grateful.</p>
+<p>After all, as a warrior himself, he could understand why he would not want to be kept back from the battle.</p>
+<p>Halibel: [But, ain&#8217;t there a chance you&#8217;ll die from this? Ta begin with, ya forced yerself ta move yer body with poison… that’s quite the reckless thing ta do.]</p>
+<p>Groovy: [――――]</p>
+<p>Groovy was slightly surprised that he had pointed that out, and Halibel flicked his own nose with his finger.</p>
+<p>As a <em>shinobi</em> who was familiar with all kinds of poisons, he could surmise what the faint strange odor mixed with Groovy&#8217;s blood was. As for its use, Halibel would never have imagined or attempted it, and the thought of it caused him to shudder.</p>
+<p>Halibel: [Honestly, the people of Vollachia sure are determined n’ scary. Olbart-san, who’s still grinnin’ even tho’ he’s missin’ his right hand, doesn’t even need a mention. Despite bein’ an old man, I ain’t no match for him.]</p>
+<p>Groovy: [And, what <i>abouht youh</i>…]</p>
+<p>Halibel: [Hmm?]</p>
+<p>Groovy: [It&#8217;s gonna <i>fuhgging</i> get worse, that&#8217;s how it usually is, clumsy curse…!]</p>
+<p>Halibel: [――That&#8217;s a problem, ain&#8217;t it?]</p>
+<p>Responding with a hint of confusion in his voice, Halibel replied to Groovy, who slurred as he dealt with his bloody throat that was rapidly getting worse.</p>
+<p>This was why he was taking Groovy away from the battlefield, not to abandon his duties and flee the Imperial Capital, but as part of the strategy for victory.</p>
+<p>Recklessly challenging an opponent without knowing anything about them was a fool’s errand. Halibel’s strength was such that it could defeat most opponents by sheer force alone, but this opponent was no such case.</p>
+<p>That was not to say that his opponent was not superbly talented.</p>
+<p>Halibel: [Well, if I were ta keep fightin&#8217; with him like we were, I&#8217;m sure I&#8217;d be stronger than him. That&#8217;s the truth, but――]</p>
+<p>Merely defeating Eugard was not enough to fulfill the task that had been given to Halibel.</p>
+<p>Halibel had been tasked with dealing with the &#8220;curse&#8221; that would determine the outcome of the decisive battle for Imperial Capital, and simply defeating Eugard would not solve that problem.</p>
+<p>That fact was the biggest problem.</p>
+<p>Groovy: [<i>Yhour, thornshh</i> are…]</p>
+<p>Halibel: [They&#8217;re all gone. That&#8217;s the second clue.]</p>
+<p>Groovy: […The first one, is that Emperor&#8217;s fucking thorns.]</p>
+<p>Groovy, who was being held by Halibel as he ran and kicked the ground agilely, peeked at Halibel&#8217;s chest. Beneath his <i>wasou</i>, the Curse of Thorns that should have been on Halibel&#8217;s chest was gone.</p>
+<p>It emitted an oozing pain, so it was no wonder that it was expected to be the biggest obstacle to be eliminated in the fight against the undead. However, Halibel had yet to take any proactive action to remove it.</p>
+<p>The thorns had disappeared despite nothing having been done. On the other hand, it was not Halibel that had made the thorns disappear.</p>
+<p>What that meant was――,</p>
+<p>Groovy: [That fucking bastard…]</p>
+<p>Halibel: [From the sound of it, it looks like you &#8216;n I are havin&#8217; the same thoughts. It&#8217;s reassurin&#8217; ta hear that the Master of Curse Tools&#8217;s sharin&#8217; the same opinion as me.]</p>
+<p>Groovy: [It&#8217;s a fucking mishmash of shit all <i>mixshhhed togetterh</i>. That fucking bastard, the solution is fucking annoying…!]</p>
+<p>Groovy cursed out his undirected anger as if spitting.</p>
+<p>In the same frame of mind as Groovy, Halibel once again regained his initial misgivings and was convinced that the second possibility, which had come to mind upon sighting the thorns on Eugard’s chest, was the correct one.</p>
+<p>The Curse of Thorns, the logical reason why they were entangled in Eugard&#8217;s chest was simple.</p>
+<p>Halibel: [Them thorns weren&#8217;t the Emperor cursin&#8217; the people &#8217;round him, but…]</p>
+<p>Groovy: [His Excellency Eugard was cursed by some bastard, and now the curse is being amplified like a motherfucker.]</p>
+<p style="text-align: center;">△▼△▼△▼△</p>
+<p>――Eugard Vollachia, Emperor of the Briar, had received a curse as part of sabotage concerning the Imperial Selection Ceremony, a rite of succession for the Imperial Throne that had persisted for a long time within the Vollachian Empire.</p>
+<p>After all this time, which of his opposing imperial siblings had been responsible, and how distinguished of a Curse Arts User they had been involved with, were unclear still.</p>
+<p>Only that, with the forthcoming Imperial Selection Ceremony in mind, the brutal strategy which had intended to diminish the competing opponents had greatly distorted the fate of the young Imperial who went on to become Eugard Vollachia.</p>
+<p>――The Curse of Thorns placed upon Eugard, was a terribly cruel yet simple thing.</p>
+<p>That was to say, through the binding of thorns, an unbearable agony that gnawed at his heart had been bestowed upon him.</p>
+<p>And, that was also something that applied to those in Eugard’s surroundings.</p>
+<p>If the young Eugard were to cry and scream at the pain of the curse, his family members and servants would try to save him from it. But, when attempting to get close to him, they would all be caught up in the curse, and would thus refuse to approach.</p>
+<p>Within such solitude, the curse aimed to kill Eugard amidst the pain―― that was the true form of the Curse of Thorns placed upon Eugard.</p>
+<p>Due to the dreadfully ruthless Curse of Thorns, Eugard should have been unable to even reach the Imperial Selection Ceremony, and should have been a tragic Imperial whose life came to a quick close.</p>
+<p>That would have been the synopsis that the person who had ordered for the curse to be placed upon Eugard had in mind; but here, a huge, huge, so huge that it would go on to change the destiny of the Empire, coincidence had arisen.</p>
+<p>By birth, Eugard had analgesia, the inability to feel pain.</p>
+<p>Therefore, the Curse of Thorns, constantly active as it was, bestowed not pain upon Eugard himself, but granted it, continuously, to those around him only; as a result, he was left completely alone.</p>
+<p>Even his family and servants did not approach him, and living by himself in the mansion which had been bestowed to him, Eugard spent his childhood without any opportunities to make contact with others; he thought that this was the reason why his expression was always so stiff, but it was fifty-fifty between that and his natural disposition being the reason.</p>
+<p>In any case, Eugard and the Curse of Thorns had miraculously continued to coexist.</p>
+<p>His contact with others had been limited to an absolute minimum, but even so, there were times where he had no choice but to make contact. During each of those times, the people who got caught up in the Curse of Thorns would naturally report that “Eugard was the one who placed the curse”, and Eugard had never denied it.</p>
+<p>In reality, regarding the true form of the Curse of Thorns, Eugard did not know whether it was something placed on him by somebody else, or if he was the one invoking it for some unknown reason.</p>
+<p>Furthermore, the Curse Arts User who had placed the curse, and would thus have the answer, never appeared in Eugard’s life afterwards, and the one who had ordered it remained unknown.</p>
+<p>Therefore, with the true form of the thorns that haunted his every step unbeknownst to him, the King of Thorns continued his walk for a long, long time.</p>
+<p>Supposing the curse had never been placed upon him, then those steps would have been interrupted somewhere during the Imperial Selection Ceremony, bringing them to a permanent halt.</p>
+<p>The thorns isolated Eugard, and the goal of the one who had placed the curse upon him had been fulfilled, albeit not in its original form.</p>
+<p>???: [Would it not be more comforting to count the stars in the sky than to look out into the darkness?]</p>
+<p>――That was, save for his encounter with the girl, who had stepped into Eugard’s thorns, and had approached him.</p>
+<p style="text-align: center;">△▼△▼△▼△</p>
+<p>???: [I assumed thou hadst fled, wolfman.]</p>
+<p>Halibel: [Well, it ain’t like I didn’t think ‘bout it… Sorry, that’s a lie. I didn’t think ‘bout it in the slightest.]</p>
+<p>???: [For what reason hast thou made an attempt to deceive mineself?]</p>
+<p>Halibel: [It’s a habit of mine ta be ramblin’ on with loose lips. I’d be delighted if ya could forgive me without takin’ it too seriously.]</p>
+<p>???: [The act of deceit against the Emperor is irreverent. Yet, judging how thou hast confessed thy mistake, I shall disregard thy lie from a moment prior.]</p>
+<p>Greeting Halibel as he returned to the stage, Eugard drew back his chin in a composed manner.</p>
+<p>Without being disagreeable regarding Halibel, who had at one point left the battlefield and then returned, Eugard’s imposing stance had the dignity of an Emperor to it as he spoke.</p>
+<p>Even without his strength, his caliber was undoubtedly worthy of being called Emperor.</p>
+<p>Halibel: [Ta go n’ make such a person as angry as lava, just what kinda things did ya do, my ancestors?]</p>
+<p>At his undetachable connection with Eugard, Emperor of the Briar, Halibel scratched his cheek.</p>
+<p>From Halibel’s perspective as a wolfman, Eugard could be called the archenemy of his entire race.</p>
+<p>Needing to feel ashamed of their race throughout the entire world, the Vollachian Empire was still to this day an environment in which wolfpeople, and half-wolfpeople of mixed blood―― werewolves, would be unable to escape the death penalty if they were to be discovered. The one who had cemented that as law to last forevermore within the Empire, was none other than this very Eugard.</p>
+<p>The two races of wolfpeople and molepeople were established as the sworn enemies who had betrayed the Vollachian Empire, and amidst a long history, many of their brethren had lost their lives, and they were massacred to the verge of extinction.</p>
+<p>In the future, that trend was unlikely to be completely lost.</p>
+<p>Therefore, from Halibel’s perspective, it was natural for him to harbor an equal amount of hatred towards this opponent, but――,</p>
+<p>Eugard: [――Turning such a gaze upon mineself shan&#8217;t be pardoned.]</p>
+<p>Halibel: [What kinda eyes does it look like I’m makin’?]</p>
+<p>Eugard: [Eyes Mine Star would make on occasion. Anyone but Mine Star who turns such eyes upon mineself, I shall not pardon… Nay, ‘tis not to mine fondness.]</p>
+<p>Hearing Eugard’s answer, in which there was likely no lie or falsehood, Halibel took a deep breath, and placed his hand over his left breast.</p>
+<p>Thereupon, the Curse of Thorns was not present. Upon him, who ought to have been an abominable, detestable wolfman to Eugard, the curse was not being invoked. ――That was something that more so ruffled Halibel’s feelings.</p>
+<p>Halibel: [Supposin&#8217; that kid went ‘n sent me here predictin’ that I’d get these feelin&#8217;s, then, lil’ Ana, ya really gotta watch out.]</p>
+<p>Behind his closed eyelids, envisioning the girl whom he had known since the latter’s childhood, whom who had not ended up growing to be very tall, Halibel held the kiseru in his mouth as he said those words.</p>
+<p>Then, setting the tip alight, he got a good whiff of the smoke before puffing it out.</p>
+<p>Breathing out, he made up his mind.</p>
+<p>Halibel: [It’s fine if ya don’t forgive me, Emperor-san. That’s the kinda relationship between us, ain’t it?]</p>
+<p>Eugard: [That sort of relation would be?]</p>
+<p>Halibel: [Between wolfpeople, &#8216;n the Emperor of the Briar.]</p>
+<p>They each had a reason to hate the other, and a reason to destroy the other.</p>
+<p>Pointing at himself and his opponent, Halibel spoke thus, to which Eugard’s expression did not change. He did not know just how many things were locked on the other side of that invariant expression.</p>
+<p>And though he did not know, Halibel had made up his mind.</p>
+<p>By merely defeating Eugard, the duty he had been entrusted with, and his own determination, would not be fulfilled.</p>
+<p>Therefore――,</p>
+<p>Halibel: [I’ll set ya free from that darn disgustin’ curse, &#8216;n make ya nothin’ more than just a king, O King of Thorns.]</p>
+<p><img data-reader-image="" decoding="async" class="aligncenter size-full wp-image-10300" src="https://witchculttranslation.com/wp-content/uploads/2024/01/GE-CbfQWwAAW2f0.jpg?x97367" alt="" width="2048" height="1543" srcset="https://witchculttranslation.com/wp-content/uploads/2024/01/GE-CbfQWwAAW2f0.jpg 2048w, https://witchculttranslation.com/wp-content/uploads/2024/01/GE-CbfQWwAAW2f0-300x226.jpg 300w, https://witchculttranslation.com/wp-content/uploads/2024/01/GE-CbfQWwAAW2f0-1024x772.jpg 1024w, https://witchculttranslation.com/wp-content/uploads/2024/01/GE-CbfQWwAAW2f0-768x579.jpg 768w, https://witchculttranslation.com/wp-content/uploads/2024/01/GE-CbfQWwAAW2f0-1536x1157.jpg 1536w" sizes="(max-width: 2048px) 100vw, 2048px" /></p>
+	</div><!-- .entry-content -->
+
+<div id="patreon-snippet"></div>
+	
+</article><!-- #post-## -->
+	<nav class="navigation post-navigation" aria-label="Posts">
+		<h2 class="screen-reader-text">Post navigation</h2>
+		<div class="nav-links"><div class="nav-previous"><a href="https://witchculttranslation.com/2024/01/31/arc-8-chapter-48-the-curse-of-thorns/" rel="prev"><span class="meta-nav" aria-hidden="true">Previous Post</span> <span class="screen-reader-text">Previous post:</a></div><div class="nav-next"><a href="https://witchculttranslation.com/2024/02/06/arc-8-chapter-50-eugard-vollachia/" rel="next"><span class="meta-nav" aria-hidden="true">Next Post</span> <span class="screen-reader-text">Next post:</a></div></div>
+	</nav><div class="clearfix"></div>
+<div id="socials">
+  <a id="socials-discord" class="social-link" href="https://discord.gg/wct" target="_blank">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="50px" height="50px">
+      <path d="M 41.625 10.769531 C 37.644531 7.566406 31.347656 7.023438 31.078125 7.003906 C 30.660156 6.96875 30.261719 7.203125 30.089844 7.589844 C 30.074219 7.613281 29.9375 7.929688 29.785156 8.421875 C 32.417969 8.867188 35.652344 9.761719 38.578125 11.578125 C 39.046875 11.867188 39.191406 12.484375 38.902344 12.953125 C 38.710938 13.261719 38.386719 13.429688 38.050781 13.429688 C 37.871094 13.429688 37.6875 13.378906 37.523438 13.277344 C 32.492188 10.15625 26.210938 10 25 10 C 23.789063 10 17.503906 10.15625 12.476563 13.277344 C 12.007813 13.570313 11.390625 13.425781 11.101563 12.957031 C 10.808594 12.484375 10.953125 11.871094 11.421875 11.578125 C 14.347656 9.765625 17.582031 8.867188 20.214844 8.425781 C 20.0625 7.929688 19.925781 7.617188 19.914063 7.589844 C 19.738281 7.203125 19.34375 6.960938 18.921875 7.003906 C 18.652344 7.023438 12.355469 7.566406 8.320313 10.8125 C 6.214844 12.761719 2 24.152344 2 34 C 2 34.175781 2.046875 34.34375 2.132813 34.496094 C 5.039063 39.605469 12.972656 40.941406 14.78125 41 C 14.789063 41 14.800781 41 14.8125 41 C 15.132813 41 15.433594 40.847656 15.621094 40.589844 L 17.449219 38.074219 C 12.515625 36.800781 9.996094 34.636719 9.851563 34.507813 C 9.4375 34.144531 9.398438 33.511719 9.765625 33.097656 C 10.128906 32.683594 10.761719 32.644531 11.175781 33.007813 C 11.234375 33.0625 15.875 37 25 37 C 34.140625 37 38.78125 33.046875 38.828125 33.007813 C 39.242188 32.648438 39.871094 32.683594 40.238281 33.101563 C 40.601563 33.515625 40.5625 34.144531 40.148438 34.507813 C 40.003906 34.636719 37.484375 36.800781 32.550781 38.074219 L 34.378906 40.589844 C 34.566406 40.847656 34.867188 41 35.1875 41 C 35.199219 41 35.210938 41 35.21875 41 C 37.027344 40.941406 44.960938 39.605469 47.867188 34.496094 C 47.953125 34.34375 48 34.175781 48 34 C 48 24.152344 43.785156 12.761719 41.625 10.769531 Z M 18.5 30 C 16.566406 30 15 28.210938 15 26 C 15 23.789063 16.566406 22 18.5 22 C 20.433594 22 22 23.789063 22 26 C 22 28.210938 20.433594 30 18.5 30 Z M 31.5 30 C 29.566406 30 28 28.210938 28 26 C 28 23.789063 29.566406 22 31.5 22 C 33.433594 22 35 23.789063 35 26 C 35 28.210938 33.433594 30 31.5 30 Z" />
+    </svg>
+    <div> WCT Discord </div>
+  </a>
+  <a id="socials-x" class="social-link" href="https://x.com/WCTranslations" target="_blank">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="50px" height="50px">
+      <path d="M 50.0625 10.4375 C 48.214844 11.257813 46.234375 11.808594 44.152344 12.058594 C 46.277344 10.785156 47.910156 8.769531 48.675781 6.371094 C 46.691406 7.546875 44.484375 8.402344 42.144531 8.863281 C 40.269531 6.863281 37.597656 5.617188 34.640625 5.617188 C 28.960938 5.617188 24.355469 10.21875 24.355469 15.898438 C 24.355469 16.703125 24.449219 17.488281 24.625 18.242188 C 16.078125 17.8125 8.503906 13.71875 3.429688 7.496094 C 2.542969 9.019531 2.039063 10.785156 2.039063 12.667969 C 2.039063 16.234375 3.851563 19.382813 6.613281 21.230469 C 4.925781 21.175781 3.339844 20.710938 1.953125 19.941406 C 1.953125 19.984375 1.953125 20.027344 1.953125 20.070313 C 1.953125 25.054688 5.5 29.207031 10.199219 30.15625 C 9.339844 30.390625 8.429688 30.515625 7.492188 30.515625 C 6.828125 30.515625 6.183594 30.453125 5.554688 30.328125 C 6.867188 34.410156 10.664063 37.390625 15.160156 37.472656 C 11.644531 40.230469 7.210938 41.871094 2.390625 41.871094 C 1.558594 41.871094 0.742188 41.824219 -0.0585938 41.726563 C 4.488281 44.648438 9.894531 46.347656 15.703125 46.347656 C 34.617188 46.347656 44.960938 30.679688 44.960938 17.09375 C 44.960938 16.648438 44.949219 16.199219 44.933594 15.761719 C 46.941406 14.3125 48.683594 12.5 50.0625 10.4375 Z" />
+    </svg>
+    <div> WCT Twitter </div>
+  </a>
+<!--   <a id="socials-patreon" class="social-link" href="https://www.patreon.com/WCTranslations/membership" target="_blank">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="50px" height="50px">
+      <path d="M15 7H9C8.447 7 8 7.447 8 8v33c0 .553.447 1 1 1h6c.553 0 1-.447 1-1V8C16 7.447 15.553 7 15 7zM31 7A13 13 0 1031 33 13 13 0 1031 7z" />
+    </svg>
+    <div> Support Us </div>
+  </a> -->
+
+  <a id="socials-reddit" class="social-link" href="https://www.reddit.com/r/ReZero/" target="_blank">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="50px" height="50px">
+      <path d="M 29 3 C 26.894531 3 24.433594 4.652344 24.0625 12.03125 C 24.375 12.023438 24.683594 12 25 12 C 25.351563 12 25.714844 12.019531 26.0625 12.03125 C 26.300781 7.597656 27.355469 5 29 5 C 29.703125 5 30.101563 5.382813 30.84375 6.1875 C 31.710938 7.128906 32.84375 8.351563 35.0625 8.8125 C 35.027344 8.550781 35 8.269531 35 8 C 35 7.578125 35.042969 7.179688 35.125 6.78125 C 33.75 6.40625 33.023438 5.613281 32.3125 4.84375 C 31.519531 3.984375 30.609375 3 29 3 Z M 41 4 C 38.792969 4 37 5.796875 37 8 C 37 10.203125 38.792969 12 41 12 C 43.207031 12 45 10.203125 45 8 C 45 5.796875 43.207031 4 41 4 Z M 25 14 C 12.867188 14 3 20.179688 3 29 C 3 37.820313 12.867188 45 25 45 C 37.132813 45 47 37.820313 47 29 C 47 20.179688 37.132813 14 25 14 Z M 7.5 14.9375 C 6.039063 14.9375 4.652344 15.535156 3.59375 16.59375 C 1.871094 18.316406 1.515625 20.792969 2.5 22.84375 C 4.011719 19.917969 6.613281 17.421875 9.96875 15.5625 C 9.207031 15.175781 8.363281 14.9375 7.5 14.9375 Z M 42.5 14.9375 C 41.636719 14.9375 40.792969 15.175781 40.03125 15.5625 C 43.386719 17.421875 45.988281 19.917969 47.5 22.84375 C 48.484375 20.792969 48.128906 18.316406 46.40625 16.59375 C 45.347656 15.535156 43.960938 14.9375 42.5 14.9375 Z M 17 23 C 18.65625 23 20 24.34375 20 26 C 20 27.65625 18.65625 29 17 29 C 15.34375 29 14 27.65625 14 26 C 14 24.34375 15.34375 23 17 23 Z M 33 23 C 34.65625 23 36 24.34375 36 26 C 36 27.65625 34.65625 29 33 29 C 31.34375 29 30 27.65625 30 26 C 30 24.34375 31.34375 23 33 23 Z M 16.0625 34 C 16.3125 34.042969 16.558594 34.183594 16.71875 34.40625 C 16.824219 34.554688 19.167969 37.6875 25 37.6875 C 30.910156 37.6875 33.257813 34.46875 33.28125 34.4375 C 33.597656 33.988281 34.234375 33.867188 34.6875 34.1875 C 35.136719 34.503906 35.222656 35.109375 34.90625 35.5625 C 34.789063 35.730469 31.9375 39.6875 25 39.6875 C 18.058594 39.6875 15.210938 35.730469 15.09375 35.5625 C 14.777344 35.109375 14.859375 34.503906 15.3125 34.1875 C 15.539063 34.027344 15.8125 33.957031 16.0625 34 Z" />
+    </svg>
+    <div> r/ReZero </div>
+  </a>
+  <a id="socials-wiki" class="social-link" href="https://rezero.fandom.com/wiki/Re:Zero_Wiki" target="_blank">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="50px" height="50px">
+      <path d="M40.828,23.414L19.707,2.293c-0.287-0.286-0.717-0.374-1.09-0.217C18.244,2.23,18,2.596,18,3v16.796l-6.341-5.549c-0.295-0.258-0.715-0.32-1.072-0.157C10.229,14.252,10,14.607,10,15v18.758c0,1.054,0.427,2.084,1.172,2.828l8.242,8.242C20.17,45.584,21.175,46,22.243,46h7.515c1.068,0,2.072-0.416,2.829-1.172l8.242-8.242C41.573,35.842,42,34.812,42,33.758v-7.516C42,25.188,41.573,24.158,40.828,23.414z M34,32.048c0,0.602-0.271,1.172-0.739,1.552l-6.107,4.962c-0.673,0.546-1.636,0.546-2.309,0L18.739,33.6C18.271,33.221,18,32.65,18,32.048v-3.22c0-0.53,0.211-1.039,0.586-1.414l2.023-2.023c0.492-0.492,1.29-0.492,1.783,0L26,29l3.609-3.609c0.492-0.492,1.29-0.492,1.783,0l2.023,2.023C33.789,27.789,34,28.298,34,28.828V32.048z" />
+    </svg>
+    <div> Re:Zero Wiki </div>
+  </a>
+  <a id="socials-rzdb" class="social-link" href="https://rezerodb.com" target="_blank">
+    <svg width="48.590435" height="50.000027" viewBox="0 0 12.85622 13.229174" version="1.1" id="svg1" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg">
+      <defs id="defs1" />
+      <g inkscape:label="Layer 1" inkscape:groupmode="layer" id="layer1" transform="translate(-0.23005422,-0.01449334)">
+        <path id="path1-1" style="fill-opacity:1;fill-rule:nonzero;stroke-width:0;stroke-dasharray:none" d="M 5.6352709,0.01496545 C 4.6647348,0.00615096 3.7614543,0.1207623 2.9254485,0.35887913 2.0894425,0.59699584 1.4312131,0.89686175 0.95074998,1.2584467 0.47028679,1.6200313 0.23005422,2.0345486 0.23005422,2.5019629 v 0.8201785 c 0,0.4497756 0.24023257,0.864259 0.72069576,1.2434807 0.48046312,0.3792226 1.13869252,0.6835025 1.97469852,0.9128 0.8360058,0.2292974 1.7392863,0.339536 2.7098224,0.3307178 C 6.6058069,5.8003531 7.509087,5.6900803 8.3450934,5.4784221 9.1810992,5.2667619 9.8393289,4.962484 10.319792,4.5656221 10.800255,4.1687622 11.040487,3.7542788 11.040487,3.3221414 V 2.5019629 c 0,-0.4497757 -0.240232,-0.8642936 -0.720695,-1.2435162 C 9.8393289,0.87922364 9.1810992,0.57935737 8.3450934,0.35887913 7.509087,0.13840088 6.6058069,0.02378421 5.6352709,0.01496545 Z M 0.23005422,4.4068797 v 1.4022602 c 0,0.4497747 0.24023257,0.8642582 0.72069576,1.2434808 C 1.4312131,7.4318434 2.0894425,7.7317086 2.9254485,7.9521878 3.5119519,8.1068653 4.1323239,8.2060566 4.7850403,8.2522195 V 7.105899 c 0,-0.1543297 0.034366,-0.3281364 0.1150008,-0.4880888 C 4.1801699,6.588137 3.5171512,6.5037869 2.9110556,6.364722 2.1038773,6.1795204 1.4552505,5.9237776 0.96517765,5.5974697 0.47510527,5.2711618 0.23005422,4.8742935 0.23005422,4.4068797 Z m 10.81043278,0 c 0,0.4497756 -0.245015,0.8466439 -0.735088,1.19059 C 9.8550031,5.91357 9.2689783,6.1542117 8.5507448,6.3213331 8.7438192,6.4177771 8.9233281,6.5466107 9.0818002,6.6968125 9.0956192,6.6622765 9.0892902,6.6273235 9.1073122,6.5938806 9.1968872,6.4276083 9.463588,6.1425658 9.8322306,6.1425658 h 1.1622624 c 0.03054,-0.108909 0.046,-0.2200333 0.046,-0.333426 z M 0.23005422,6.8938773 v 1.3890283 c 0,0.4497757 0.24023257,0.8642591 0.72069576,1.2434806 0.48046312,0.3792224 1.13869252,0.6835018 1.97469852,0.9127988 0.5865034,0.160865 1.2068764,0.261782 1.8595918,0.305452 V 9.0932307 C 4.1098037,9.0569404 3.4844587,8.9770179 2.9110556,8.8517198 2.1038773,8.675338 1.4552505,8.4151825 0.96517765,8.0712364 0.47510527,7.7272893 0.23005422,7.3348338 0.23005422,6.8938773 Z M 6.2225604,7.580087 V 8.0956229 L 6.7187427,7.5994411 h 0.6835695 c 0.2687354,0 0.5745921,0.1269288 0.8093748,0.3343065 C 8.1880542,7.8879418 8.1925645,7.7885728 8.1650576,7.7507592 8.0502122,7.5951633 8.0169716,7.580087 7.8369097,7.580087 Z m 4.5905276,0 c -0.05942,0.084954 -0.129486,0.1678003 -0.212478,0.2480901 h 0.439877 V 7.580087 Z M 9.7776515,9.2463426 c -0.029063,0.2569212 -0.074685,0.5020016 -0.1564558,0.72872 0.057411,-0.029139 0.1132654,-0.0591 0.1677167,-0.089778 L 10.126035,9.2656979 H 9.8321965 c -0.021547,0 -0.033704,-0.017504 -0.054545,-0.019355 z M 0.23005422,9.3676435 v 1.4022585 c 0,0.449776 0.24023257,0.864262 0.72069576,1.243483 0.48046312,0.379223 1.13869252,0.679086 1.97469852,0.899565 0.5932838,0.156466 1.221148,0.256295 1.8821838,0.301723 -0.014365,-0.07362 -0.022592,-0.14655 -0.022592,-0.215292 V 11.572347 C 4.1098054,11.538707 3.4844605,11.45705 2.9110574,11.325486 2.1038791,11.140284 1.4552524,10.884542 0.9651795,10.558235 0.47510711,10.231926 0.23005598,9.8350582 0.23005598,9.3676435 Z M 6.2225604,9.7539613 v 0.9966567 c 0.014815,-8.07e-4 0.02977,-0.0014 0.044553,-0.0022 l 0.4780237,-0.478024 h 0.4249221 c 0.1036462,0 0.1963928,0.0019 0.3131929,0.02288 0.099602,0.01789 0.2595471,0.03932 0.4487454,0.239961 0.0073,-0.0015 0.014704,-0.0029 0.021996,-0.0044 l 0.059754,-0.525849 C 7.7665246,10.146802 7.5025415,10.250134 7.244841,10.250134 H 6.7187476 Z m 4.5316196,1.3636207 -0.39589,0.728439 v 0.134564 c 0.244412,-0.199619 0.422212,-0.409002 0.534891,-0.627965 z" />
+        <path style="color:#000000;-inkscape-font-specification:BorisBlackBloxx;display:inline;stroke:none;stroke-width:0;stroke-linecap:round;stroke-linejoin:bevel;stroke-miterlimit:5.2;stroke-dasharray:none;paint-order:stroke markers fill" d="m 7.1702109,10.988736 q 0.2368168,0 0.2719014,0.04884 0.021927,0.02442 0.039472,0.06512 0.021926,0.04069 0.039472,0.0814 l -0.0044,-0.01629 0.5613464,1.937454 q 0.017541,0.05698 0.048241,0.09769 0.035084,0.04071 0.070168,0.04071 h 1.1139202 q 0.083325,0 0.118409,-0.113963 0.039472,-0.122109 -0.0044,-0.260497 L 8.8235857,10.988732 Q 8.7578026,10.82592 8.6569362,10.663109 8.5604549,10.500299 8.420118,10.361908 8.5385269,10.288638 8.6350085,10.199097 8.7358752,10.101412 8.8104287,9.9955837 9.1130296,9.5804153 9.1130296,8.6523925 q 0,-0.8221964 -0.368383,-1.3269106 -0.3420701,-0.464012 -0.907801,-0.464012 H 5.6353153 q -0.052626,0 -0.092095,0.073263 -0.039472,0.073263 -0.039472,0.1709514 V 12.99945 q 0,0.09769 0.039472,0.170951 0.039472,0.07326 0.092095,0.07326 h 0.9735842 q 0.057012,0 0.096481,-0.07326 0.039472,-0.07327 0.039472,-0.170951 V 10.988733 Z M 7.402643,8.3186326 q 0.2412034,0 0.368383,0.1383896 0.1271796,0.1383896 0.1271796,0.4395904 0,0.3581846 -0.1666493,0.4965741 Q 7.5649064,9.5315761 7.2447644,9.5315761 H 6.7185028 V 8.3186326 Z m 5.683629,3.3539074 q 0,-0.09769 -0.03948,-0.170951 -0.03948,-0.07326 -0.09209,-0.07326 h -1.59194 l 1.635796,-2.9713097 q 0.01316,-0.024418 0.02631,-0.089542 0.01315,-0.065124 0.01315,-0.097685 V 7.1056936 q 0,-0.097686 -0.03948,-0.1709515 -0.03948,-0.073263 -0.09209,-0.073263 H 9.8322183 q -0.052625,0 -0.092095,0.073263 -0.039472,0.073263 -0.039472,0.1709515 v 1.1885211 q 0,0.1058273 0.039472,0.1790926 0.039472,0.073263 0.092095,0.073263 H 11.336449 L 9.6787258,11.591137 q -0.00876,0.02445 -0.026315,0.08955 -0.013158,0.05698 -0.013158,0.0814 v 1.237365 q 0,0.09769 0.039472,0.170955 0.039472,0.07326 0.096481,0.07326 h 3.1794972 q 0.05263,0 0.09209,-0.07326 0.03948,-0.07326 0.03948,-0.170955 z" id="path10" />
+      </g>
+    </svg>
+    <div> Re:ZeroDB </div>
+  </a>
+</div>
+<div id="comments" class="comments-area clearfix">
+
+			<h2 class="comments-title">
+			42 thoughts on &ldquo;Arc 8, Chapter 49 – “The King of Thorns”&rdquo;		</h2>
+		
+		<ol class="comment-list">
+					<li id="comment-28273" class="comment even thread-even depth-1">
+			<article id="div-comment-28273" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/2922b497166e033ddffc13eed39730bc3aebfa207aa4ea8e08d87e69f4b2f733?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/2922b497166e033ddffc13eed39730bc3aebfa207aa4ea8e08d87e69f4b2f733?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">OGAquarius</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28273"><time datetime="2024-02-02T23:49:15+00:00">February 2, 2024 at 11:49 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Eugard‘s had one helluva life, that’s for sure</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28273" data-commentid="28273" data-postid="10297" data-belowelement="div-comment-28273" data-respondelement="respond" data-replyto="Reply to OGAquarius" aria-label="Reply to OGAquarius">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+		<li id="comment-28274" class="comment odd alt thread-odd thread-alt depth-1">
+			<article id="div-comment-28274" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28274"><time datetime="2024-02-02T23:50:15+00:00">February 2, 2024 at 11:50 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Eugard is a poor soul&#8230;&#8230;.</p>
+<p>He didn&#8217;t even know if it was him who was spreading the curse or someone else&#8230;&#8230;&#8230;&#8230;..probably was living with the guilt.</p>
+<p>Yorna/Iris is a true gem in this Land of Lunatics.</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28274" data-commentid="28274" data-postid="10297" data-belowelement="div-comment-28274" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+		<li id="comment-28277" class="comment even thread-even depth-1">
+			<article id="div-comment-28277" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">JuanZero</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28277"><time datetime="2024-02-03T00:13:58+00:00">February 3, 2024 at 12:13 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Gracias por la traducción</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28277" data-commentid="28277" data-postid="10297" data-belowelement="div-comment-28277" data-respondelement="respond" data-replyto="Reply to JuanZero" aria-label="Reply to JuanZero">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+		<li id="comment-28292" class="comment odd alt thread-odd thread-alt depth-1 parent">
+			<article id="div-comment-28292" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Nameless</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28292"><time datetime="2024-02-03T09:38:15+00:00">February 3, 2024 at 9:38 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>So both Eugard and Iris were tortured souls. Iris is really the best girl if she approached him when suffering from pain.</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28292" data-commentid="28292" data-postid="10297" data-belowelement="div-comment-28292" data-respondelement="respond" data-replyto="Reply to Nameless" aria-label="Reply to Nameless">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-28303" class="comment even depth-2 parent">
+			<article id="div-comment-28303" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Eugard Vollachia</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28303"><time datetime="2024-02-03T16:12:37+00:00">February 3, 2024 at 4:12 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>OnG</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28303" data-commentid="28303" data-postid="10297" data-belowelement="div-comment-28303" data-respondelement="respond" data-replyto="Reply to Eugard Vollachia" aria-label="Reply to Eugard Vollachia">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-77482" class="comment odd alt depth-3">
+			<article id="div-comment-77482" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Live [The Fool] Reaction</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-77482"><time datetime="2026-04-09T11:56:09+00:00">April 9, 2026 at 11:56 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Eugard Vollachia!?</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-77482" data-commentid="77482" data-postid="10297" data-belowelement="div-comment-77482" data-respondelement="respond" data-replyto="Reply to Live [The Fool] Reaction" aria-label="Reply to Live [The Fool] Reaction">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+		<li id="comment-28307" class="comment even thread-even depth-1 parent">
+			<article id="div-comment-28307" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28307"><time datetime="2024-02-03T18:58:07+00:00">February 3, 2024 at 6:58 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Halibel: [Supposin’ that kid went ‘n sent me here predictin’ that I’d get these feelin’s, then, lil’ Ana, ya really gotta watch out</p>
+<p>Halibel understands the reason for Subaru&#8217;s predictions but wonders how she knows</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28307" data-commentid="28307" data-postid="10297" data-belowelement="div-comment-28307" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-28326" class="comment odd alt depth-2 parent">
+			<article id="div-comment-28326" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28326"><time datetime="2024-02-04T07:19:43+00:00">February 4, 2024 at 7:19 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Maybe they attack Anastasia in one of Subaru&#8217;s cycles</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28326" data-commentid="28326" data-postid="10297" data-belowelement="div-comment-28326" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-28356" class="comment even depth-3 parent">
+			<article id="div-comment-28356" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/2922b497166e033ddffc13eed39730bc3aebfa207aa4ea8e08d87e69f4b2f733?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/2922b497166e033ddffc13eed39730bc3aebfa207aa4ea8e08d87e69f4b2f733?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">OGAquarius</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28356"><time datetime="2024-02-05T08:24:46+00:00">February 5, 2024 at 8:24 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>That’s not what’s being implied. Halibel recognizes how amazing Subaru is, but he also realizes that he is someone to definitely keep an eye on. His potential is incredible in his eyes. </p>
+<p>Also, there’s no way he could’ve seen Anastasia get attacked in any of the loops here. Subaru’s party is in Lupugana while Anastasia’s party is in Garkla. There’s a pretty large gap between them presently.</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28356" data-commentid="28356" data-postid="10297" data-belowelement="div-comment-28356" data-respondelement="respond" data-replyto="Reply to OGAquarius" aria-label="Reply to OGAquarius">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-28383" class="comment odd alt depth-4 parent">
+			<article id="div-comment-28383" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28383"><time datetime="2024-02-05T21:30:44+00:00">February 5, 2024 at 9:30 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Distance is not a problem, remember, Subaru defeated Petelgause and the white whale in a time that could only be reached in 3 days, even with the dragon car. </p>
+<p>If Halibel is worried about Anastasia, it&#8217;s because Subaru mentioned there would be an attack.</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28383" data-commentid="28383" data-postid="10297" data-belowelement="div-comment-28383" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-28385" class="comment even depth-5">
+			<article id="div-comment-28385" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28385"><time datetime="2024-02-05T21:35:05+00:00">February 5, 2024 at 9:35 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>I accidentally posted the same comment twice </p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28385" data-commentid="28385" data-postid="10297" data-belowelement="div-comment-28385" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+		<li id="comment-28384" class="comment odd alt depth-4 parent">
+			<article id="div-comment-28384" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28384"><time datetime="2024-02-05T21:31:10+00:00">February 5, 2024 at 9:31 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Distance is not a problem, remember, Subaru defeated Petelgause and the white whale in a time that could only be reached in 3 days, even with the dragon car. </p>
+<p>If Halibel is worried about Anastasia, it&#8217;s because Subaru mentioned there would be an attack.</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28384" data-commentid="28384" data-postid="10297" data-belowelement="div-comment-28384" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-28397" class="comment even depth-5 parent">
+			<article id="div-comment-28397" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28397"><time datetime="2024-02-06T03:59:48+00:00">February 6, 2024 at 3:59 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Do you even realize what you&#8217;re saying? 3 days? They are in a situation where they can&#8217;t even waste 3 minutes lmao. If Anastasia was really killed in Garkla, it&#8217;d just be a repeat of the Rem situation in arc 3 all over again. His save point would&#8217;ve gotten updated by the time he got the news, and we definitely won&#8217;t be seeing this &#8216;perfect&#8217; loop here rn</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28397" data-commentid="28397" data-postid="10297" data-belowelement="div-comment-28397" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-28399" class="comment odd alt depth-6 parent">
+			<article id="div-comment-28399" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28399"><time datetime="2024-02-06T05:07:28+00:00">February 6, 2024 at 5:07 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>It may be as you say and I want to see Subaru&#8217;s deaths for some reason (I&#8217;m not a sadist!!!)</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28399" data-commentid="28399" data-postid="10297" data-belowelement="div-comment-28399" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-33034" class="comment even depth-7">
+			<article id="div-comment-33034" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/adc0d7365286c8ce1d2b62f31709dc11cc20d3e72c1ba437cbcf482812499a8f?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/adc0d7365286c8ce1d2b62f31709dc11cc20d3e72c1ba437cbcf482812499a8f?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">PrinceMayuri</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-33034"><time datetime="2024-07-07T09:51:42+00:00">July 7, 2024 at 9:51 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>I get ya man it didn&#8217;t hit the same if it weren&#8217;t properly shown because up until now RBD is always this thing that give tension  everytime it triggers but it also show that at this point it doesn&#8217;t matter anymore how much Subaru died we&#8217;re gonna loose paper for counting at this point so long he learns from it it&#8217;s all pronto</p>
+				</div><!-- .comment-content -->
+
+							</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+		<li id="comment-76071" class="comment odd alt depth-3">
+			<article id="div-comment-76071" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Krios</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-76071"><time datetime="2026-03-24T23:18:31+00:00">March 24, 2026 at 11:18 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Nah he said that since subaru is their rival in the imperial selection ceremony</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-76071" data-commentid="76071" data-postid="10297" data-belowelement="div-comment-76071" data-respondelement="respond" data-replyto="Reply to Krios" aria-label="Reply to Krios">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+		<li id="comment-41191" class="comment even depth-2">
+			<article id="div-comment-41191" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-41191"><time datetime="2025-02-01T17:44:11+00:00">February 1, 2025 at 5:44 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>? Halibel knows she knows just because she has experience with him. </p>
+<p>In this line I just think Halibel is saying watch out because he&#8217;s scary or/and because she&#8217;s a king candidate in which Subaru is her opponent. Think it&#8217;s more of the latter which would be a mix of both technically, but just being the former it could be that she&#8217;s close with a scary guy.</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-41191" data-commentid="41191" data-postid="10297" data-belowelement="div-comment-41191" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+		<li id="comment-28352" class="comment odd alt thread-odd thread-alt depth-1">
+			<article id="div-comment-28352" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">George Soros</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28352"><time datetime="2024-02-05T07:13:43+00:00">February 5, 2024 at 7:13 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>danke für die Übersetzung</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28352" data-commentid="28352" data-postid="10297" data-belowelement="div-comment-28352" data-respondelement="respond" data-replyto="Reply to George Soros" aria-label="Reply to George Soros">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+		<li id="comment-28353" class="comment even thread-even depth-1 parent">
+			<article id="div-comment-28353" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28353"><time datetime="2024-02-05T07:40:44+00:00">February 5, 2024 at 7:40 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Mad prince from gusteko hun, is it the first time he&#8217;s bein&#8217; mentioned?</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28353" data-commentid="28353" data-postid="10297" data-belowelement="div-comment-28353" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-28354" class="comment odd alt depth-2 parent">
+			<article id="div-comment-28354" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/10a30c56203431c3d3476c3df4e11a50642e54d775ef3e47720f095427012c27?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/10a30c56203431c3d3476c3df4e11a50642e54d775ef3e47720f095427012c27?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Ciel</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28354"><time datetime="2024-02-05T08:02:54+00:00">February 5, 2024 at 8:02 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>It’s far from being the first time he’s mentioned, however the fact he’s imprisoned is new information.</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28354" data-commentid="28354" data-postid="10297" data-belowelement="div-comment-28354" data-respondelement="respond" data-replyto="Reply to Ciel" aria-label="Reply to Ciel">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-28360" class="comment even depth-3 parent">
+			<article id="div-comment-28360" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/444d00d835cbf53e9088f2ba2402856ff472a9a2cdcef35a4dcda40ff247cbbb?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/444d00d835cbf53e9088f2ba2402856ff472a9a2cdcef35a4dcda40ff247cbbb?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">garcar</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28360"><time datetime="2024-02-05T10:49:06+00:00">February 5, 2024 at 10:49 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>his imprisonment was also known prior to this. the fact that his prison is in the utmost north of gusteko is a new fact.</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28360" data-commentid="28360" data-postid="10297" data-belowelement="div-comment-28360" data-respondelement="respond" data-replyto="Reply to garcar" aria-label="Reply to garcar">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-28489" class="comment odd alt depth-4 parent">
+			<article id="div-comment-28489" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28489"><time datetime="2024-02-08T02:15:47+00:00">February 8, 2024 at 2:15 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Satella in the far west, mad prince in the far north and zarestia in the far east.<br />
+Lmao, they like locking strong ppl away.</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28489" data-commentid="28489" data-postid="10297" data-belowelement="div-comment-28489" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-28560" class="comment even depth-5 parent">
+			<article id="div-comment-28560" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28560"><time datetime="2024-02-09T20:05:40+00:00">February 9, 2024 at 8:05 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>I don&#8217;t know about the other two but Satella seems to be a walking apocalypse. Even if we had made good on M.A.D. during the Cold War we wouldn&#8217;t have quite destroyed half the planet. The seas and underground would still be just fine, amd the surface would eventually become inhabitable again, but Satella straight-up deleted half of the world &#8211; forget becoming inhabitable again, it no longer exists.</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28560" data-commentid="28560" data-postid="10297" data-belowelement="div-comment-28560" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-29433" class="comment odd alt depth-6">
+			<article id="div-comment-29433" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn"><a href="https://youtu.be/BmgQy18rTHo" class="url" rel="ugc external nofollow">Anonymous</a></b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-29433"><time datetime="2024-02-28T17:56:33+00:00">February 28, 2024 at 5:56 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>bro morroco wzsnt even in the cold war why would making good on their currency have decimated 20% of the population??</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-29433" data-commentid="29433" data-postid="10297" data-belowelement="div-comment-29433" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+		<li id="comment-34339" class="comment even depth-6">
+			<article id="div-comment-34339" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-34339"><time datetime="2024-08-19T14:48:57+00:00">August 19, 2024 at 2:48 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>was it stated that she &#8220;deleted&#8221; parts of the world?</p>
+<p>It was said she &#8220;swallowed up half the world&#8221;, but that was world as in surface, not physical world from my interpretation</p>
+<p>its strongly implied that kararagi is the way it is because satella orginally wiped out everything there leaving it an empty wasteland</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-34339" data-commentid="34339" data-postid="10297" data-belowelement="div-comment-34339" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+		<li id="comment-28615" class="comment odd alt thread-odd thread-alt depth-1 parent">
+			<article id="div-comment-28615" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28615"><time datetime="2024-02-10T17:48:13+00:00">February 10, 2024 at 5:48 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>They must have really hated his ass if they went that far to cast that curse on him instead of a basic murder curse lmao</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28615" data-commentid="28615" data-postid="10297" data-belowelement="div-comment-28615" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-30117" class="comment even depth-2">
+			<article id="div-comment-30117" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anon</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-30117"><time datetime="2024-03-21T15:52:59+00:00">March 21, 2024 at 3:52 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>I think it was just because of the Imperial Selection so I don’t think it was hate rather it was just in typical Vollachia fashion I gotta step on you so I get where I need to be, no hard feelings.</p>
+<p>Of course that doesn’t mean a royal did it, only that a person could have helped the royal.</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-30117" data-commentid="30117" data-postid="10297" data-belowelement="div-comment-30117" data-respondelement="respond" data-replyto="Reply to Anon" aria-label="Reply to Anon">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+		<li id="comment-28944" class="comment odd alt thread-even depth-1 parent">
+			<article id="div-comment-28944" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Re:zero starting life in another world from zero</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28944"><time datetime="2024-02-17T09:22:27+00:00">February 17, 2024 at 9:22 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Halibel : [ If he used his cursed technique &#8220;the curse of thorns&#8221; that might cause me a little trouble ]</p>
+<p>Groover : [ But would you lose ? ]</p>
+<p>Halibel : [ Nah i&#8217;d win ]</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28944" data-commentid="28944" data-postid="10297" data-belowelement="div-comment-28944" data-respondelement="respond" data-replyto="Reply to Re:zero starting life in another world from zero" aria-label="Reply to Re:zero starting life in another world from zero">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-28945" class="comment even depth-2 parent">
+			<article id="div-comment-28945" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Re:zero starting life in another world from zero</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-28945"><time datetime="2024-02-17T09:24:02+00:00">February 17, 2024 at 9:24 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Groovy*********************</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-28945" data-commentid="28945" data-postid="10297" data-belowelement="div-comment-28945" data-respondelement="respond" data-replyto="Reply to Re:zero starting life in another world from zero" aria-label="Reply to Re:zero starting life in another world from zero">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-30118" class="comment odd alt depth-3">
+			<article id="div-comment-30118" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anon</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-30118"><time datetime="2024-03-21T15:55:07+00:00">March 21, 2024 at 3:55 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>A great template, for a great future meme for 2030</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-30118" data-commentid="30118" data-postid="10297" data-belowelement="div-comment-30118" data-respondelement="respond" data-replyto="Reply to Anon" aria-label="Reply to Anon">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+		<li id="comment-29020" class="comment even thread-odd thread-alt depth-1">
+			<article id="div-comment-29020" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-29020"><time datetime="2024-02-19T11:31:14+00:00">February 19, 2024 at 11:31 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Tx for translation</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-29020" data-commentid="29020" data-postid="10297" data-belowelement="div-comment-29020" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+		<li id="comment-29336" class="comment odd alt thread-even depth-1">
+			<article id="div-comment-29336" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-29336"><time datetime="2024-02-26T19:04:32+00:00">February 26, 2024 at 7:04 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Thanks for the translation!</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-29336" data-commentid="29336" data-postid="10297" data-belowelement="div-comment-29336" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+		<li id="comment-31170" class="comment even thread-odd thread-alt depth-1">
+			<article id="div-comment-31170" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Aaa111</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-31170"><time datetime="2024-05-04T17:33:43+00:00">May 4, 2024 at 5:33 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p><a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/" rel="ugc">https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/</a></p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-31170" data-commentid="31170" data-postid="10297" data-belowelement="div-comment-31170" data-respondelement="respond" data-replyto="Reply to Aaa111" aria-label="Reply to Aaa111">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+		<li id="comment-31668" class="comment odd alt thread-even depth-1 parent">
+			<article id="div-comment-31668" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/b22d0a74d2968f28d86e78457c13a8de1444979efefbbf5cad4ed88b93c3fb3a?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/b22d0a74d2968f28d86e78457c13a8de1444979efefbbf5cad4ed88b93c3fb3a?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">lumen</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-31668"><time datetime="2024-05-24T21:20:04+00:00">May 24, 2024 at 9:20 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>bro the charadesign of Halibel is peak ! It&#8217;s my favorite one of the series so far (Emilia/Satella 2nd, Shotabaru 3rd, Vincent 4th, and Reinhard 5th)</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-31668" data-commentid="31668" data-postid="10297" data-belowelement="div-comment-31668" data-respondelement="respond" data-replyto="Reply to lumen" aria-label="Reply to lumen">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-31669" class="comment even depth-2">
+			<article id="div-comment-31669" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/b22d0a74d2968f28d86e78457c13a8de1444979efefbbf5cad4ed88b93c3fb3a?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/b22d0a74d2968f28d86e78457c13a8de1444979efefbbf5cad4ed88b93c3fb3a?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">lumen</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-31669"><time datetime="2024-05-24T21:21:05+00:00">May 24, 2024 at 9:21 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>(Natsumi Schawrtz is too peak to be included in the ranking)</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-31669" data-commentid="31669" data-postid="10297" data-belowelement="div-comment-31669" data-respondelement="respond" data-replyto="Reply to lumen" aria-label="Reply to lumen">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+		<li id="comment-32691" class="comment odd alt thread-odd thread-alt depth-1 parent">
+			<article id="div-comment-32691" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/c82fffd29a0bbda8e7d644625c89dde608d23be3ff56073cea0ea6e4213f385c?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/c82fffd29a0bbda8e7d644625c89dde608d23be3ff56073cea0ea6e4213f385c?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Kyoki</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-32691"><time datetime="2024-06-23T15:05:47+00:00">June 23, 2024 at 3:05 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>I am a bit confused why halibel is not getting cursed now . Is it because he is someone hated from the King and the curse only effects people acording to his feelings or did i miss something very important? He is prasing Subaru for seeing that he is not gonna get cursed but as to why i did not understand.</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-32691" data-commentid="32691" data-postid="10297" data-belowelement="div-comment-32691" data-respondelement="respond" data-replyto="Reply to Kyoki" aria-label="Reply to Kyoki">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-33315" class="comment even depth-2">
+			<article id="div-comment-33315" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-33315"><time datetime="2024-07-21T14:15:31+00:00">July 21, 2024 at 2:15 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Same</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-33315" data-commentid="33315" data-postid="10297" data-belowelement="div-comment-33315" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+		<li id="comment-62896" class="comment odd alt thread-even depth-1">
+			<article id="div-comment-62896" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-62896"><time datetime="2025-09-25T02:13:20+00:00">September 25, 2025 at 2:13 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Drawing at the end reminds me of jjk 120% panel lol</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-62896" data-commentid="62896" data-postid="10297" data-belowelement="div-comment-62896" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+		<li id="comment-68274" class="comment even thread-odd thread-alt depth-1">
+			<article id="div-comment-68274" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Rex</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-68274"><time datetime="2025-12-02T02:54:01+00:00">December 2, 2025 at 2:54 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>So Halibel is the freest among the 4 strongest. Ceci&#8217;s free doing whatever he wants as well, but he&#8217;s following Vincent or his Boss Subaru right now. </p>
+<p>So the thorn curse wasn&#8217;t even his own doing but something inflicted on him and affecting others now. He feels no pain though so it actually doesn&#8217;t affect him.</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-68274" data-commentid="68274" data-postid="10297" data-belowelement="div-comment-68274" data-respondelement="respond" data-replyto="Reply to Rex" aria-label="Reply to Rex">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+		<li id="comment-83927" class="comment odd alt thread-even depth-1">
+			<article id="div-comment-83927" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Ez</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-83927"><time datetime="2026-06-17T19:51:32+00:00">June 17, 2026 at 7:51 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Poor eugard, but we got sm lire drops!<br />
+1.) eugard is actually cursed, but can’t feel the pain so ppl get the srong idea.<br />
+2.)Halibel is the freest of the 4 strongest, and preferably doesn’t choose a country.<br />
+3.)the mad prince commited an atrocity of some sort and has been locked away in “the northmost tower”? I really want to see gusteko, its the only country we’re yet to see</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-83927" data-commentid="83927" data-postid="10297" data-belowelement="div-comment-83927" data-respondelement="respond" data-replyto="Reply to Ez" aria-label="Reply to Ez">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+		<li id="comment-86578" class="comment even thread-odd thread-alt depth-1 parent">
+			<article id="div-comment-86578" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">Anonymous</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-86578"><time datetime="2026-07-20T10:22:09+00:00">July 20, 2026 at 10:22 AM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Eugard&#8217;s Curse kinda reminds me of something  you&#8217;d see in Fire Punch for some reason.</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-86578" data-commentid="86578" data-postid="10297" data-belowelement="div-comment-86578" data-respondelement="respond" data-replyto="Reply to Anonymous" aria-label="Reply to Anonymous">Reply</a></div>			</article><!-- .comment-body -->
+		<ol class="children">
+		<li id="comment-89700" class="comment odd alt depth-2">
+			<article id="div-comment-89700" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='https://secure.gravatar.com/avatar/?s=32&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=64&#038;d=mm&#038;r=g 2x' class='avatar avatar-32 photo avatar-default' height='32' width='32' loading='lazy' decoding='async'/>						<b class="fn">angvard</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="https://witchculttranslation.com/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#comment-89700"><time datetime="2026-08-28T21:21:41+00:00">August 28, 2026 at 9:21 PM</time></a>					</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>fujimoto makes NIGHTMARE FUEL</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-89700" data-commentid="89700" data-postid="10297" data-belowelement="div-comment-89700" data-respondelement="respond" data-replyto="Reply to angvard" aria-label="Reply to angvard">Reply</a></div>			</article><!-- .comment-body -->
+		</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+		</ol><!-- .comment-list -->
+
+			<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="/2024/02/02/arc-8-chapter-49-the-king-of-thorns/#respond" style="display:none;">Cancel reply</a></small><h4>Please mark any spoilers past this chapter using [spoiler]Your comment.[/spoiler]</h4><form action="https://witchculttranslation.com/wp-comments-post.php" method="post" id="commentform" class="comment-form"><p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> <span class="required-field-message">Required fields are marked <span class="required">*</span></span></p><p class="comment-form-comment"><label for="comment">Comment <span class="required">*</span></label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required></textarea></p><p class="comment-form-author"><label for="author">Name</label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" autocomplete="name" /></p>
+<p class="comment-form-email"><label for="email">Email</label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" autocomplete="email" /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" autocomplete="url" /></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='10297' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="da71619422" /></p><p style="display: none !important;" class="akismet-fields-container" data-prefix="ak_"><label>&#916;<textarea name="ak_hp_textarea" cols="45" rows="8" maxlength="100"></textarea></label><input type="hidden" id="ak_js_1" name="ak_js" value="79"/><script>
+document.getElementById( "ak_js_1" ).setAttribute( "value", ( new Date() ).getTime() );
+</script>
+</p></form>	</div><!-- #respond -->
+	
+</div><!-- #comments -->
+
+		</main><!-- #main -->
+	</div><!-- #primary -->
+
+<aside id="secondary" class="widget-area" role="complementary">
+<section id="search-2" class="widget widget_search"><form method="get" class="search-form" id="search-form" action="https://witchculttranslation.com/">
+  <div class="top-section-search">
+    <input type="search" value="" name="s" id="s" placeholder="Search &hellip;" />
+    <input type="submit" value="search" class="search-subimit" />
+  </div>
+</form></section><section id="custom_html-6" class="widget_text widget widget_custom_html"><div class="textwidget custom-html-widget"><div class="title-widget"><h2 class="trelling widget-title"> <a href="https://witchculttranslation.com/trelling.php">WCT Translations Progress Monitor</a>
+</h2></div>
+
+</div></section><section id="rpwe_widget-2" class="widget rpwe_widget recent-posts-extended"><div class="title-widget"><h2 class="widget-title">Recent Posts</h2></div><div  id="recent-posts" class="rpwe-block"><div class="reader-switch-row"><label class="reader-switch"><input type="checkbox" class="reader-switch__input" data-reader-toggle="titles"><span class="reader-switch__track" aria-hidden="true"></span><span class="reader-switch__label">Hide Titles</span></label></div><ul class="rpwe-ul"><li class="rpwe-li rpwe-clearfix"><h3 class="rpwe-title"><a href="https://witchculttranslation.com/2026/12/07/arc-10-chapter-29-gray-star-mission/" target="_self">Arc 10, Chapter 29 – <span class="reader-spoiler">“Gray Star Mission”</span></a></h3><time class="rpwe-time published" datetime="2026-12-07T04:13:01+00:00">1 week ago</time></li><li class="rpwe-li rpwe-clearfix"><h3 class="rpwe-title"><a href="https://witchculttranslation.com/2026/11/30/arc-10-interlude-brothers-and-sisters/" target="_self">Arc 10, Interlude – <span class="reader-spoiler">“Brothers and Sisters”</span></a></h3><time class="rpwe-time published" datetime="2026-11-30T04:58:29+00:00">2 weeks ago</time></li><li class="rpwe-li rpwe-clearfix"><h3 class="rpwe-title"><a href="https://witchculttranslation.com/2026/11/20/arc-10-chapter-28-what-now/" target="_self">Arc 10, Chapter 28 – <span class="reader-spoiler">“What Now”</span></a></h3><time class="rpwe-time published" datetime="2026-11-20T14:55:31+00:00">4 weeks ago</time></li><li class="rpwe-li rpwe-clearfix"><h3 class="rpwe-title"><a href="https://witchculttranslation.com/2026/11/16/update-about-witch-cult-translations/" target="_self">Update about Witch Cult Translations</a></h3><time class="rpwe-time published" datetime="2026-11-16T10:52:44+00:00">4 weeks ago</time></li><li class="rpwe-li rpwe-clearfix"><h3 class="rpwe-title"><a href="https://witchculttranslation.com/2026/11/16/arc-10-chapter-27-the-sun-doth-not-rise-in-the-west/" target="_self">Arc 10, Chapter 27 – <span class="reader-spoiler">&#8220;The Sun Doth Not Rise in the West&#8221;</span></a></h3><time class="rpwe-time published" datetime="2026-11-16T10:52:11+00:00">4 weeks ago</time></li></ul></div><!-- Generated by http://wordpress.org/plugins/recent-posts-widget-extended/ --></section><section id="text-2" class="widget widget_text"><div class="title-widget"><h2 class="widget-title">Re: Zero IF Stories</h2></div>			<div class="textwidget"><ul>
+<li style="list-style-type: none;">
+<ul>
+<li><a href="https://witchculttranslation.com/2018/08/23/rezero-if-oboreru/">Re: Oboreru IF (Wrath Route)</a></li>
+</ul>
+</li>
+</ul>
+<hr />
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li><a href="https://remonwater.wordpress.com/2017/06/04/reif-starting-life-in-a-different-world-prologue-the-beginning/">Re: Rem IF (Sloth Route)</a></li>
+</ul>
+</li>
+</ul>
+<hr />
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li><a href="/wp-content/uploads/2019/02/ayamatsu-april-fools-2017.pdf?x97367">Re: Ayamatsu IF (Pride Route)</a></li>
+</ul>
+</li>
+</ul>
+<hr />
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li><a href="https://eminenttranslations.com/rezero/side-stories/lust-if-the-butterfly-dream/">Re: The Butterfly Dream (Lust Route)</a></li>
+</ul>
+</li>
+</ul>
+<hr />
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li><a href="https://witchculttranslation.com/2019/02/11/kasaneru-if-re-repeating-life-in-another-world-from-zero/"> Re: Kasaneru IF (Greed Route)</a></li>
+</ul>
+</li>
+</ul>
+<hr />
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li><a href="https://witchculttranslation.com/2019/04/05/tsugihagu-if-re-patching-together-a-life-in-another-world-from-zero/">Re: Tsugihagu IF (Gluttony Route)</a></li>
+</ul>
+</li>
+</ul>
+<hr />
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li><a href="https://witchculttranslation.com/2026/08/13/azamuku-if-re-deceiving-life-in-another-world-from-zero/">Re: Azamuku IF (Vollachia Route)</a></li>
+</ul>
+</li>
+</ul>
+<hr />
+<div id="gtx-trans" style="position: absolute; left: 246px; top: 210.6px;">
+<div class="gtx-trans-icon"></div>
+</div>
+</div>
+		</section><section id="do-etfw-2" class="widget widget-do-etfw">					<div class="title-widget"><h2 class="widget-title">Follow us on Twitter</h2></div>		
+		<a id="twitter-changer" class="twitter-timeline" data-height="550" data-tweet-limit="3" data-theme="light" data-link-color="#3b94d9" data-border-color="#f5f5f5" data-chrome="transparent" href="https://twitter.com/WCTranslations">Tweets by @WCTranslations</a><script>
+				var ix = document.getElementById('twitter-changer');
+				// check
+					 if (localStorage.getItem('dm') === null) {
+		// do nothing we on light mode and DEFAULT is light mode
+
+	}else if(localStorage.getItem('dm') == 'n'){
+		// do nothing again		
+	}else{
+				// change element shit
+			ix.setAttribute('data-theme', 'dark');
+	}
+				</script>
+</section><section id="custom_html-4" class="widget_text widget widget_custom_html"><div class="title-widget"><h2 class="widget-title">Language</h2></div><div class="textwidget custom-html-widget"><div>
+	<center>
+	<a href="https://ncode.syosetu.com/n2267be/"><img height=32 width=32 src="/wp-content/uploads/2020/08/jp.png?x97367" /></a>
+		<a href="https://traduccionesisekai.blogspot.com/">		<img height=32 width=32 src="/wp-content/uploads/2020/08/es.png?x97367" /></a>
+				<a href="https://pleiadestranslations.wordpress.com/">		<img height=32 width=32 src="https://witchculttranslation.com/wp-content/uploads/2022/02/br.png?x97367" /></a>
+			<a href="https://rezero.fandom.com/zh/f/p/4400000000000025340">		<img height=32 width=32 src="/wp-content/uploads/2020/08/cn.png?x97367" /></a>
+
+		<a href="https://rezerowebnovelfr.wordpress.com/">		<img height=32 width=32 src="/wp-content/uploads/2023/08/France-Flag.png?x97367" /></a>
+		<nav style="font-size:13px"><i>More language options coming soon.</i></nav>
+
+	</center>
+</div></div></section><section id="meta-2" class="widget widget_meta"><div class="title-widget"><h2 class="widget-title">Meta</h2></div>
+		<ul>
+						<li><a href="https://witchculttranslation.com/wp-login.php">Log in</a></li>
+			<li><a href="https://witchculttranslation.com/feed/">Entries feed</a></li>
+			<li><a href="https://witchculttranslation.com/comments/feed/">Comments feed</a></li>
+
+			<li><a href="https://wordpress.org/">WordPress.org</a></li>
+		</ul>
+
+		</section></aside><!-- #secondary -->
+
+	</div><!-- #content -->
+
+	<footer id="colophon" class="site-footer" role="contentinfo"  >
+		
+						<div class="site-info">
+					<div class="container">
+						<span class="copy-right-text ice-sep">Re:Zero © Tappei Nagatsuki</span>
+						<span class="sep ice-sep">WitchCultTranslations © 2026  </span>
+						<span class="sep ice-sep"><a href="https://x.com/Ringo1748607337">Header by Ringo</a></span>
+                                                <span class="sep ice-sep"><a href="/dmca-takedown-request/">DMCA Requests</a></span>
+
+						
+											</div>
+						
+	<a id="toTop" href="#" title="Go to Top">
+	    <i class="fa fa-angle-double-up"></i>
+	</a>
+				</div><!-- .site-info -->
+			</footer><!-- #colophon -->
+			</div><!-- #row -->
+		</div><!-- #page -->	
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/placid-next/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<button type="button" class="reader-fab" id="reader-options-open" aria-haspopup="dialog" aria-expanded="false" aria-controls="reader-options">
+	<svg class="reader-fab__icon" viewBox="0 0 50 50" width="26" height="26" aria-hidden="true" focusable="false"><path fill="currentColor" d="M 22.205078 2 A 1.0001 1.0001 0 0 0 21.21875 2.8378906 L 20.246094 8.7929688 C 19.076509 9.1331971 17.961243 9.5922728 16.910156 10.164062 L 11.996094 6.6542969 A 1.0001 1.0001 0 0 0 10.708984 6.7597656 L 6.8183594 10.646484 A 1.0001 1.0001 0 0 0 6.7070312 11.927734 L 10.164062 16.873047 C 9.583454 17.930271 9.1142098 19.051824 8.765625 20.232422 L 2.8359375 21.21875 A 1.0001 1.0001 0 0 0 2.0019531 22.205078 L 2.0019531 27.705078 A 1.0001 1.0001 0 0 0 2.8261719 28.691406 L 8.7597656 29.742188 C 9.1064607 30.920739 9.5727226 32.043065 10.154297 33.101562 L 6.6542969 37.998047 A 1.0001 1.0001 0 0 0 6.7597656 39.285156 L 10.648438 43.175781 A 1.0001 1.0001 0 0 0 11.927734 43.289062 L 16.882812 39.820312 C 17.936999 40.39548 19.054994 40.857928 20.228516 41.201172 L 21.21875 47.164062 A 1.0001 1.0001 0 0 0 22.205078 48 L 27.705078 48 A 1.0001 1.0001 0 0 0 28.691406 47.173828 L 29.751953 41.1875 C 30.920633 40.838997 32.033372 40.369697 33.082031 39.791016 L 38.070312 43.291016 A 1.0001 1.0001 0 0 0 39.351562 43.179688 L 43.240234 39.287109 A 1.0001 1.0001 0 0 0 43.34375 37.996094 L 39.787109 33.058594 C 40.355783 32.014958 40.813915 30.908875 41.154297 29.748047 L 47.171875 28.693359 A 1.0001 1.0001 0 0 0 47.998047 27.707031 L 47.998047 22.207031 A 1.0001 1.0001 0 0 0 47.160156 21.220703 L 41.152344 20.238281 C 40.80968 19.078827 40.350281 17.974723 39.78125 16.931641 L 43.289062 11.933594 A 1.0001 1.0001 0 0 0 43.177734 10.652344 L 39.287109 6.7636719 A 1.0001 1.0001 0 0 0 37.996094 6.6601562 L 33.072266 10.201172 C 32.023186 9.6248101 30.909713 9.1579916 29.738281 8.8125 L 28.691406 2.828125 A 1.0001 1.0001 0 0 0 27.705078 2 L 22.205078 2 z M 23.056641 4 L 26.865234 4 L 27.861328 9.6855469 A 1.0001 1.0001 0 0 0 28.603516 10.484375 C 30.066026 10.848832 31.439607 11.426549 32.693359 12.185547 A 1.0001 1.0001 0 0 0 33.794922 12.142578 L 38.474609 8.7792969 L 41.167969 11.472656 L 37.835938 16.220703 A 1.0001 1.0001 0 0 0 37.796875 17.310547 C 38.548366 18.561471 39.118333 19.926379 39.482422 21.380859 A 1.0001 1.0001 0 0 0 40.291016 22.125 L 45.998047 23.058594 L 45.998047 26.867188 L 40.279297 27.871094 A 1.0001 1.0001 0 0 0 39.482422 28.617188 C 39.122545 30.069817 38.552234 31.434687 37.800781 32.685547 A 1.0001 1.0001 0 0 0 37.845703 33.785156 L 41.224609 38.474609 L 38.53125 41.169922 L 33.791016 37.84375 A 1.0001 1.0001 0 0 0 32.697266 37.808594 C 31.44975 38.567585 30.074755 39.148028 28.617188 39.517578 A 1.0001 1.0001 0 0 0 27.876953 40.3125 L 26.867188 46 L 23.052734 46 L 22.111328 40.337891 A 1.0001 1.0001 0 0 0 21.365234 39.53125 C 19.90185 39.170557 18.522094 38.59371 17.259766 37.835938 A 1.0001 1.0001 0 0 0 16.171875 37.875 L 11.46875 41.169922 L 8.7734375 38.470703 L 12.097656 33.824219 A 1.0001 1.0001 0 0 0 12.138672 32.724609 C 11.372652 31.458855 10.793319 30.079213 10.427734 28.609375 A 1.0001 1.0001 0 0 0 9.6328125 27.867188 L 4.0019531 26.867188 L 4.0019531 23.052734 L 9.6289062 22.117188 A 1.0001 1.0001 0 0 0 10.435547 21.373047 C 10.804273 19.898143 11.383325 18.518729 12.146484 17.255859 A 1.0001 1.0001 0 0 0 12.111328 16.164062 L 8.8261719 11.46875 L 11.523438 8.7734375 L 16.185547 12.105469 A 1.0001 1.0001 0 0 0 17.28125 12.148438 C 18.536908 11.394293 19.919867 10.822081 21.384766 10.462891 A 1.0001 1.0001 0 0 0 22.132812 9.6523438 L 23.056641 4 z M 25 17 C 20.593567 17 17 20.593567 17 25 C 17 29.406433 20.593567 33 25 33 C 29.406433 33 33 29.406433 33 25 C 33 20.593567 29.406433 17 25 17 z M 25 19 C 28.325553 19 31 21.674447 31 25 C 31 28.325553 28.325553 31 25 31 C 21.674447 31 19 28.325553 19 25 C 19 21.674447 21.674447 19 25 19 z"/></svg>
+	<span class="screen-reader-text">Reading options</span>
+</button>
+
+<dialog class="reader-sheet" id="reader-options" aria-labelledby="reader-options-title" data-hidden-image-label="Hidden image. Activate to show it.">
+	<div class="reader-sheet__inner">
+		<div class="reader-sheet__head" data-reader-grab>
+			<span class="reader-sheet__grabber" aria-hidden="true"></span>
+			<h2 class="reader-sheet__title" id="reader-options-title">Reading options</h2>
+			<button type="button" class="reader-sheet__close" data-reader-close aria-label="Close reading options">
+				<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+			</button>
+		</div>
+
+		<div class="reader-sheet__body">
+
+			<section class="reader-section" aria-labelledby="reader-section-text">
+				<h3 class="reader-section__title" id="reader-section-text">Text</h3>
+
+				<fieldset class="reader-field" data-reader-presets>
+					<legend class="reader-field__label">Reading style</legend>
+					<div class="reader-choice reader-choice--pill">
+													<label class="reader-choice__item">
+								<input type="radio" class="reader-choice__input" name="reader-preset" value="default">
+								<span class="reader-choice__text">Default</span>
+							</label>
+													<label class="reader-choice__item">
+								<input type="radio" class="reader-choice__input" name="reader-preset" value="comfortable">
+								<span class="reader-choice__text">Comfortable</span>
+							</label>
+													<label class="reader-choice__item">
+								<input type="radio" class="reader-choice__input" name="reader-preset" value="large-print">
+								<span class="reader-choice__text">Large print</span>
+							</label>
+													<label class="reader-choice__item">
+								<input type="radio" class="reader-choice__input" name="reader-preset" value="dyslexia">
+								<span class="reader-choice__text">Dyslexia friendly</span>
+							</label>
+													<label class="reader-choice__item">
+								<input type="radio" class="reader-choice__input" name="reader-preset" value="compact">
+								<span class="reader-choice__text">Compact</span>
+							</label>
+												<label class="reader-choice__item" data-reader-custom hidden>
+							<input type="radio" class="reader-choice__input" name="reader-preset" value="custom" disabled>
+							<span class="reader-choice__text">Custom</span>
+						</label>
+					</div>
+				</fieldset>
+
+					<fieldset class="reader-field" data-reader-setting="size">
+		<legend class="reader-field__label">Text size</legend>
+		<div class="reader-choice reader-choice--seg">
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-size" value="small" aria-label="Small">
+					<span class="reader-choice__text">S</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-size" value="default" aria-label="Default">
+					<span class="reader-choice__text">M</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-size" value="large" aria-label="Large">
+					<span class="reader-choice__text">L</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-size" value="xlarge" aria-label="Extra large">
+					<span class="reader-choice__text">XL</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-size" value="xxlarge" aria-label="Largest">
+					<span class="reader-choice__text">XXL</span>
+				</label>
+					</div>
+	</fieldset>
+						<fieldset class="reader-field" data-reader-setting="font">
+		<legend class="reader-field__label">Font</legend>
+		<div class="reader-choice reader-choice--pill">
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-font" value="default">
+					<span class="reader-choice__text reader-font--default">Default</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-font" value="serif">
+					<span class="reader-choice__text reader-font--serif">Serif</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-font" value="open-sans">
+					<span class="reader-choice__text reader-font--open-sans">Open Sans</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-font" value="atkinson">
+					<span class="reader-choice__text reader-font--atkinson">Atkinson Hyperlegible</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-font" value="dyslexic">
+					<span class="reader-choice__text reader-font--dyslexic">OpenDyslexic</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-font" value="montserrat">
+					<span class="reader-choice__text reader-font--montserrat">Montserrat</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-font" value="monospace">
+					<span class="reader-choice__text reader-font--monospace">Monospace</span>
+				</label>
+					</div>
+	</fieldset>
+	
+				<details class="reader-fine">
+					<summary class="reader-fine__summary">Fine tune</summary>
+					<div class="reader-fine__body">
+							<fieldset class="reader-field" data-reader-setting="leading">
+		<legend class="reader-field__label">Line height</legend>
+		<div class="reader-choice reader-choice--seg">
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-leading" value="snug">
+					<span class="reader-choice__text">Snug</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-leading" value="default">
+					<span class="reader-choice__text">Normal</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-leading" value="relaxed">
+					<span class="reader-choice__text">Relaxed</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-leading" value="loose">
+					<span class="reader-choice__text">Loose</span>
+				</label>
+					</div>
+	</fieldset>
+		<fieldset class="reader-field" data-reader-setting="spacing">
+		<legend class="reader-field__label">Paragraph spacing</legend>
+		<div class="reader-choice reader-choice--seg">
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-spacing" value="compact">
+					<span class="reader-choice__text">Tight</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-spacing" value="default">
+					<span class="reader-choice__text">Normal</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-spacing" value="roomy">
+					<span class="reader-choice__text">Roomy</span>
+				</label>
+					</div>
+	</fieldset>
+		<fieldset class="reader-field" data-reader-setting="tracking">
+		<legend class="reader-field__label">Letter spacing</legend>
+		<div class="reader-choice reader-choice--seg">
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-tracking" value="default">
+					<span class="reader-choice__text">Normal</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-tracking" value="wide">
+					<span class="reader-choice__text">Wide</span>
+				</label>
+					</div>
+	</fieldset>
+		<fieldset class="reader-field" data-reader-setting="align">
+		<legend class="reader-field__label">Alignment</legend>
+		<div class="reader-choice reader-choice--seg">
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-align" value="default">
+					<span class="reader-choice__text">Theme</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-align" value="left">
+					<span class="reader-choice__text">Left</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-align" value="justify">
+					<span class="reader-choice__text">Justified</span>
+				</label>
+					</div>
+	</fieldset>
+						</div>
+				</details>
+			</section>
+
+			<section class="reader-section" aria-labelledby="reader-section-spoilers">
+				<h3 class="reader-section__title" id="reader-section-spoilers">Avoid spoilers</h3>
+					<fieldset class="reader-field" data-reader-setting="images">
+		<legend class="reader-field__label">Images</legend>
+		<div class="reader-choice reader-choice--seg">
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-images" value="show">
+					<span class="reader-choice__text">Show all</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-images" value="first">
+					<span class="reader-choice__text">Hide first</span>
+				</label>
+							<label class="reader-choice__item">
+					<input type="radio" class="reader-choice__input" name="reader-images" value="all">
+					<span class="reader-choice__text">Hide all</span>
+				</label>
+					</div>
+	</fieldset>
+					<p class="reader-hint">Hidden images are blurred. Tap one to show it until you leave the page.</p>
+				<label class="reader-switch"><input type="checkbox" class="reader-switch__input" data-reader-toggle="titles"><span class="reader-switch__track" aria-hidden="true"></span><span class="reader-switch__label">Hide titles in Recent Posts</span></label>			</section>
+
+			<section class="reader-section" aria-labelledby="reader-section-theme">
+				<h3 class="reader-section__title" id="reader-section-theme">Theme</h3>
+				<fieldset class="reader-field" data-reader-theme>
+					<legend class="screen-reader-text">Theme</legend>
+					<div class="reader-choice reader-choice--seg">
+												<label class="reader-choice__item">
+							<input type="radio" class="reader-choice__input" name="reader-theme" value="system">
+							<span class="reader-choice__text">System</span>
+						</label>
+												<label class="reader-choice__item">
+							<input type="radio" class="reader-choice__input" name="reader-theme" value="light">
+							<span class="reader-choice__text">Light</span>
+						</label>
+						<label class="reader-choice__item">
+							<input type="radio" class="reader-choice__input" name="reader-theme" value="dark">
+							<span class="reader-choice__text">Dark</span>
+						</label>
+					</div>
+				</fieldset>
+			</section>
+
+		</div>
+
+		<div class="reader-sheet__foot">
+			<button type="button" class="reader-sheet__reset" data-reader-reset>Reset everything</button>
+		</div>
+	</div>
+</dialog>
+        <script type="text/javascript">
+            document.addEventListener('DOMContentLoaded', function () {
+                var patreonDiv = document.getElementById('patreon-snippet');
+                if (patreonDiv) {
+                    patreonDiv.innerHTML = "\u203b\u3000\u203b\u3000\u203b\u3000\u203b\u3000\u203b\u3000\u203b\u3000\u203b\u3000\u203b\u3000\u203b\u3000\u203b\u3000\u203b\u3000\u203b\r\n<br \/>\r\n<br \/>\r\n<div>A big thank you to our Heroes and Sages:<\/div>\r\n<br \/>\r\n\r\n<div class=\"patreon-supporters-list\">\r\n\r\n    <div>Lothlorien<\/div> <div>Vairis<\/div> <div>ReZeroCultLeader<\/div> <div>OverlordDio<\/div> <div>Padwann<\/div>\r\n  \r\n<\/div>\r\n<\/div>";
+                }
+            });
+        </script>
+        <script id="simple-spoiler-script-js" src="https://witchculttranslation.com/wp-content/plugins/simple-spoiler/js/simple-spoiler.min.js?x97367&amp;ver=1.5"></script>
+<script id="placid-custom-js" src="https://witchculttranslation.com/wp-content/themes/placid-next/assets/js/placid-custom.js?x97367&amp;ver=20151215"></script>
+<script id="theia-sticky-sidebar-js" src="https://witchculttranslation.com/wp-content/themes/placid-next/assets/js/theia-sticky-sidebar.js?x97367&amp;ver=20151215"></script>
+<script async data-wp-strategy="async" fetchpriority="low" id="comment-reply-js" src="https://witchculttranslation.com/wp-includes/js/comment-reply.min.js?x97367&amp;ver=7.2"></script>
+<script id="placid-color-scheme-js" src="https://witchculttranslation.com/wp-content/themes/placid-next/assets/js/color-scheme.js?x97367&amp;ver=1797167566"></script>
+<script id="placid-reader-options-js" src="https://witchculttranslation.com/wp-content/themes/placid-next/assets/js/reader-options.js?x97367&amp;ver=1797167566"></script>
+<script id="do-etfw-twitter-widgets-js" src="https://witchculttranslation.com/wp-content/plugins/easy-twitter-feed-widget/js/twitter-widgets.js?x97367&amp;ver=1.0"></script>
+<script defer id="akismet-frontend-js" src="https://witchculttranslation.com/wp-content/plugins/akismet/_inc/akismet-frontend.js?x97367&amp;ver=1796998876"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://witchculttranslation.com/wp-includes/js/wp-emoji-release.min.js?ver=7.2"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,"wpEmojiSettingsSupports"),i=["flag","emoji"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\udec8")}}function l(e,t,n,r){let a;if(!(a=("undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0})))throw new Error("Unable to obtain a 2D context for the emoji support tests.");a.textBaseline="top",a.font="600 32px Arial";const o={};return e.forEach(e=>{o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if("object"==typeof t&&"number"==typeof t.timestamp&&(new Date).valueOf()<t.timestamp+604800&&"object"==typeof t.supportTests)return t.supportTests}catch(e){}return null}();if(e)t(e);else{if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&"function"==typeof URL.createObjectURL&&"undefined"!=typeof Blob)try{var n="postMessage("+l.toString()+"("+[JSON.stringify(i),u.toString(),p.toString(),f.toString()].join(",")+"));",r=new Blob([n],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,"flag"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))});
+//# sourceURL=https://witchculttranslation.com/wp-includes/js/wp-emoji-loader.min.js
+</script>
+
+</body>
+</html>
+
+<!--
+Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
+
+Page Caching using Disk: Enhanced 
+
+Served from: witchculttranslation.com @ 2026-12-15 10:01:45 by W3 Total Cache
+-->
