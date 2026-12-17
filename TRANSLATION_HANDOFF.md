@@ -1,19 +1,20 @@
 # Re:Zero translation editing handoff
 
-**Resume at [Arc 8, Chapter 1](library/english/arc-08/617.md) if the user wants to continue in reading order.** Its episode ID is 617. The [Japanese](library/japanese/arc-08/617.md) and [WCT original](library/original/arc-08/617.md) are already local. Check the user’s requested scope before starting a new batch.
+**Resume at [Arc 8, Chapter 11](library/english/arc-08/627.md) if the user wants to continue in reading order.** Its episode ID is 627. The [Japanese](library/japanese/arc-08/627.md) and [WCT original](library/original/arc-08/627.md) are already local. Check the user’s requested scope before starting a new batch.
 
 ## What the user wants
 
 Compare the existing English translation against the Japanese **from beginning to end**. Correct errors and make the prose enjoyable to read. A fluent line can still be wrong. Some WCT chapters were translated by people, others are edited machine translations. Keep good writing, distinctive voices and the author’s rhythm. The user prefers one editable Markdown file per chapter, untouched sources, and a comfortable local reader with quick Japanese access. Keep progress reports spoiler-free.
 
-## Progress as of 2026-12-15
+## Progress as of 2026-12-17
 
 | Reading order | Episode IDs | Status |
 | --- | --- | --- |
 | Arc 7, Chapters 1–59 | Before 559 | Outside the requested pass |
 | Chapter 60, then 54B–59B, then 61–110 | 559–615 | All 57 edited against Japanese, then checked for structure and rendering |
 | Arc 7 EX | 616 | Japanese only |
-| Arc 8 | 617–694 | 76 English entries awaiting review, including the interlude at 660 and finale at 694. Episodes 676–677 are Japanese-only extras |
+| Arc 8, Chapters 1–10 | 617–626 | All 10 edited against Japanese, then checked for structure and rendering |
+| Arc 8, Chapter 11 through the finale | 627–694 | 66 English entries awaiting review, including the interlude at 660 and finale at 694. Episodes 676–677 are Japanese-only extras |
 | Arcs 9 and 10 | 695 onward | No editing pass yet. The local snapshot reaches Arc 10 Chapter 29 in English and Chapter 50 in Japanese |
 
 The user explicitly included 54B–59B because they follow Chapter 60. Use **index order**, including interludes and finales. Japanese episode IDs, English chapter numbers and raw cache filenames are different. Some links inside WCT’s pages point to the wrong Japanese episode. Use the paired files in [library/index.json](library/index.json), then confirm the title and opening scene.
@@ -21,6 +22,11 @@ The user explicitly included 54B–59B because they follow Chapter 60. Use **ind
 A follow-up review on 2026-12-16 covered 566–615. It fixed 6 speaker labels and 4 meaning, phrasing or terminology errors, and did a style pass. The pass cut overused words ("hardly", "scarcely", "as though", "a little" and similar) that had flattened character voices. It checked every speaker label against the Japanese. Remaining doubtful attributions, left unchanged: 577 ¶177 (Weitz vs. Idra), 574 ¶188 (`???`, possibly Subaru), 570 ¶259 (Hiain vs. Idra/Weitz). Avoid reintroducing those overused words in later arcs.
 
 The Arc 7 pass revised 15,564 of 18,711 English blocks and preserved all 104 image references. These figures describe that pass only. There is no target edit percentage or length reduction. The work has had an AI editing pass and targeted review. Some implicit speakers and literary choices remain open to interpretation.
+
+The Arc 8 pass through Chapter 10 changed five speaker labels and preserved all 2,612 English blocks and 20 illustrations. Two exchanges merit a second look if more evidence turns up.
+
+- In 619 ¶52, I changed Rem to Todd. The blunt 「婚約者だ」 fits Todd’s speech, and ¶54 describes Katya answering Rem after someone supplies the word. The Japanese leaves that speaker unnamed.
+- In 621 ¶77–78, I kept WCT’s split between Izmail and Subaru. 「まだ――」「――死んでいない！」 reads as one thought across two quotes. The narration in ¶79 describes Subaru’s reaction without identifying the voices.
 
 ## Before editing
 
@@ -42,7 +48,7 @@ PY
 ```
 
 - Write only the assigned `library/english/<arc>/<id>.md`. Read the current working copy, WCT baseline in `library/original/`, and source in `library/japanese/` at the same relative path. Avoid overwriting changes another person has made.
-- No download, rebuild or database update is needed. Run `./read` or `python3 reader.py`, then open [episode 617](http://127.0.0.1:7270/#617). Reload after edits. **J** opens Japanese. **ⓘ** lets you switch between the revised and original English when they differ. Scroll alignment is approximate.
+- No download, rebuild or database update is needed. Run `./read` or `python3 reader.py`, then open [episode 627](http://127.0.0.1:7270/#627). Reload after edits. **J** opens Japanese. **ⓘ** lets you switch between the revised and original English when they differ. Scroll alignment is approximate.
 - [pair.py](data/editing/pair.py) and [revise.py](data/editing/revise.py) **hardcode arc-07**. For later arcs, adapt working copies to resolve `r['file']` by ID from the index, or edit the Markdown directly. The pairing helper reads the WCT original. On a second pass also read the current English. The revision helper replaces entire numbered paragraphs in the working file.
 - With those helpers, `python3 data/editing/pair.py 559 1 85` displays the first 85 pairs. The range counts pairs after skipping art. The printed **E** numbers count all English blocks including art, starting at 1. Use those E numbers for edits. Never use J numbers as English addresses. Check a block's content before replacing it.
 
