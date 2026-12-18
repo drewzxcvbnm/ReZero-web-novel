@@ -1,9 +1,10 @@
-"""Loopback-only reader. No write endpoints, cookies or external dependencies at runtime beyond Markdown."""
+"""Local reader. Loopback-only unless started with --share. No write endpoints, cookies or external dependencies at runtime beyond Markdown."""
 
 import argparse
 import json
 import mimetypes
 import re
+import socket
 import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -28,6 +29,16 @@ def catalog():
     return json.loads((LIBRARY / "index.json").read_text())
 
 
+def lan_address():
+    # Connecting a UDP socket sends nothing; it only picks the outgoing interface.
+    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as probe:
+        try:
+            probe.connect(("10.254.254.254", 1))
+            return probe.getsockname()[0]
+        except OSError:
+            return None
+
+
 def chapter(row):
     result = {"credits": render(row.get("credits", ""))}
     for lang in ["english", "japanese", "original"]:
@@ -40,6 +51,8 @@ def chapter(row):
 
 
 class Reader(BaseHTTPRequestHandler):
+    shared = False
+
     def send(self, data, kind):
         self.send_response(200)
         self.send_header("Content-Type", kind)
@@ -65,7 +78,7 @@ class Reader(BaseHTTPRequestHandler):
         )
 
     def do_GET(self):
-        if self.headers.get("Host", "").split(":")[0] not in ("127.0.0.1", "localhost"):
+        if not self.shared and self.headers.get("Host", "").split(":")[0] not in ("127.0.0.1", "localhost"):
             return self.send_error(403)
         url = self.path.split("?")[0]
         if url == "/catalog":
@@ -92,10 +105,22 @@ if __name__ == "__main__":
     args = argparse.ArgumentParser()
     args.add_argument("--open", action="store_true")
     args.add_argument("--port", type=int, default=7270)
+    args.add_argument(
+        "--share", action="store_true", help="accept connections from other devices"
+    )
     opts = args.parse_args()
-    with ThreadingHTTPServer(("127.0.0.1", opts.port), Reader) as server:
+    Reader.shared = opts.share
+    host = "0.0.0.0" if opts.share else "127.0.0.1"
+    with ThreadingHTTPServer((host, opts.port), Reader) as server:
         url = f"http://127.0.0.1:{opts.port}/"
         print("Re:Zero reader at", url, flush=True)
+        if opts.share:
+            lan = lan_address()
+            print(
+                "Sharing on your network at",
+                f"http://{lan}:{opts.port}/" if lan else f"port {opts.port}",
+                flush=True,
+            )
         if opts.open:
             webbrowser.open(url)
         try:
