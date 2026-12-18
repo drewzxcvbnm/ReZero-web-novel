@@ -1,6 +1,6 @@
 # Re:Zero translation editing handoff
 
-**Resume at [Arc 8, Chapter 25](library/english/arc-08/641.md) if the user wants to continue in reading order.** Its episode ID is 641. The [Japanese](library/japanese/arc-08/641.md) and [WCT original](library/original/arc-08/641.md) are already local. Check the user’s requested scope before starting a new batch.
+**Resume at [Arc 8, Chapter 31](library/english/arc-08/647.md) if the user wants to continue in reading order.** Its episode ID is 647. The [Japanese](library/japanese/arc-08/647.md) and [WCT original](library/original/arc-08/647.md) are already local. Check the user’s requested scope before starting a new batch.
 
 ## What the user wants
 
@@ -16,7 +16,8 @@ Compare the existing English translation against the Japanese **from beginning t
 | Arc 8, Chapters 1–10 | 617–626 | All 10 edited against Japanese, then checked for structure and rendering |
 | Arc 8, Chapters 11–20 | 627–636 | All 10 edited against Japanese, then checked for structure and rendering |
 | Arc 8, Chapters 21–24 | 637–640 | All 4 edited against Japanese, then checked for structure and rendering |
-| Arc 8, Chapter 25 through the finale | 641–694 | 52 English entries awaiting review, including the interlude at 660 and finale at 694. Episodes 676–677 are Japanese-only extras |
+| Arc 8, Chapters 25–30 | 641–646 | All 6 edited against Japanese, then checked for structure and rendering |
+| Arc 8, Chapter 31 through the finale | 647–694 | 46 English entries awaiting review, including the interlude at 660 and finale at 694. Episodes 676–677 are Japanese-only extras |
 | Arcs 9 and 10 | 695 onward | No editing pass yet. The local snapshot reaches Arc 10 Chapter 29 in English and Chapter 50 in Japanese |
 
 The user explicitly included 54B–59B because they follow Chapter 60. Use **index order**, including interludes and finales. Japanese episode IDs, English chapter numbers and raw cache filenames are different. Some links inside WCT’s pages point to the wrong Japanese episode. Use the paired files in [library/index.json](library/index.json), then confirm the title and opening scene.
@@ -45,7 +46,14 @@ The Arc 8 pass for Chapters 21–24 revised 1,141 of 1,380 English blocks. All f
 - In 637 ¶117, Heinkel is the only one explicitly described as vomiting, so the draft has Rowan wipe Heinkel’s mouth. The Japanese leaves the possessor implicit. At ¶119 the person who will attain the Heavenly Sword remains unstated. The Japanese-only afterword at J222–224 explains a correction already reflected in 636.
 - In 640 ¶196, the Japanese leaves room for doubt about whose memories are inaccessible. The English says the brothers can no longer look back on their time together.
 
-The user stopped the two-pass pilot because of its token use. Resume with one full editing pass per chapter. Use the delegation guidance below when requested. Chapters 25–30 still match WCT. Start Chapter 25 from the library and disregard abandoned scratch drafts.
+The Arc 8 pass for Chapters 25–30 revised 1,586 of 1,881 English blocks. All 17 illustrations and all translation notes were preserved. All six chapters passed the reader checks for opening, middle, ending, Japanese pane and original English toggle. All eight note popups worked.
+
+- In 642 ¶96 I chose Emilia over Beatrice. Emilia and Ram have just seen the mark, and Subaru turns to Beatrice only in ¶97. The Japanese does not identify the speaker. I left Subaru at ¶60, though the question could be Emilia’s.
+- In 642 ¶125 I chose Otto over Petra because he immediately checks with her by glancing at her. In ¶130–131 I chose Roswaal then Otto in place of Otto then Petra. The plain かな ending sounds like Roswaal, while Otto normally speaks politely even to Petra. The narration in ¶133 credits Otto and Petra together for working through the possibilities. The precise split is uncertain.
+- In 643 ¶225 I chose Otto over Berstetz for ハリベルさん and the register. The narration in ¶228 distinguishes Berstetz from those speaking. In ¶253–254 I chose Serena then Anastasia over Otto then Subaru, based on the plain はずだがな and Kararagi dialect respectively. In ¶237 I kept WCT’s reading that the proof lies in how she lives. The Japanese leaves the subject implicit.
+- For callbacks, compare 642 ¶324 with 630, 643 ¶358 with 613, 643 ¶413 with 614, and 644 ¶143 with 643 ¶419. The line at 645 ¶20 recurs in 666. In 646 ¶145 I retained Goz, though the exclamation alone does not establish who speaks.
+
+The user stopped the two-pass pilot because of its token use. Resume with one full editing pass per chapter. Use the delegation guidance below when requested.
 
 ## Before editing
 
@@ -67,7 +75,7 @@ PY
 ```
 
 - Write only the assigned `library/english/<arc>/<id>.md`. Read the current working copy, WCT baseline in `library/original/`, and source in `library/japanese/` at the same relative path. Avoid overwriting changes another person has made.
-- No download, rebuild or database update is needed. Run `./read` or `python3 reader.py`, then open [episode 641](http://127.0.0.1:7270/#641). Reload after edits. **J** opens Japanese. **ⓘ** lets you switch between the revised and original English when they differ. Scroll alignment is approximate.
+- No download, rebuild or database update is needed. Run `./read` or `python3 reader.py`, then open [episode 647](http://127.0.0.1:7270/#647). Reload after edits. **J** opens Japanese. **ⓘ** lets you switch between the revised and original English when they differ. Scroll alignment is approximate.
 - [pair.py](data/editing/pair.py) and [revise.py](data/editing/revise.py) **hardcode arc-07**. For later arcs, adapt working copies to resolve `r['file']` by ID from the index, or edit the Markdown directly. The pairing helper reads the WCT original. On a second pass also read the current English. The revision helper replaces entire numbered paragraphs in the working file.
 - With those helpers, `python3 data/editing/pair.py 559 1 85` displays the first 85 pairs. The range counts pairs after skipping art. The printed **E** numbers count all English blocks including art, starting at 1. Use those E numbers for edits. Never use J numbers as English addresses. Check a block's content before replacing it.
 
