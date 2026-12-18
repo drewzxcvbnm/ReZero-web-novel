@@ -16,9 +16,11 @@ The server listens only on this computer. The reader loads its fonts, text, illu
 
 ## Editing and backup
 
+See the [translation handoff](TRANSLATION_HANDOFF.md) for completed chapters, where to resume, and how to check edits against the Japanese.
+
 Edit the UTF-8 Markdown files in `library/english/`. For example, [Arc 7 Chapter 1](library/english/arc-07/498.md) matches [Japanese episode 498](library/japanese/arc-07/498.md) and [the WCT original](library/original/arc-07/498.md). The number identifies the Japanese episode. It can differ from the chapter number because the series contains interludes, alternate chapters and extras. Leave a blank line between paragraphs. Keep relative image links intact.
 
-The reader renders Markdown when a chapter opens. HTML is disabled. There is no database or build step for edits. Back up the entire `library/` directory, especially `library/english/`. Both `library/` and `data/` are excluded from Git to keep downloaded materials out of the code repository.
+The reader renders Markdown when a chapter opens. HTML is disabled. There is no database or build step for edits. Git tracks the chapter files and source snapshots. Review `git status --short` before committing and back up the entire `library/` directory, especially `library/english/`.
 
 ## Updating
 
