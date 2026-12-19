@@ -2,7 +2,7 @@
 
 Run `./read` from this folder to open the reader in your browser. Keep that terminal open while reading. Press Ctrl+C to stop the server. For a terminal-only start use `python3 reader.py` and visit [the reader](http://127.0.0.1:7270/).
 
-By default the server listens only on this computer. To let other devices on your network read along, start it with `./read --share` (or `python3 reader.py --share`) and give them the network address it prints, such as `http://192.168.x.x:7270/`. Each visitor's progress, bookmarks and settings stay in their own browser. The reader has no write endpoints, so visitors cannot change your files. Anyone who can reach the port can read the library, so only share on networks you trust. The reader loads its fonts, text, illustrations and clips locally. The source and credit links open outside sites when clicked. The reader stores progress, bookmarks and preferences in this browser's local storage. Use the same browser profile and URL to resume.
+The server is open to other devices on your network: give them the network address it prints, such as `http://192.168.x.x:7270/`. To keep it to this computer only, start it with `./read --local` (or `python3 reader.py --local`). Each visitor's progress, bookmarks and settings stay in their own browser. The reader has no write endpoints, so visitors cannot change your files. Anyone who can reach the port can read the library, so only share on networks you trust. The reader loads its fonts, text, illustrations and clips locally. The source and credit links open outside sites when clicked. The reader stores progress, bookmarks and preferences in this browser's local storage. Use the same browser profile and URL to resume.
 
 ## Reading
 

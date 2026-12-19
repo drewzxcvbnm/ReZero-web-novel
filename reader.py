@@ -1,4 +1,4 @@
-"""Local reader. Loopback-only unless started with --share. No write endpoints, cookies or external dependencies at runtime beyond Markdown."""
+"""Local reader. Open to the local network unless started with --local. No write endpoints, cookies or external dependencies at runtime beyond Markdown."""
 
 import argparse
 import json
@@ -106,15 +106,15 @@ if __name__ == "__main__":
     args.add_argument("--open", action="store_true")
     args.add_argument("--port", type=int, default=7270)
     args.add_argument(
-        "--share", action="store_true", help="accept connections from other devices"
+        "--local", action="store_true", help="accept connections from this computer only"
     )
     opts = args.parse_args()
-    Reader.shared = opts.share
-    host = "0.0.0.0" if opts.share else "127.0.0.1"
+    Reader.shared = not opts.local
+    host = "127.0.0.1" if opts.local else "0.0.0.0"
     with ThreadingHTTPServer((host, opts.port), Reader) as server:
         url = f"http://127.0.0.1:{opts.port}/"
         print("Re:Zero reader at", url, flush=True)
-        if opts.share:
+        if Reader.shared:
             lan = lan_address()
             print(
                 "Sharing on your network at",
