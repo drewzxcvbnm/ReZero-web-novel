@@ -1,12 +1,12 @@
 # Re:Zero translation editing handoff
 
-**Resume at [Arc 8, Chapter 31](library/english/arc-08/647.md) if the user wants to continue in reading order.** Its episode ID is 647. The [Japanese](library/japanese/arc-08/647.md) and [WCT original](library/original/arc-08/647.md) are already local. Check the user’s requested scope before starting a new batch.
+**Resume at [Arc 8, Chapter 41](library/english/arc-08/657.md) if the user wants to continue in reading order.** Its episode ID is 657. The [Japanese](library/japanese/arc-08/657.md) and [WCT original](library/original/arc-08/657.md) are already local. Check the user’s requested scope before starting a new batch.
 
 ## What the user wants
 
 Compare the existing English translation against the Japanese **from beginning to end**. Correct errors and make the prose enjoyable to read. A fluent line can still be wrong. Some WCT chapters were translated by people, others are edited machine translations. Keep good writing, distinctive voices and the author’s rhythm. The user prefers one editable Markdown file per chapter, untouched sources, and a comfortable local reader with quick Japanese access. Keep progress reports spoiler-free.
 
-## Progress as of 2026-12-18
+## Progress as of 2026-12-19
 
 | Reading order | Episode IDs | Status |
 | --- | --- | --- |
@@ -17,7 +17,8 @@ Compare the existing English translation against the Japanese **from beginning t
 | Arc 8, Chapters 11–20 | 627–636 | All 10 edited against Japanese, then checked for structure and rendering |
 | Arc 8, Chapters 21–24 | 637–640 | All 4 edited against Japanese, then checked for structure and rendering |
 | Arc 8, Chapters 25–30 | 641–646 | All 6 edited against Japanese, then checked for structure and rendering |
-| Arc 8, Chapter 31 through the finale | 647–694 | 46 English entries awaiting review, including the interlude at 660 and finale at 694. Episodes 676–677 are Japanese-only extras |
+| Arc 8, Chapters 31–40 | 647–656 | All 10 edited against Japanese, then checked for structure and rendering |
+| Arc 8, Chapter 41 through the finale | 657–694 | 36 English entries awaiting review, including the interlude at 660 and finale at 694. Episodes 676–677 are Japanese-only extras |
 | Arcs 9 and 10 | 695 onward | No editing pass yet. The local snapshot reaches Arc 10 Chapter 29 in English and Chapter 50 in Japanese |
 
 The user explicitly included 54B–59B because they follow Chapter 60. Use **index order**, including interludes and finales. Japanese episode IDs, English chapter numbers and raw cache filenames are different. Some links inside WCT’s pages point to the wrong Japanese episode. Use the paired files in [library/index.json](library/index.json), then confirm the title and opening scene.
@@ -53,6 +54,14 @@ The Arc 8 pass for Chapters 25–30 revised 1,586 of 1,881 English blocks. All 1
 - In 643 ¶225 I chose Otto over Berstetz for ハリベルさん and the register. The narration in ¶228 distinguishes Berstetz from those speaking. In ¶253–254 I chose Serena then Anastasia over Otto then Subaru, based on the plain はずだがな and Kararagi dialect respectively. In ¶237 I kept WCT’s reading that the proof lies in how she lives. The Japanese leaves the subject implicit.
 - For callbacks, compare 642 ¶324 with 630, 643 ¶358 with 613, 643 ¶413 with 614, and 644 ¶143 with 643 ¶419. The line at 645 ¶20 recurs in 666. In 646 ¶145 I retained Goz, though the exclamation alone does not establish who speaks.
 
+The Arc 8 pass for Chapters 31–40 revised 2,011 of 2,334 English blocks and preserved all 14 illustrations, links and translation notes. All ten chapters passed the reader checks for opening, middle, ending, Japanese pane and original English toggle. All five note popups worked.
+
+- In 647 ¶117 I chose Serena over Vincent. Abel has fallen silent, and Serena picks up the argument in ¶119 after Roswaal finishes the thought. The Japanese leaves the speaker unnamed.
+- In 648 ¶127 I chose Otto over Subaru for the polite ですか and because Beatrice is addressing Otto. I standardized the two Betty labels at ¶123 and ¶133 to Beatrice. In 651 ¶30 I chose Vincent over Subaru because 此奴 refers to Subaru and the complaint is directed at the speaker himself.
+- In 652 ¶44–45, ¶55–56 and ¶74–75 I kept the unnamed voices. The second may be Al. In ¶206 the Japanese spell is Goa (ゴーア). For Al’s 思考実験再動 at ¶121 compare 659 and 684.
+- In 655 ¶152 I italicized the thought that ¶153 says Cecilus keeps to himself. I chose Al over Cecilus in ¶203 for the casual ってわけか. In ¶228 I chose Cecilus over Al because その心は？ follows his train of thought in ¶226–227 and suits his showmanship. This last attribution is tentative.
+- In 656 ¶12 the line matches 604 and recurs in 672. In ¶44 I kept WCT’s reading that the rider was the first human Madelyn had seen. 初めて目にした could also refer to the first human-tamed flying dragon she had seen.
+
 The user stopped the two-pass pilot because of its token use. Resume with one full editing pass per chapter. Use the delegation guidance below when requested.
 
 ## Before editing
@@ -75,7 +84,7 @@ PY
 ```
 
 - Write only the assigned `library/english/<arc>/<id>.md`. Read the current working copy, WCT baseline in `library/original/`, and source in `library/japanese/` at the same relative path. Avoid overwriting changes another person has made.
-- No download, rebuild or database update is needed. Run `./read` or `python3 reader.py`, then open [episode 647](http://127.0.0.1:7270/#647). Reload after edits. **J** opens Japanese. **ⓘ** lets you switch between the revised and original English when they differ. Scroll alignment is approximate.
+- No download, rebuild or database update is needed. Run `./read` or `python3 reader.py`, then open [episode 657](http://127.0.0.1:7270/#657). Reload after edits. **J** opens Japanese. **ⓘ** lets you switch between the revised and original English when they differ. Scroll alignment is approximate.
 - [pair.py](data/editing/pair.py) and [revise.py](data/editing/revise.py) **hardcode arc-07**. For later arcs, adapt working copies to resolve `r['file']` by ID from the index, or edit the Markdown directly. The pairing helper reads the WCT original. On a second pass also read the current English. The revision helper replaces entire numbered paragraphs in the working file.
 - With those helpers, `python3 data/editing/pair.py 559 1 85` displays the first 85 pairs. The range counts pairs after skipping art. The printed **E** numbers count all English blocks including art, starting at 1. Use those E numbers for edits. Never use J numbers as English addresses. Check a block's content before replacing it.
 
